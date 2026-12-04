@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>趣味日报</title>
+<link>https://github.com/hcyniubi/daily-brief</link>
+<description>趣味日报中文电子报，每期一篇。</description>
+<language>zh-cn</language>
+<atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>趣味日报｜2026-12-04 样刊</title>
+<guid isPermaLink="false">urn:daily-brief:fun:sample:2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 09:40:00 GMT</pubDate>
+<description><![CDATA[<p>1. <strong>圆周率电台</strong>：把小数位变成一直往下播的 lo-fi。配套长文还收了一张用一千亿位数字画出来的随机游走图。<a href="https://pudding.cool/projects/lopi/">听电台</a> · <a href="https://pudding.cool/2026/11/pi/">看长文</a></p>
+<p>2. <strong>Prusa INDX 换喷嘴</strong>：最多八个喷嘴轮着用，需要哪个才加热哪个。值得看它怎么用一个加热头做多色、多材料打印。<a href="https://blog.prusa3d.com/prusa-core-one-indx-orders-now-open_134915/">看换头方案</a></p>
+<p>3. <strong>先做微缩布景，再搬进游戏</strong>：《Out of Words》先手做实体偶和 1:5 布景，再扫描进 UE5。可以对照看看手工留下的凹痕在游戏画面里是什么样。<a href="https://www.unrealengine.com/developer-interviews/crafted-by-hand-out-of-words-melds-traditional-art-with-modern-tech-using-ue5">制作采访</a></p>
+<p>4. <strong>深海 600 米拍到透明头的鱼</strong>：那两颗绿球才是眼睛，可以在透明头罩下转动。MBARI 这回第一次拍到 4K。<a href="https://www.mbari.org/news/mbari-researchers-film-rarely-seen-deep-sea-barreleye-fish-in-4k/">看原片</a></p>
+<p>5. <strong>Xteink X4 Pro 磁吸墨水屏</strong>：4.3 英寸、带前光，能吸在手机背面，揭下来也能独立读书。<a href="https://www.xteink.com/blogs/product/x4-pro-faq-specs-support">看实物和规格</a></p>
+<p>6. <strong>七个车位做成实时 3D 街景</strong>：现实里有车停进去，网页模型里才会出现一辆。作者还给路面做了轮胎磨亮的痕迹和车位上的油渍。<a href="https://joseandgoose.com/writing/how-i-built-a-3d-model-of-my-block">看街景和制作过程</a></p>
+<p>7. <strong>《PRAGMATA》</strong>：一边躲敌人，一边解格子谜题打掉它的防御。这套玩法适合直接上手试，Steam 有免费试玩。<a href="https://store.steampowered.com/app/3357650/PRAGMATA/">试玩</a></p>
+<p>8. <strong>一块钛坯怎么变成表壳</strong>：先烧到接近 950°C 再冲压；表盘那段也好看，喷完漆又把小表盘铣到露出黄铜，再单独上色。<a href="https://www.hodinkee.com/articles/making-a-tudor-a-behind-the-scenes-look-from-raw-material-to-finished-product-video">工厂跟拍</a></p>
+<p>9. <strong>理光 GR IV Monochrome</strong>：把彩色滤镜从传感器上拿掉，直接拍黑白 RAW。值得看样片里细小纹理和灰阶的表现。<a href="https://news.ricoh-imaging.co.jp/rim_info2/2026/20260115_041600.html">理光发布页</a></p>
+<p>10. <strong>静安雕塑公园的四面滑梯</strong>：这件钢铝雕塑靠人滑、踩、转才动起来。展览到 12 月 31 日。<a href="https://wadeandleta.com/works/catching-feelings">现场照片</a> · <a href="https://www.ucca.org.cn/lab/shapes-of-becoming/">展览信息</a></p>
+<p>11. <strong>《挽救计划》的实体 Rocky</strong>：工作室探访能看到操偶团队怎么让一个没有脸的角色，单靠身体和几条腿把情绪演出来。<a href="https://www.iflscience.com/project-hail-mary-behind-the-scenes-how-rocky-the-alien-came-to-life-using-out-of-this-world-puppet-technology-83327">看片场幕后</a></p>
+<p>12. <strong>Steam Controller 的握把感应</strong>：握住时开陀螺仪，松手就能把手柄摆回舒服的位置，再接着瞄。比单看「有陀螺仪」更有意思的设计。<a href="https://store.steampowered.com/hardware/steamcontroller">看手柄</a></p>
+<p>13. <strong>ArcBrush 一起修整套材质图</strong>：旋转一块划痕，底色、粗糙度跟着走，法线方向也一起修正。接个 3D 预览就能看打光效果。<a href="https://arcbrush.com/press/arcbrush-1-7/">看节点示例</a></p>
+<p>14. <strong>《REPLACED》</strong>：一款横版叙事动作游戏。预告里最值得看的是像素人物怎么在有纵深的城市场景里吃到灯光，街道远近几层看得很清楚。<a href="https://store.steampowered.com/app/1663850/REPLACED/">Steam 页面</a></p>
+<p>15. <strong>从月球背面看地球落下去</strong>：月面陨石坑占了画面大半，弯弯的地球只在边上露一点。建议直接打开 NASA 原图看。<a href="https://images.nasa.gov/details/art002e021219">原图下载</a></p>]]></description>
+</item>
+</channel>
+</rss>
