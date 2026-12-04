@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>AI 日报</title>
+<link>https://github.com/hcyniubi/daily-brief</link>
+<description>AI 日报中文电子报，每期一篇。</description>
+<language>zh-cn</language>
+<atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>AI 日报｜2026-12-04 样刊</title>
+<guid isPermaLink="false">urn:daily-brief:ai:sample:2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 09:40:00 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 蚂蚁开源新版拆图层模型，能按部件拆角色立绘</strong></p>
+<p><strong>新闻：</strong> Ming-Image-0.2-Design-Layer 发布了 6B 权重，采用 MIT 许可证。它能把一张平面图拆成带透明通道的图层。这版新增两种拆法：按身体、衣物等部件和遮挡顺序拆角色，或框选画面里某个物件单独提取。<a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer">模型与示例</a></p>
+<p><strong>导读：</strong> 这期我最想试这条。抠出一只袖子和拆出一只<strong>能单独转动的袖子</strong>是两回事。拿一张前臂挡住躯干的立绘试，挪开手臂，看袖口边缘和原本被盖住的衣料能不能接上。过了这一关，才真能省掉拆件和补画的时间。</p>
+<p><strong>2. Gemini 实时翻译，开口等待从三秒多降到两秒内</strong></p>
+<p><strong>新闻：</strong> 谷歌 12 月 2 日发布 Gemini 4 Live 和 Live Translate。按谷歌自测，新版在 70 多种语言上把首段译音的等待时间从三秒多压到两秒内，正陆续进入 Google 翻译和 Meet。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">谷歌发布说明</a></p>
+<p><strong>导读：</strong> 面对面翻译最容易打断对话的时刻，是对方讲完一句，你等了几秒才知道该怎么接。首句跟得上，短问短答就少几次冷场；到了长对话，更值得看它半途会不会越译越落后。</p>
+<p><strong>3. 亚马逊发布开放权重的编程模型 Ergo</strong></p>
+<p><strong>新闻：</strong> Ergo 12 月 1 日上线 AWS Bedrock，权重可下载。总参数 1.1 万亿，每个 token 激活 550 亿，支持 100 万 token 上下文。Bedrock 的全球接口标价为每百万输入 token 1 美元、输出 3 美元。<a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">AWS 模型卡</a></p>
+<p><strong>导读：</strong> 对个人，更现实的试法是走 API。550 亿是每次计算用到的参数，自己部署还得存下整套权重。要看它值不值得换，拿同一个跨文件 bug 跑一遍，比从定位、修改到测试通过一共花了多久、多少钱，比盯生成速度有用。</p>
+<p><strong>4. Mistral 开放 Clipstral，可以用文字搜图片和视频</strong></p>
+<p><strong>新闻：</strong> Mistral 11 月 30 日发布约 12 亿参数的 Clipstral，权重可下载。它把图片、视频和多语种文本放进同一个搜索索引，支持拿一句话或一张参考图找相似素材。<a href="https://mistral.ai/news/mistral-multimodal-embed/">Mistral 发布说明</a></p>
+<p><strong>导读：</strong> 素材库里最难找的，往往是你记得画面、却不记得文件名的那张。比如搜「逆光下边缘有亮线的金属件」，普通文件搜索得指望有人提前打过标；这种搜索直接按画面找候选。权重拿得到，也就能在自己的设备上给内部素材建索引。</p>
+<p><strong>5. 即梦 Seed3D 3.0 能用最多六个视角生成 3D</strong></p>
+<p><strong>新闻：</strong> 即梦 12 月 2 日宣布上线 Seed3D 3.0。同一个物件最多可传六张不同角度的图，生成带颜色和纹理的 3D 模型。<a href="https://www.yicai.com/news/103464076.html">第一财经</a></p>
+<p><strong>导读：</strong> 单图转 3D 最吃亏的是看不见的面，背后的扣具、侧面的厚度都得靠模型猜。多视角最大的价值是把这些细节交代清楚。我会先拿它做转角度的参考，重点看正侧面一致不一致，小部件有没有被糊成一块。</p>
+<p><strong>6. 字节的 Seed Audio 1.5 能看视频配声，音轨还能拆开</strong></p>
+<p><strong>新闻：</strong> Seed Audio 1.5 已上线火山方舟。它能参考视频生成对白、音效和环境声，单次最长六分钟，可指定声音出现的时间点；分轨任务最多输出六条音轨。<a href="https://console.volcengine.com/ark/region%3Acn-beijing/docs/seed-audio-1-5">火山方舟文档</a></p>
+<p><strong>导读：</strong> 做产品演示或预告片，真正省时间的是改稿。画面晚切半秒，可以只挪拟音；配乐太响，可以单独压低。一次生成整条混音听着挺快，但一改就要重来，这次的分轨和时间点控制才更贴近剪辑台上的做法。</p>
+<p><strong>7. Ai2 开放了一个 4B 的深度研究模型</strong></p>
+<p><strong>新闻：</strong> 12 月 1 日，Ai2 发布 DR Tulu 2，把权重、训练方法和模拟检索环境一起公开。按 Ai2 的评测，这个 4B 模型在十项研究任务上的平均成绩，比它选用的 Tongyi DeepResearch 基线高 9.7 个百分点，基线还配了网页摘要器。<a href="https://allenai.org/blog/dr-tulu2">Ai2 发布说明</a></p>
+<p><strong>导读：</strong> 搜资料也有套路：关键词怎么改、找到原文后追哪条引用、什么时候已经查够了。Ai2 把这些步骤放进可反复练习的检索环境，结果说明小模型在这件事上也有空间。要试它，搜一个有大量转载的冷门问题，看它最后能不能顺着转载找到原始文件。</p>
+<p><strong>8. DeepSeek 公开实际跑线上请求的昇腾推理代码</strong></p>
+<p><strong>新闻：</strong> DeepSeek 在 DeepInfer 中公开了 V4.1 Flash 的昇腾 950DT 部署代码和线上运行数据。官方文档披露，在平均输入约 9.8 万 token 的这组负载下，首个输出 token 的中位等待时间约 0.28 秒。<a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md">DeepSeek 部署说明</a></p>
+<p><strong>导读：</strong> 这次值得看的是有真实服务数据、有代码，其他团队可以拿去跑自己的负载。首字快解决的是等多久才开口；一套硬件划不划算，还得看晚高峰同时来很多请求时，能稳稳处理多少。这两项经常被一个「每秒多少 token」混过去。</p>
+<p><strong>9. BEN3 开放权重，图片和视频都能抠背景</strong></p>
+<p><strong>新闻：</strong> Prama 公开了 BEN3 的权重和推理代码，可输出带透明通道的前景和独立遮罩，已有 ComfyUI 社区节点。<a href="https://huggingface.co/PramaLLC/BEN3">模型</a> · <a href="https://github.com/yebisu0529-ship-it/ComfyUI-BEN3">ComfyUI 节点</a></p>
+<p><strong>导读：</strong> 适合接在批量出图后面，先自动出一轮透明底，再手修几个难抠的。评测里的完整版还有一层边缘精修，没放进公开权重。试的时候我会挑带绒毛、半透明材质和发光边缘的图，这几种最能看出还能省多少人工。</p>
+<p><strong>10. 商汤 SenseNova U1.6 开放 8B 权重，ComfyUI 有官方工作流</strong></p>
+<p><strong>新闻：</strong> U1.6 在 11 月下旬发布，同一套模型既能文生图也能改图。官方提供原生 ComfyUI 权重、工作流和 4 步、8 步加速 LoRA。<a href="https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT-Native">官方权重</a> · <a href="https://github.com/OpenSenseNova/SenseNova-U1/tree/main/examples/comfyui">工作流</a></p>
+<p><strong>导读：</strong> 我会拿它和常用的改图模型比一轮「只改材质，别动形状」。固定参考图，看出五张后有几张保住了原来的轮廓和细节。加速版能省多少时间，得把返工也算进去。</p>
+<p><strong>11. Bonsai 2.5 把 Qwen3.8-27B 的权重压到约 6 GB</strong></p>
+<p><strong>新闻：</strong> PrismML 发布基于 Qwen3.8-27B 的 Bonsai 2.5，按 Apache 2.0 开放权重。5.93 GB 的版本需要 PrismML 的 llama.cpp 分支；另有稍大的 Q2_0 版本能跑在新版原版 llama.cpp 上。<a href="https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF">模型与各版本说明</a></p>
+<p><strong>导读：</strong> 这条最值得在8 GB 显卡上试。文件小了才有机会把模型更多地留在显存里，不过长上下文还会另外吃显存。拿它和未改动的 Qwen3.8-27B Q4 跑同一段长文或代码，看结果掉多少、速度能换回来多少，比只看能不能加载有意思。</p>]]></description>
+</item>
+</channel>
+</rss>
