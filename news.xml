@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>新闻日报</title>
+<link>https://github.com/hcyniubi/daily-brief</link>
+<description>新闻日报中文电子报，每期一篇。</description>
+<language>zh-cn</language>
+<atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/news.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>新闻日报｜2026-12-04 样刊</title>
+<guid isPermaLink="false">urn:daily-brief:news:sample:2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 09:40:00 GMT</pubDate>
+<description><![CDATA[<p><strong>国内</strong></p>
+<p><strong>1. 腾讯、阿里、字节拟把部分英伟达预算转向国产芯片</strong></p>
+<p><strong>新闻：</strong> 路透社 12 月 2 日援引四名知情人士报道，美国收紧中国企业在海外数据中心使用先进算力的限制后，三家公司正调整 2027 年采购计划。腾讯考虑把最多一半原用于采购、租用英伟达算力及相关硬件的预算转给国内供应商；阿里和字节也计划增加对自研芯片的投入。具体金额尚未敲定。<a href="https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/">路透社</a></p>
+<p><strong>导读：</strong> 过去买不到卡，还可以在海外租算力；现在连租用也受限。三家同时转单，最先紧张的是国内的交付能力。已经训练好的模型可以先把一部分日常请求迁到国产卡上，训练下一代大模型要长期占用成规模的算力，换供应商的代价更高。</p>
+<p><strong>2. 中国—东盟自贸区 3.0 正式生效</strong></p>
+<p><strong>新闻：</strong> 12 月 1 日，升级议定书生效，新增数字经济、绿色经济和供应链合作等规则，涉及电子签名互认、无纸化贸易与海关信息交换。2025 年中国与东盟贸易额已超过 1 万亿美元。<a href="https://fta.mofcom.gov.cn/article/c/fzdongtai/202612/100401.html">商务部生效公告</a> · <a href="https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_6f60762e184145c4beda3aa4c692c260.html">商务部解读</a></p>
+<p><strong>导读：</strong> 一件产品的零部件如果在中国和东盟几地接力加工，报关、核验、重复检测的成本会随过境次数累积。电子单证能互认、检测结果能互用之后，最先省下来的可能是等待时间和库存。对需要频繁补货的工厂，这比再降一点关税更实在。</p>
+<p><strong>国际</strong></p>
+<p><strong>3. 美国对光伏进口加征关税，同时设最低进口价</strong></p>
+<p><strong>新闻：</strong> 8 月公布的措施于 12 月 4 日美东时间生效。美国对公告所列多晶硅锭及相关产品加征 15% 关税，并给多晶硅、硅片、电池片和组件设最低进口价。其中组件的门槛是每瓦 0.38 美元；部分贸易伙伴适用不同税率。<a href="https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states/">白宫公告</a></p>
+<p><strong>导读：</strong> 最低价比税率更值得看。只收比例税，原本便宜的组件加税后仍可能便宜；设了价格门槛，低于门槛的部分还可能被按差额征税。规则也覆盖硅片和电池片，美国本土只做最后一道组装的厂家，同样会遇到进口原料涨成本。</p>
+<p><strong>4. 亚马逊为卫星宽带再订 120 次发射</strong></p>
+<p><strong>新闻：</strong> 12 月 3 日，蓝色起源宣布，亚马逊追加预订 120 次卫星发射，计划从 2029 年起执行。亚马逊称已有足够的发射运力部署逾 5,000 颗下一代 Leo 卫星；目前在轨的是 400 多颗第一代卫星。<a href="https://elpais.com/economia/2026-12-03/amazon-calienta-su-carrera-espacial-con-un-acuerdo-con-blue-origin-para-120-nuevos-lanzamientos-y-5000-satelites.html">《国家报》</a> · <a href="https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/">路透社</a></p>
+<p><strong>导读：</strong> 卫星宽带要跟 Starlink 抢客户，除了覆盖，还得在热门区域给足容量。亚马逊前一天刚宣布投近 20 亿美元扩产，现在又提前锁发射档期，就是在同时补这两头。120 次从 2029 年才开始，近期能卖到哪里、能接多少用户，还是取决于第一代卫星的部署速度。</p>
+<p><strong>上海</strong></p>
+<p><strong>5. 上海前 11 个月住房成交 28 万套，已超过去年全年</strong></p>
+<p><strong>新闻：</strong> 上海市房地产交易中心 12 月 3 日披露，11 月新房和二手住宅合计成交 2.77 万套，同比增长 19%。前 11 个月合计 28 万套，其中二手住宅约 24 万套，同比增长 17%。<a href="https://www.thepaper.cn/newsDetail_forward_34613482">澎湃新闻</a></p>
+<p><strong>导读：</strong> 上海今年二手房卖得比去年多，靠的是连续九个月同比增长。11 月成交同比增 16%，和今年前 11 个月 17% 的累计增幅差不多。</p>]]></description>
+</item>
+</channel>
+</rss>
