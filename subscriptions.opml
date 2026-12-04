@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>三份日报订阅</title></head><body>
+<outline text="新闻日报" title="新闻日报" type="rss" xmlUrl="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/news.xml" htmlUrl="https://github.com/hcyniubi/daily-brief"/>
+<outline text="AI 日报" title="AI 日报" type="rss" xmlUrl="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" htmlUrl="https://github.com/hcyniubi/daily-brief"/>
+<outline text="趣味日报" title="趣味日报" type="rss" xmlUrl="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" htmlUrl="https://github.com/hcyniubi/daily-brief"/>
+</body></opml>
