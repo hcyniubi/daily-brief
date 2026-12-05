@@ -7,6 +7,38 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-05</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 01:49:11 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 千问开放首个 Qwen4 中小尺寸模型：35B 总参数，每次激活约 3B</strong></p>
+<p><strong>消息：</strong>Qwen4-35B-A3B 于 12 月 4 日发布，支持文本、图片和视频输入，模型原生上下文上限约 100 万 token，权重采用 Apache 2.0。项目提供 Transformers 和 llama.cpp 等运行路线。 <a href="https://github.com/QwenLM/Qwen4">千问官方仓库</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">权重</a></p>
+<p><strong>怎么看：</strong>本地想看它值不值得换，用一份带截图的长文档做对照：固定 8K 或 32K 上下文，看读图细节、首字延迟和内存，再考虑拉长。3B 是每次参与计算的参数量，加载权重仍要按所选量化文件和运行器留空间。</p>
+<p><strong>2. VisionPsy2 把视觉模型压到十亿参数以下</strong></p>
+<p><strong>消息：</strong>Tether AI Research 发布约 850M 和 490M 两个版本，Apache 2.0，提供 safetensors 和 GGUF，项目给了 llama.cpp 与 QVAC SDK 的端侧运行入口。 <a href="https://huggingface.co/blog/qvac/visionpsy2-blog">技术报告</a> · <a href="https://huggingface.co/collections/qvac/visionpsy2">权重合集</a></p>
+<p><strong>怎么看：</strong>这类小模型有意思的地方是常驻设备也跑得动。拿一批界面截图试，让它只输出按钮名字和页面类型；小字容易漏的样本再交给大模型，比让它硬做整页识别更实际。</p>
+<p><strong>3. MiniMax M4 先上 API，开放权重还要等</strong></p>
+<p><strong>消息：</strong>MiniMax 12 月 4 日公布 M4，2.74 万亿总参数、单 token 激活 660 亿，上下文上限为 100 万 token。当前可通过 MiniMax Code 或 API 使用，官方称评估完成后计划开放权重。 <a href="https://www.minimax.io/blog/m4">MiniMax 发布说明</a></p>
+<p><strong>怎么看：</strong>官方演示做出了可玩的赛车原型。真要比较它的制作能力，可以给它一个现成项目，只改一个玩法和一处镜头，检查改动是否局部、能否复跑，再看完成时间和成本。比照着宣传片重新生成一套更能看出它会不会接手旧工程。</p>
+<p><strong>4. 谷歌实验工具 Pillowfort 能从试玩画面改游戏</strong></p>
+<p><strong>消息：</strong>Google Labs 12 月 3 日介绍 Pillowfort，支持用文字和创作画布生成、修改和分享 2D、3D 游戏。这是公开介绍的实验产品，不是开放权重。 <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Google Labs 演示</a></p>
+<p><strong>怎么看：</strong>值得试的是迭代手感：做一个简单的追逐关卡，然后只改加速度、镜头跟随和障碍间距，看它能否保住关卡其余部分。首稿几分钟能出，后面能不能改准才决定好不好用。</p>
+<p><strong>5. Kandinsky ImageSR 2.0 可以只修细节，也可以放大两倍或四倍</strong></p>
+<p><strong>消息：</strong>Kandinsky Lab 开放图像增强模型，支持原尺寸修复和 2×、4× 放大。Transformer 和流程采用 MIT，捆绑的 VAE 采用 Apache 2.0；官方模型卡有 Diffusers、量化版和项目方维护的 ComfyUI 节点入口。 <a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0">模型、示例与节点</a></p>
+<p><strong>怎么看：</strong>拿同一张有小字和刻线的图，把保真和创意档位都跑一遍。放大后如果线更清楚但位置变了，做素材仍会返工。最好同时对比原尺寸修复，有时只把边缘收干净就够。</p>
+<p><strong>6. Crashtral 用神经网络预估整车碰撞形变，可在线对照传统模拟</strong></p>
+<p><strong>消息：</strong>Mistral 公布 Crashtral 早期预览，称最大的 15 亿参数版本在约 4 万次整车仿真上预训练。网页可以对照它的预测和参考有限元模拟，权重计划 2027 年 1 月发布。 <a href="https://mistral.ai/news/mistral-crash-dynamics/">Mistral 说明与演示</a></p>
+<p><strong>怎么看：</strong>点开对照看折皱最先出在哪里，再看变形怎么传到乘员舱附近。它现阶段最有价值的是帮工程师早点淘汰不值得花钱细算的方案，留下的方案仍得做精细仿真和实车验证。</p>
+<p><strong>7. Gemini API 开始支持聊到一半换规则或工具，保留前文缓存</strong></p>
+<p><strong>消息：</strong>Google 在 Interactions API 中预览会话中途更新系统指令和工具。新增指令以系统级输入提交，之前缓存的对话可以继续复用。 <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Google 开发者说明</a></p>
+<p><strong>怎么看：</strong>适合要跑很多轮的应用。比如先让助手只读资料，进入交付阶段才给写入工具。实际测试应同时看它有没有按新规则行事、之前的缓存是否命中，再比较延迟和输入成本。</p>
+<p><strong>8. MedGemma 2 开放两档开发权重，新增结构化工具调用</strong></p>
+<p><strong>消息：</strong>Google 发布 E4B 与 26B MoE 两档。Hugging Face 权重需接受 HAI-DEF 使用条款，官方列出 Transformers 等部署入口；26B 版每次激活约 4B，Google 的 16 位部署示例使用 80 GB 或以上的单卡。 <a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">Google 研究说明</a> · <a href="https://huggingface.co/google/medgemma-2-E4B-it">E4B 权重</a> · <a href="https://huggingface.co/google/medgemma-2-26B-A4B-it">26B 权重</a></p>
+<p><strong>怎么看：</strong>比较适合做工程验证的是用公开样例测试结构化字段提取，逐项比对日期、单位和漏项。评测通过只说明这段流程有用，不能把输出当诊断。</p>
+<p><strong>9. GLM-5.4 上了 Mistral Cloud，图像和代码可以放进同一个任务</strong></p>
+<p><strong>消息：</strong>Mistral 12 月 2 日宣布接入智谱 GLM-5.4。该接口支持图像输入、工具调用和最长约 100 万 token 的上下文。这次确认的是托管入口。 <a href="https://mistral.ai/news/glm-5-4/">Mistral 模型说明</a></p>
+<p><strong>怎么看：</strong>可以拿一张界面稿和一份小前端一起交给它，只要求修对齐与交互，不重写页面。对照同一个任务的截图、代码差异和实际计费，就能看出新增视觉输入是不是让修改更准。</p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-04 样刊</title>
 <guid isPermaLink="false">urn:daily-brief:ai:sample:2026-12-04</guid>
 <pubDate>Fri, 04 Dec 2026 09:40:00 GMT</pubDate>
