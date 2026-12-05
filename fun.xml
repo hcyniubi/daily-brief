@@ -7,6 +7,41 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-05</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 02:19:25 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 把模拟赛车踏板的弹簧也打印出来</strong></p>
+<p>MandićLab 的 Easyrace 连踏板回弹用的弧形弹簧都做成了打印件。装配片里可以看三种颜色的弹簧是怎么装进去的。项目出售模型和固件，耗材和电子件另配，装配视频免费公开。 <a href="https://mandiclab.com/projects/easyrace/">看照片和装配</a></p>
+<p><strong>2. 把伦敦整座城市画成像素地图</strong></p>
+<p>Boris Starkov 把大伦敦做成了约 142 亿像素的等距地图。制作文开头可以拖动前后对照，看影像怎么被简化成像素画；他用相互重叠的窗口一起生成，最后才切成地图瓦片，避免一格一个画风。 <a href="https://tiny.london/how/">拖动对照</a> · <a href="https://tiny.london/">逛地图</a></p>
+<p><strong>3. 《Control Resonant》：把曼哈顿街道折到头顶上</strong></p>
+<p>Remedy 这次把可探索的空间从联邦控制局扩到变形的曼哈顿。实机里值得留意重力异常区：原本只是街景背景的高楼，方向一翻就变成了可以走的路线。 <a href="https://www.remedygames.com/article/remedy-entertainment-unveils-new-gameplay-details-for-control-resonant">游戏与实机</a> · <a href="https://www.remedygames.com/article/control-resonant-is-out-now">发售页</a></p>
+<p><strong>4. Fosi 做了台只想让人听本地文件的小播放器</strong></p>
+<p>DAP Neo 主打 microSD 和 3.5 毫米耳机口，面板和菜单都很简单，也支持 SBC 蓝牙。它有意思的地方是把流程缩到插卡、选歌、播放。有一堆本地专辑的人，可以先看看文件怎么浏览，再判断这份简单是不是自己要的。 <a href="https://fosiaudio.com/products/dap-neo-mp3-player">产品图与规格</a></p>
+<p><strong>5. 沉到海面下 900 米的远古环礁</strong></p>
+<p>Schmidt Ocean Institute 的团队在大西洋中脊找到一处约 500 万年前的沉没珊瑚环礁。页面的视频最值得开：还能看到这片海域不同深度的海绵群落和冷水珊瑚。 <a href="https://schmidtocean.org/scientists-discover-sunken-prehistoric-coral-island-rich-with-sea-life-on-mid-atlantic-ridge/">考察照片和视频</a></p>
+<p><strong>6. 炸鸡声怎么变成《Saros》里的海浪</strong></p>
+<p>Housemarque 的音效团队用腌鸡、炸鸡和在碗里滚动的核桃做了海岸环境声，也用软盘录音的一部分做机械角色的声音。先听文章里的片段再回来看原材料，很容易开始注意什么声音其实可以换个地方用。 <a href="https://blog.playstation.com/2026/10/27/the-sound-of-saros-building-an-audio-identity-for-carcosa/">音效师制作笔记</a></p>
+<p><strong>7. Windows 截下来的图，直接贴到 iPhone</strong></p>
+<p>bridge365 让两台设备直接传剪贴板和文件。可以把 Windows 截图按无损 PNG 发过去，在支持贴图的应用里直接粘贴。先在同一个可信局域网试，不用为了它把监听口暴露到公网。 <a href="https://bridge365.app/">安装和使用说明</a></p>
+<p><strong>8. 把博物馆的 6,008 件藏品放回出发地</strong></p>
+<p>The Met Origins 把大都会博物馆公开数据里有地理坐标的藏品画到球面上。可以先开精选旅程，看一件物品怎么辗转到纽约，不必从年代和馆藏分类里层层点进去。 <a href="https://kshitijachandra.com/play/met-origins/explore">转地球看藏品</a> · <a href="https://sem.ieeevis.org/year/2026/program/content/367cd0e0-4444-430e-b542-191a4aea1a86/">IEEE VIS 项目介绍</a></p>
+<p><strong>9. 一个有真指针、还能换表盘的桌面计时器</strong></p>
+<p>Inanimate 在 11 月展示的 Tempo 保留了实体指针，但表盘内容可以变。同样一根针，今天可以指剩余时间，换一张表盘就能换一套读法。创作者的合集把它和几种别的实体小工具放在一起，可以对照看。 <a href="https://news.inanimate.tech/p/lab-notes-works-26-available-now">看 WORKS ’26 的实物和演示</a></p>
+<p><strong>10. 想找小地图参考，可以一次翻几十种做法</strong></p>
+<p>Marcin Wichary 这篇 9 月短文整理了老牌 Game UI Database 的直达筛选，包括小地图、战斗界面和弹窗。挑同一种功能横着比，比如小地图的朝向和标记怎么做，比按游戏名一张一张翻更省事。 <a href="https://unsung.aresluna.org/sweet-a-whole-website-of-video-game-menus/">小地图、HUD 和弹窗入口</a></p>
+<p><strong>11. 《Thief》重制版收进了一个全新四关战役</strong></p>
+<p>Nightdive 的重制版 12 月 3 日发售，包含原版、《Thief Gold》内容和新篇《The Tarnished Mirror》。想感受老式潜行的不同，可以留意脚步落在不同地面上时，声音怎么改变你选的路。 <a href="https://store.steampowered.com/app/4200960/Thief_The_Dark_Project_Remastered/">Steam 介绍与预告</a></p>
+<p><strong>12. 在网页里用手势搅动一片光</strong></p>
+<p>Sandra Bamboo 的 Synfield 有多个交互场景，鼠标和触摸也能玩，声音随动作现场合成。可以从 Liquid Light 开始，看慢慢推和快速划过去，波纹和声音怎么变化；不用为了试它先开摄像头。 <a href="https://sandrabamboo.com/projects/synfield">项目页与体验入口</a></p>
+<p><strong>13. 在上海近看五千年珠宝工艺</strong></p>
+<p>上海博物馆东馆的「环宇璀璨」展出大都会的 192 件或组藏品，也并陈本馆的汉代带扣、辽代玛瑙璎珞等。线上先看展页的冠冕和胸针照片，去现场可以专门比较它们怎么固定宝石、让部件随身体晃动。展至 2027 年 5 月 5 日。 <a href="https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004253">上博展页和藏品图</a></p>
+<p><strong>14. 看阿维顿拍照时，取景框外发生了什么</strong></p>
+<p>Ron Howard 的《Avedon》在 11 月上线，收录了摄影师的私人档案、幕后影像和合作者访谈。可以先看预告，再留意他拍时装模特和普通劳动者时，怎么用表情和姿势把两者拍出很不一样的张力。 <a href="https://www.netflix.com/tudum/articles/avedon-release-date-news">纪录片预告和介绍</a></p>
+<p><strong>15. 这副真无线耳机，连充电盒电池也能单独换</strong></p>
+<p>Fairphone 10 月推出 Fairbuds 2，耳机电池、盒子电池和外壳等可单独更换。看配件图时值得留意的是哪些接缝真的留给了维修：电池先老化以后，可以只处理那一个部件。 <a href="https://www.fairphone.com/stories/the-new-fairbuds-2-your-sound-made-better?previous_path=%2Fstories">可替换部件和产品图</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-04 样刊</title>
 <guid isPermaLink="false">urn:daily-brief:fun:sample:2026-12-04</guid>
 <pubDate>Fri, 04 Dec 2026 09:40:00 GMT</pubDate>
