@@ -7,6 +7,41 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-06</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-06</guid>
+<pubDate>Sun, 06 Dec 2026 02:39:30 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Framework 做了把可以放在腿上用的触控板键盘</strong></p>
+<p>键盘和触控板连在一起，触控板标称 120Hz，电池可换。它还公开了外壳曲面文件，可以照着做支架。官方首批计划 2027 年一季度发货。点开先看操作演示：坐沙发上只拿这一件，移动光标和打字怎么切换。 <a href="https://frame.work/blog/pre-orders-open-for-framework-wireless-touchpad-keyboard/">看官方演示</a></p>
+<p><strong>2. 在上海看何藩之外的香港街头</strong></p>
+<p>《再构香港》展出 15 位摄影师的作品，到 2027 年 2 月 21 日。展览页已经能翻到样片：先看何藩把人放进一道硬阴影，再看有建筑背景的邵珍如何用楼梯、墙面和人物重组画面。 <a href="https://shanghai.fotografiska.com/en/exhibitions/group-exhibition-hk">看展览与样片</a></p>
+<p><strong>3. Steam Frame 拆开后，镜头屏幕是两块可取出的组件</strong></p>
+<p>iFixit 把电池所在的头带和光学部分分开，再拆出固定在磁性底座上的显示模组。值得往下翻风扇那一节：屏坏了不用拆到最深，换风扇反而要钻到主板下面。 <a href="https://www.ifixit.com/News/119488/steam-frame-teardown-were-fans-except-of-the-fan">看拆解照片</a></p>
+<p><strong>4. Windows 搜索框里直接找表格内容</strong></p>
+<p>开源工具 Lumen 用 Win+Space 唤出搜索，既能找程序和文件，也能索引本地电子表格的内容。适合试试这种情况：只记得一格里的项目名，已经忘了它在哪个工作簿。 <a href="https://github.com/seanmcmahon101/lumen">看功能和搜索示例</a></p>
+<p><strong>5. 《丝之歌》下一片地图是一座被遗忘的海</strong></p>
+<p>Team Cherry 把首个大型内容更新《Sea of Sorrow》定在 12 月 11 日，对本体玩家免费。预告里的路线会从岛屿、堡垒一路进到海面下的洞穴，想看它怎么处理纵向探索，直接跳到发布会的这段。 <a href="https://www.teamcherry.com.au/blog/its-cherry-time">看开发组发布会</a></p>
+<p><strong>6. 明治珐琅和假刺身，可以摆进同一个工艺展</strong></p>
+<p>日本国际交流基金会把明治金工、漆器和刺绣，与现代模型和食品样品放在一起。网页有七段工艺影片入口。先看展页上的仿真刺身船，再回去看金鱼作品，留意两件东西怎么做出湿润、有纵深的表面。 <a href="https://www.sg.emb-japan.go.jp/JCC/invite_superlative_artistry_2026.html">看作品与工艺影片</a></p>
+<p><strong>7. 在 iPad 上试试老式合成器的逐键力度</strong></p>
+<p>AudioKit 的 Super C80 受 Yamaha CS-80 启发，支持 MPE 和复音触后。最有意思的试法是按住一个和弦，单独加重其中一个音，听那一声怎么从其余音里浮上来。官网有音色试听。 <a href="https://audiokitpro.com/releasedsuperc80/">听开发者演示</a></p>
+<p><strong>8. 用恒星的位置和运动，看一座邻居星系的盘怎么翘</strong></p>
+<p>ESA 刚放出 Gaia 第四批数据，覆盖近 20 亿颗恒星。配套动画能直接看；再翻到大麦哲伦云那节，看视差测量怎么把原本平铺在夜空里的星点还原成一张翘曲的盘。 <a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond">看 ESA 动画与说明</a></p>
+<p><strong>9. Blender 的剪辑时间线能直接调合成节点参数</strong></p>
+<p>5.3 的视频序列编辑器可以把合成条带的节点组输入露到属性面板。比如做好一个带颗粒、暗角的效果，此后在时间线上调强弱就行，不必为了改每段素材再钻回节点图。 <a href="https://developer.blender.org/docs/release_notes/5.3/sequencer/">看 Blender 更新说明</a></p>
+<p><strong>10. 一台像小笔记本的墨水屏打字机，靠合盖结束写作</strong></p>
+<p>Zerowriter Fold 把六英寸带暖色前光的墨水屏和机械键盘做成翻盖，厂方计划 12 月先发给众筹支持者。项目页值得看的是屏幕和键盘的比例：盖子打开只有短短几行字，视线一直留在正在写的那段。 <a href="https://zerowriter.ink/">看实物和进度</a></p>
+<p><strong>11. 从纽约地铁图看到密尔沃基的老车票</strong></p>
+<p>Letterform Archive 把地铁图、交通视觉系统和老车票拉到一块展出，12 月 5 日开幕。可以从展页对比两种极小的版面任务：一张地图塞进整座城，一张车票只用几行字说明怎么坐。 <a href="https://letterformarchive.org/exhibitions/">看展页</a></p>
+<p><strong>12. 树莓派桌面的十二年，压缩成两张截图</strong></p>
+<p>Raspberry Pi 采访了桌面设计师 Simon Long，把他 2014 年接手时的桌面和今天的版本摆在一起。两张图比履历更好看：先盯任务栏，再看菜单和系统图标怎么从零散的默认件变成一套。 <a href="https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/">看对照图和访谈</a></p>
+<p><strong>13. 博物馆藏品换成会开口的网页展品</strong></p>
+<p>Google Arts & Culture 的《The Talking Museum》是驻留艺术家 Lex Fefegha 的网页实验。先随便点进一件原本不会留意的东西，试试声音能不能让你多停一会儿，再决定这种导览和墙签哪个更有意思。 <a href="https://artsandculture.google.com/experiment/the-talking-museum/XAHyUTtHIxB_tw?hl=en">打开互动展</a></p>
+<p><strong>14. 不用把语音传出去，也能在当前输入框打字</strong></p>
+<p>Handy 是用快捷键触发的本地语音转文字工具，Windows 也能用，11 月有新版本。比起拿它转一整场会议，更适合先试一条夹杂中文、英文名和碎句的工作消息，看能省几次手动改字。 <a href="https://github.com/cjpais/Handy/releases">看项目和安装包</a></p>
+<p><strong>15. 把 3D 地图的纹理扒开，看曼哈顿哪里被拍坏了</strong></p>
+<p>MIT Media Lab 的《Every Building on the Manhattan Grid》把 Google 的城市三维重建当摄影对象。网站有展览图；值得找找那些看上去像融化的楼，猜猜是遮挡、贴图错位，还是本来就没拍到。 <a href="https://www.media.mit.edu/events/exhibition-every-building-on-the-manhattan-grid/">看展览图与制作说明</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-05</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-05</guid>
 <pubDate>Sat, 05 Dec 2026 02:19:25 GMT</pubDate>
