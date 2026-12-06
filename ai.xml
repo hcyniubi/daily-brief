@@ -7,6 +7,35 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-06</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-06</guid>
+<pubDate>Sun, 06 Dec 2026 01:42:56 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 百度开放 Unlimited-SVG，位图可以重画成可编辑的矢量路径</strong></p>
+<p><strong>消息：</strong>百度公开 Unlimited-SVG 的权重，模型卡标注 MIT，提供 Transformers 推理示例。它读入位图，输出 SVG；模型卡提供最高 2048×2048 的整图推理方案。 <a href="https://huggingface.co/baidu/Unlimited-SVG">百度模型卡与推理示例</a></p>
+<p><strong>怎么看：</strong>先试一张带小字、细轮廓和镂空的标识。导进矢量编辑器，把底色换掉，再选中并移动一个部件。肉眼相似是一关，路径能不能单独改才是第二关。</p>
+<p><strong>2. Comfy Agent 进了桌面版，能拿本机的节点和模型搭工作流</strong></p>
+<p><strong>消息：</strong>ComfyUI 12 月 4 日宣布桌面版可用。它可以在画布上搭建和运行工作流，获准后读取已装的模型和节点，并提示缺哪些文件。推理工作流可以用本机 GPU；对话模型仍走 Comfy 的 API，Agent 消耗 Comfy Credits。 <a href="https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop">ComfyUI 官方更新</a></p>
+<p><strong>怎么看：</strong>比起让它从零搭流程，我会拿一个原来能跑的工作流，只让它加一条低分辨率预览支路。主流程不改，预览能单独跑起来，才值得拿它接手更复杂的图。</p>
+<p><strong>3. Juice-1 预览版上线，从一句需求给出带图片的 HTML</strong></p>
+<p><strong>消息：</strong>Juice-1 面向网页和应用界面草稿，提供研究预览、API 和给编程助手用的插件。官方开放的是使用入口，未提供下载权重。 <a href="https://tryjuice.ai/manifesto">Juice 发布说明</a> · <a href="https://tryjuice.ai/platform/docs">API 与插件文档</a></p>
+<p><strong>怎么看：</strong>给它一张已有组件和内容都很明确的页面，只让它重排信息层级。再缩到手机宽度，走一遍找功能、确认信息的过程。首屏好看很容易判断，任务走起来顺不顺得单独试。</p>
+<p><strong>4. Molmo 3 开放 4B、8B 权重，可以在多张照片里指认同一部位</strong></p>
+<p><strong>消息：</strong>Ai2 12 月 3 日发布 Molmo 3，权重采用 Apache 2.0，模型卡同时列明训练所用第三方数据的使用限制。模型能输出点位、分割遮罩，还能估计点的深度或找出跨视角对应点；官方提供 Transformers 示例。 <a href="https://huggingface.co/blog/allenai/molmo3">Ai2 技术说明</a> · <a href="https://huggingface.co/allenai/Molmo3-4B">4B 权重与示例</a> · <a href="https://huggingface.co/allenai/Molmo3-8B">8B 权重</a></p>
+<p><strong>怎么看：</strong>拍同一件物品的正侧两面，让它找出同一个开关，再把其中一张换成有遮挡的角度。这个小测试比问它图里有什么，更能看出它能不能帮忙核对装配图。</p>
+<p><strong>5. Haru 122B 公开语音预览权重，可以边听边说</strong></p>
+<p><strong>消息：</strong>Haru-122B-A10B-Preview 是全双工语音模型。权重采用 Apache 2.0，所用 VibeVoice 音频编码组件采用 MIT。项目提供 vLLM-Omni 和 GGUF 接入；GGUF 路线把部分计算移到 CPU，并使用系统内存存放专家权重。 <a href="https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview">122B 权重及各版本</a> · <a href="https://github.com/higurashi-ai/Haru">官方运行代码</a></p>
+<p><strong>怎么看：</strong>它的卖点是会不会接话。让它口头讲一段步骤，讲到一半插一句纠正，再听它是顺着纠正说下去，还是继续念旧答案。想先体验机制，官方还有更小的 Haru-4B。</p>
+<p><strong>6. Tripo H3.5 有了四视角建模的 ComfyUI 工作流</strong></p>
+<p><strong>消息：</strong>Comfy 放出了 Tripo H3.5 的单图和多视角模板。多视角接收正、左、后、右四张图，示例开启材质和 PBR，输出 GLB。这是 Comfy 合作节点的服务入口。 <a href="https://comfy.org/hub/workflows/tripo-h3-5-multiview-to-model/">Comfy 四视角模板</a> · <a href="https://comfy.org/hub/workflows/tripo-h3-5-image-to-model/">单图模板</a></p>
+<p><strong>怎么看：</strong>把同一件带凹槽或孔洞的物品分别跑单图和四图版，导入 Blender 转一圈。侧面的孔有没有被填平、前后纹理接缝在哪里，比正面像不像更影响后续能不能用。</p>
+<p><strong>7. IBM 的 Docling V2 用小模型把扫描页还原成结构化文档</strong></p>
+<p><strong>消息：</strong>IBM 开放了 500M 和 2B 两档 Granite Docling V2，许可证为 Apache 2.0，官方列出 Transformers、vLLM、MLX-VLM 和 Docling 入口。模型按整页处理版面、文本和表格。 <a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM 发布说明和权重入口</a></p>
+<p><strong>怎么看：</strong>拿有跨栏脚注和合并单元格的 PDF 试，两种模型同跑一页。普通段落差距可能不大，表格里错配一个行列就会改掉数据含义，这才是值得多用算力的地方。</p>
+<p><strong>8. Olmicro 放出了五个小语言模型，还有训练到一半的版本</strong></p>
+<p><strong>消息：</strong>Ai2 在本周的开放研究系列中发布 Olmicro，五档从 275M 到 2.7B，权重采用 Apache 2.0。项目同时公开训练数据、代码及 1,707 个中间检查点。 <a href="https://allenai.org/blog/olmicro">Ai2 技术说明</a> · <a href="https://huggingface.co/collections/allenai/olmicro">官方模型及检查点</a></p>
+<p><strong>怎么看：</strong>做小模型微调时，可以拿同一尺寸的两个训练阶段作为起点，在相同数据和预算下比较。这样能分清结果是自己这轮微调带来的，还是底模原本就会。</p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-05</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-05</guid>
 <pubDate>Sat, 05 Dec 2026 01:49:11 GMT</pubDate>
