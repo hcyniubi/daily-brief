@@ -7,6 +7,35 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-07</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 01:50:37 GMT</pubDate>
+<description><![CDATA[<p><strong>1. MiniCPM5 出了 15B 端侧版，官方同时放出多种本地格式</strong></p>
+<p><strong>消息：</strong>OpenBMB 开放 MiniCPM5-15B-A2.5B，约 150 亿总参数、每次激活约 25 亿，采用 Apache 2.0。官方模型卡列出 vLLM、GGUF、MLX 和 LiteRT 版本；部分端侧量化需要项目指定的运行器。 <a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B">OpenBMB 权重与运行入口</a></p>
+<p><strong>怎么看：</strong>找一套本地文档，先让它抽取字段，再用工具改一份副本。模型能不能严格按字段返回、遇到错误会不会停下来，比单测每秒出字更能决定是否适合常驻。</p>
+<p><strong>2. 微软放出四档 Android 界面操作模型，最小 0.8B</strong></p>
+<p><strong>消息：</strong>Sico-GUI 根据屏幕截图输出点击、输入、滚动等结构化操作。微软 12 月 4 日开放 0.8B、2B、4B 和 9B 四档，0.8B 模型卡标注 MIT，并提醒遵守底模许可；给出 vLLM 运行示例。 <a href="https://huggingface.co/microsoft/Sico-GUI-0.8B">微软模型卡</a> · <a href="https://github.com/microsoft/Sico">Sico 项目</a></p>
+<p><strong>怎么看：</strong>先用模拟器里无账号的设置页试，比如让它把显示字号调一档。记录它在找不到按钮时会翻页、询问还是随手点击，比看一次成功录屏更有价值。</p>
+<p><strong>3. Kandinsky 视频超分 2.0：两步处理每个分块，支持 2 倍到 4 倍</strong></p>
+<p><strong>消息：</strong>Kandinsky Lab 提供约 1.4B 的视频超分模型，Diffusers 模型卡标注 MIT，支持 2×、2.25×、4×，另有项目方维护的 ComfyUI 节点。Diffusers 包只处理视频，原音轨要另外合回。 <a href="https://huggingface.co/kandinskylab/Kandinsky-6.0-VSR-2.0-distilled2steps-Diffusers">官方权重</a> · <a href="https://github.com/kandinskylab/kandinsky-video-sr">ComfyUI 与 Diffusers 入口</a></p>
+<p><strong>怎么看：</strong>挑一段横移镜头，画面里放细网格、招牌或细发丝。逐帧看有没有突然闪一下或在分块边缘断开；单张截图再锐，也掩盖不了播放时的抖动。</p>
+<p><strong>4. Salesforce 开放一个能直接听录音、给文本答案的 31B 模型</strong></p>
+<p><strong>消息：</strong>SOV-Omni-1-Mini 把语音编码器接到 Gemma 4 31B 骨干，Apache 2.0 开放权重。它可以听语音再推理或选择工具；要念出回复，官方示例另接语音合成模型。 <a href="https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini">Salesforce 发布说明和运行入口</a> · <a href="https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini">权重</a></p>
+<p><strong>怎么看：</strong>录一段自己先说错日期、隔两句才纠正的请求。让它只输出一份结构化草稿，再和先转写后推理的方案比一遍，差距最容易出在改口和说话人交替处。</p>
+<p><strong>5. FLUX 团队做了个用去噪方式生成文本的研究模型</strong></p>
+<p><strong>消息：</strong>Black Forest Labs 的 FLUNG 8B 采用流匹配，可在一次前向计算中并行更新多个文本位置。模型卡开放权重、代码和运行用法，采用 CC BY-NC 4.0，限非商业用途。 <a href="https://huggingface.co/black-forest-labs/flung-8b">模型卡及运行示例</a> · <a href="https://arxiv.org/abs/2612.06003">研究论文</a></p>
+<p><strong>怎么看：</strong>适合拿同一个固定长度的 JSON 任务试不同采样步数。除了速度，数一数缺字段、坏括号和格式漂移；并行多吐几个 token，只有在整段结果也能直接用时才省时间。</p>
+<p><strong>6. MiniMax H3 有了把三份适配器并为一份的加速 LoRA</strong></p>
+<p><strong>消息：</strong>LightX2V 发布 H3 Turbo Fusion，把三个上游更新融合为单个适配器，提供 4 步、8 步，以及相应的 ComfyUI 格式。它是社区方案，模型卡列出 MiniMax H3 社区许可及上游署名。 <a href="https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion">LightX2V 权重、对比样片与说明</a></p>
+<p><strong>怎么看：</strong>拿同一张人物参考图做一段转头视频，分别跑 4 步和 8 步。别只放大看首帧，看看转头后五官、衣领和背景有没有一起变形，再决定少跑几步值不值。</p>
+<p><strong>7. Vidu S3 论文演示用实时视频模型给可玩的游戏换画风</strong></p>
+<p><strong>消息：</strong>论文展示 Avatar、Editing 和 Game 三种用途。Game 由代码运行游戏逻辑，视频模型接收原始画面并按风格重绘。作者写明计划从 12 月 7 日发布权重和代码，截稿时尚未核实可下载文件和许可证。 <a href="https://huggingface.co/papers/2612.05429">论文和演示入口</a></p>
+<p><strong>怎么看：</strong>演示里最值得盯的是拐角和物件遮挡：如果推门前后门框位置漂移，视频虽好看，玩家却很难判断自己能不能走过去。先看连续操作片段，再看单帧美术。</p>
+<p><strong>8. 英伟达公布 Nemotron 4，第一款 Super 计划明年初提供</strong></p>
+<p><strong>消息：</strong>英伟达披露新家族将先出 Super，再推 Ultra、Lightning；Super 面向长时间运行的编程和知识工作任务。此次公开的是路线图，Super 权重尚未随公告开放下载。 <a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/">英伟达公告</a></p>
+<p><strong>怎么看：</strong>等权重上线后，值得做一张首轮到末轮的耗时曲线：让模型反复读文件和调用工具，把上下文越拉越长，同时记录跑完任务的比例。峰值吞吐看不出它会不会在后半段越来越慢。</p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-06</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-06</guid>
 <pubDate>Sun, 06 Dec 2026 01:42:56 GMT</pubDate>
