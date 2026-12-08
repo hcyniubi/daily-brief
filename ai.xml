@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-08</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 01:26:25 GMT</pubDate>
+<description><![CDATA[<p><strong>1. BLIP-3D 开放权重，两到四张参考图就能试着做带材质的 3D</strong></p>
+<p><strong>进展：</strong>Salesforce 团队这周发布同一套支持文字、单图和两到四张无位姿参考图的模型，可输出几何和 PBR 材质。官方公开了权重、训练数据及代码。</p>
+<p><strong>值得试：</strong>先在官方 Space 用一张正面图跑一版，再加侧面和背面。导出 GLB 后在 Blender 里转一圈，隔开看轮廓有没有补对、材质有没有把原图的高光烘在颜色里。</p>
+<p><strong>怎么跑：</strong>代码和模型权重为 CC BY-NC 4.0，依赖另有条款。官方确认在 H200 上跑过，未把它列作最低要求。 <a href="https://huggingface.co/spaces/weikaih/BLIP-3D">在线跑与导出 GLB</a> · <a href="https://huggingface.co/weikaih/BLIP-3D">模型权重</a> · <a href="https://github.com/SalesforceAIResearch/BLIP-3D">官方本地安装</a></p>
+<p><strong>2. 从特效视频倒推可编辑的引擎节点树</strong></p>
+<p><strong>进展：</strong>3AGameFactory-VFX 先把文字或参考视频变成一棵描述发射器、材质和动画的效果树，再编译成引擎原生组件。论文以 Unreal 为主要评测环境，项目同时列出 Unity 和 Godot 的编译路径。</p>
+<p><strong>值得试：</strong>看一个多层光圈的案例时，可以先看效果树里哪些变化有独立参数。交付时若只想减慢外圈或把粒子改色，有独立组件才省事；光看最终视频很难测出这一点。</p>
+<p><strong>怎么跑：</strong>项目仓库为 Apache-2.0；这里可先看论文和项目代码，不把论文里微调的模型视作已核实可下载。 <a href="https://github.com/OpenDCAI/GameFactory-3A">项目代码</a> · <a href="https://arxiv.org/abs/2612.03822">论文和结构示例</a></p>
+<p><strong>3. OpenEmbed 最小 0.8B，能用一句话在图片和扫描页里找东西</strong></p>
+<p><strong>进展：</strong>OpenEmbed 开放 0.8B、2B、4B、9B 四档，把文字、图片、扫描页和图文组合编码到同一个检索空间，同时公开后训练代码、数据和缓存的教师向量。</p>
+<p><strong>值得试：</strong>先用 0.8B 给一小组 UI 参考图编索引，试搜「深色底、右侧有一列数字」。看搜索结果能否认出布局，再决定值不值得替换现有的标签检索。</p>
+<p><strong>怎么跑：</strong>代码仓库为 Apache-2.0，官方模型卡将权重标为 CC BY-NC 4.0。仓库提供 Colab 演示与本地调用范例。 <a href="https://github.com/UCSC-VLAA/OpenEmbed">代码与 Colab</a> · <a href="https://huggingface.co/UCSC-VLAA/OpenEmbed-0.8B">0.8B 模型卡</a></p>
+<p><strong>4. 小米把同一场景的三个机器人视角一起生成和编辑</strong></p>
+<p><strong>进展：</strong>Xiaomi-Robotics-U1 是 34B 自回归模型。它可以生成机器人的头部和双腕相机画面，也可以在多张画面上一致地替换桌布、照明、杂物等环境因素。官方同步放出了 ScanAR 版本。</p>
+<p><strong>值得试：</strong>值得看三个视角之间的遮挡：背景换掉以后，手、桌面边缘和任务物体还对不对得上。这个任务比单张图换背景更容易看出模型在空间关系上哪里出错。</p>
+<p><strong>怎么跑：</strong>Apache-2.0，官方提供推理代码；对 34B BF16 路径，项目建议单张 96 GB 或以上显卡，或按文档用双卡。 <a href="https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1">模型卡与本地推理</a> · <a href="https://robotics.xiaomi.com/xiaomi-robotics-u1.html">多视角例图</a></p>
+<p><strong>5. 297M 的 Reverb-TTS，可在浏览器显卡上试语音合成</strong></p>
+<p><strong>进展：</strong>Software Mansion 的 Reverb-TTS 支持七种语言，提供 int8、int4 权重，以及面向部分苹果与安卓设备的端侧方案。官方浏览器演示通过 WebGPU 在设备上运行。</p>
+<p><strong>值得试：</strong>用演示自带的声音读一段带数字、停顿和强调的配音台词。听标点能不能影响节奏，再比较短句和长句的尾音，几分钟就能知道值不值得进原型。</p>
+<p><strong>怎么跑：</strong>权重为 CC BY-NC 4.0。先用支持 WebGPU 的 Chrome 或 Edge 打开官方 Space。 <a href="https://huggingface.co/spaces/software-mansion/Reverb-TTS-runntime">浏览器演示</a> · <a href="https://huggingface.co/software-mansion/Reverb-TTS">权重与运行格式</a></p>
+<p><strong>6. JoyAI 的视频编辑，从换角色走到了实时试衣演示</strong></p>
+<p><strong>进展：</strong>京东 JoyAI-Video-Edit 仓库近期收录了创作者的实时试衣镜演示。已有的 1.1 权重改善了用参考图改角色、同时保留原视频动作的效果。</p>
+<p><strong>值得试：</strong>先看转身、抬手挡住衣服的时候。正面停着的一帧好看容易，重新露出的袖子、领口和图案还能接上，才说明这类实时编辑对动态预览有用。</p>
+<p><strong>怎么跑：</strong>权重与官方代码标为 Apache-2.0。官方早期消费显卡部署记录在单张 5090 32 GB 上做到 840×480、24 帧；不把这组速度直接套到 1.1 或其他尺寸。 <a href="https://github.com/jd-opensource/JoyAI-Video-Edit">官方仓库与演示</a> · <a href="https://huggingface.co/jdopensource/JoyAI-Video-Edit">官方模型卡</a></p>
+<p><strong>7. 从单张绿幕图里抠出半透明层，试着先换两张底色</strong></p>
+<p><strong>进展：</strong>米羊 Lab 的研究用编辑模型生成两个额外纯色背景版本，再用原图和两个版本估算透明度。新增画面对不上时，算法会回退到较保守的单背景结果。</p>
+<p><strong>值得试：</strong>项目页的薄纱和伞最值得对着看：把抠出的层放到黑、白两块底色上，留心透得太死、染绿或两道重影。这个办法能暴露掩码在原底色上看不出来的错误。</p>
+<p><strong>怎么跑：</strong>项目页提供论文和样例，论文示例用 Gemini 图像 API 生成额外视图，未确认整套流程有可直接安装的版本。 <a href="https://lab.miyang.cn/synthetic-triangulation-matting">作者项目页与对照图</a> · <a href="https://arxiv.org/abs/2612.02063">论文</a></p>
+<p><strong>8. WebVibe 教模型复现网页交互，用浏览器检查点下去发生了什么</strong></p>
+<p><strong>进展：</strong>腾讯团队把页面截图、文字和素材对应到多页网站。训练用浏览器回放路径和组件动作，并把操作前后的不同画面作为反馈。</p>
+<p><strong>值得试：</strong>值得把它的验收办法拿来测其他生成工具：从同一张页面稿出发，点开弹窗、切标签、走到下一页再返回，看状态有没有按预期保留。比对一张首页截图更容易发现实现漏项。</p>
+<p><strong>怎么跑：</strong>MIT 仓库有训练入口和配置；本地训练说明引用独立的 InteractiveCoder 检查点路径，未在这份发布中核实可下载的成品权重。 <a href="https://github.com/Tencent/WebVibe">官方仓库</a> · <a href="https://arxiv.org/abs/2611.34292">论文与评测</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-07</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-07</guid>
 <pubDate>Mon, 07 Dec 2026 01:50:37 GMT</pubDate>
