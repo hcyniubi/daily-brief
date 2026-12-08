@@ -7,6 +7,41 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-08</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 02:46:04 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 扩展坞中间还能拔出一个扩展坞</strong></p>
+<p>安克今年推出的 Nano 13 合 1，桌上可以接显示器和网线，给笔记本供电最高 100W。拨一下顶端，能拆出一个独立的 6 合 1 USB-C 小集线器带走。值得看的是分工：经常用的线留桌上，出门取走的那块也还能读卡和接屏。 <a href="https://corp.ankerjapan.com/news/598">看拆装示意与接口表</a></p>
+<p><strong>2. 这本书的正文，是打印它自己的代码</strong></p>
+<p>Darius Ou 和 Benson Chong 用柔性 TPU 打印《Manual》，把自己的一部分 G-code 做成书里的凸字。书在热床上一次打印成册。点开看书脊和翻页图，最有意思的是打印层纹怎样变成书的一部分。 <a href="https://www.hyperpre.ss/manual/">看设计师的成品图</a></p>
+<p><strong>3. 白天翻修旅馆，晚上发现墙后不太对劲</strong></p>
+<p>《There Are No Ghosts at the Grand》定于 12 月 9 日以 Game Preview 登陆 PC Game Pass。白天修一间英式旅馆，晚上同一处地方变成怪谈现场，还有音乐剧式的段落。看看同一套装修场景怎么在昼夜之间换玩法。 <a href="https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/">看游戏介绍</a></p>
+<p><strong>4. 一个把 PSD 兼容问题列出来的开源编辑器</strong></p>
+<p>Patchy 的 Windows 便携包可以解压使用。12 月更新修了 PSD 兼容性报告对旧文件图案数据的误报，还支持把 Photoshop 模板打开成新的未命名文档。先拿有蒙版、文字和样式的 PSD 副本打开，看看哪些层需要回 Photoshop 才能继续改。 <a href="https://github.com/SethRobinson/Patchy/releases">看更新与下载</a></p>
+<p><strong>5. 给十八世纪的海图接上可搜索的文字</strong></p>
+<p>美国国会图书馆 11 月把志愿者转录的文字并回《The Atlantic Neptune》海图馆藏。翻的时候可以先找纸面上写得很小的地名，再用检索跳到其他图版；同时也能看到航海图曾经怎样把水深、海岸轮廓和港口注记挤在一页。 <a href="https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/">打开馆藏更新与地图入口</a></p>
+<p><strong>6. 三条软拉链拉在一起，就成了一根硬杆</strong></p>
+<p>麻省理工的 Y-zipper 用三个方向的齿互相咬住，展开时各条能弯，合上就能撑起结构。演示里最好看的是一大根支撑怎么散回三条软条，能直观看出它为什么适合需要收起来的结构。 <a href="https://hcie.csail.mit.edu/research/y-zipper/y-zipper.html">看机构视频和剖面</a></p>
+<p><strong>7. 折叠屏合上时，屏幕弯到哪去了</strong></p>
+<p>iFixit 给 iPhone Duo 拆解配了一段铰链示意。外壳能合平，内屏却在铰链里留出水滴形的弯曲空间；一排像金属表带的关节分担折叠。先看三维剖面，再看清空后的机壳，比单看零件平铺更容易理解。 <a href="https://www.ifixit.com/News/119895/iphone-duo-teardown">看折叠剖面与拆机照片</a></p>
+<p><strong>8. 给 1924 年的火星默片重新配一条声音</strong></p>
+<p>Cities and Memory 为《Aelita: Queen of Mars》创作的新原声 12 月 7 日上线。最有意思的是听新的声音怎么贴上老默片的布景和剪辑；可以挑一段先静音看，再开声音看一遍。 <a href="https://citiesandmemory.com/aelita/">听项目原声</a></p>
+<p><strong>9. Obsidian 合并两篇笔记时，可以保留原件</strong></p>
+<p>12 月桌面抢先版 1.16.0 给笔记合并加了「Into new note」。整理零散摘录时，先把内容合到新文件，两篇原稿不动。文件、搜索和标签面板也能固定或拖出侧栏，适合整理资料时同时开两处。 <a href="https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/">看桌面抢先版说明</a></p>
+<p><strong>10. 一台显示器在 1440p 600Hz 和 HD 1100Hz 之间切换</strong></p>
+<p>三星 11 月公布的 Odyssey G6 G60H，把刷新率和分辨率做成了两个档。看点是 1100Hz 来自切到较低分辨率，原生 QHD 档最高 600Hz。这比单看宣传数字更能说明它把资源花在哪儿。 <a href="https://news.samsung.com/us/samsung-launches-odyssey-g6-worlds-first-1100hz-gaming-monitor/">看两档规格和限制</a></p>
+<p><strong>11. 沿苏州河看水闸、厂房和外白渡桥</strong></p>
+<p>上海今年开了《从元代水闸到外白渡桥》历史文化展，近 200 件文物和展品加上影像和数字互动。最值得从元代志丹苑水闸看起：遗址是在施工时意外挖到的，接着再看同一条河如何变成近代工厂的运输线。 <a href="https://www.shanghai.gov.cn/nw17239/20260710/d717241e6d304a18a4640c3f6a422cb9.html">看展品和展览介绍</a></p>
+<p><strong>12. 用 iPhone 给已有的相机 RAW 做一遍暗房式调整</strong></p>
+<p>Halide Mark III 今年增加了独立照片编辑功能，除了 iPhone 文件也支持一些相机 RAW，包括 Nikon NEF 和 Fujifilm RAF。可以在同一张逆光照上试 Tone Fusion，盯住窗外高光和人脸阴影，看拉回来之后还剩多少层次。 <a href="https://apps.apple.com/us/app/halide-mark-iii-pro-camera/id885697368">看格式和功能</a></p>
+<p><strong>13. 把光速调快一万倍，看旅行者 1 号的信号飞回来</strong></p>
+<p>NASA 更新了《Eyes on the Solar System》，用一段交互模拟展示旅行者 1 号和地球之间的一个光日。先把视角切到飞船，再把信号速度加快，最后从地球看它到站；比看一个距离数字更容易感觉出尺度。 <a href="https://science.nasa.gov/blogs/eyes/2026/12/01/nasas-eyes-software-november-release-notes/">打开模拟入口</a></p>
+<p><strong>14. 《地平线 6》在同一座体育场摆了两条不同的路线</strong></p>
+<p>12 月活动把 Yukimi 体育场做成计时和漂移两条路线，也添了野生动物摄影挑战。想试车可以先用同一辆车跑两条线路：前一条看能不能稳定贴线，后一条更容易看出车尾何时脱开、能不能接住。 <a href="https://forza.net/news/forza-horizon-6-series-8">看路线图和更新时间</a></p>
+<p><strong>15. 把发电厂留下，让涡轮厅变成公共客厅</strong></p>
+<p>美国康涅狄格的 Manresa Wilds 今年公布最终方案，拟把旧发电厂和封闭海岸改成公共公园。效果图先看烟囱下面怎么留出遮阴和下水空间，再看原涡轮厅为什么保留整块高空间；项目目前是分期推进的规划。 <a href="https://www.manresawilds.org/the-park/power-plant">看建筑剖面与效果图</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-07</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-07</guid>
 <pubDate>Mon, 07 Dec 2026 02:04:48 GMT</pubDate>
