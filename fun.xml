@@ -7,6 +7,41 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-09</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 02:58:32 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 三维扫描仪自己带了块能修模型的屏幕</strong></p>
+<p>Revopoint 11 月推出的 MIRACO 2 在众筹，6 英寸屏上就能扫描、预览和做初步处理，现场不必来回看电脑。最值得看的不是宣传图里完整的网格，而是扫到背面时，操作者怎么发现漏扫、补一圈，再在机器上检查结果。 <a href="https://global.revopoint3d.com/en-de/blogs/news/revopoint-launches-miraco-2-on-kickstarter-scan-in-one-create-with-agents">厂商演示与说明</a></p>
+<p><strong>2. 把手写字的毛边一起装进字体文件</strong></p>
+<p>Glyphwriter 能把写在模板格子里的拉丁字母扫描出来，在浏览器里描边并导出 TTF。可以故意用一支快没墨的笔写几个字母，再试着打成一行，刚好能看出哪些漏白留在了字形里，哪些在缩小后消失了。 <a href="https://giannacrisha.github.io/glyphwriter/">在线试做</a> · <a href="https://github.com/giannacrisha/glyphwriter">作者源码</a></p>
+<p><strong>3. 《深海迷航 2》来了片需要贴着海底走的焦油区</strong></p>
+<p>抢先体验版的首个大更新 Tar Trek 已上线：新增焦油三角洲、故事章节和 Tadpole 的 FROG 底盘。预告里最有区别的是载具移动方式，原来一直在水里漂，现在可以看它怎么用脚跨过海底的凹凸。 <a href="https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update">工作室更新与演示</a></p>
+<p><strong>4. 在刘海粟美术馆看漫画怎么从报纸走到今天</strong></p>
+<p>上海首展把百年漫画和原刊、历史文献一起摆出来。从《时局全图》看到丰子恺，再到后来的连载，留意同一种夸张手法怎么随着版面变化：一张新闻画、一个小方格、几格连着的故事，各有各的画法。 <a href="https://whlyj.sh.gov.cn/yshd/20261106/66296a9919534fd4afc618bd90ae1b66.html">上海文旅展览介绍</a></p>
+<p><strong>5. 手吹玻璃组成一座亮着灯的树林</strong></p>
+<p>印度工作室 klove 在今年的 Design Miami 展出了 Enchanted Forest，用手吹玻璃做花苞、蘑菇和枝杈。展图值得放大看的是枝条的转折和接点：透明材料一亮，这些原本会藏在物件背面的结构也变成了造型。 <a href="https://designmiami.com/fair/miami-2026">展会作品介绍</a></p>
+<p><strong>6. 截图堆了几百张，ShareX 可以按里面的字找</strong></p>
+<p>ShareX 22.5 换了本地 OCR，并在历史设置里加了截图文字搜索选项。最直接的试法是连截几张窗口，只记住某张截图里的错误提示，然后回历史搜其中两个词。它还加了能导入、导出精灵图表的像素编辑器。 <a href="https://getsharex.com/changelog.html">官方更新日志</a></p>
+<p><strong>7. 四千年前的泥信封，不拆也能读</strong></p>
+<p>今年的文物研究用一台可带进博物馆的 CT 给封在泥壳里的泥板做三维扫描。看论文图里怎么把内外两层分离：真正费工的是找到内层泥板表面上几乎被外壳贴平的楔形笔画。 <a href="https://www.nature.com/articles/s40494-026-02568-7">论文与扫描图</a></p>
+<p><strong>8. 这台合成器里，真的有八根钢片在振动</strong></p>
+<p>KORG phase8 用八个机械振子发声，仍然可以用电子方式控制音色和音序。11 月出了新的固件和配套软件。看官方演示时记得开声音：手指碰到钢振子，就能物理改变一个音的衰减，听感跟拧旋钮不一样。 <a href="https://www.korg.com/us/products/dj/phase8/">产品演示与版本记录</a></p>
+<p><strong>9. 用一只饮料罐，拍一张要等几个月的照片</strong></p>
+<p>罗得岛摄影中心的 SlowPhoto 项目新增标准 12 盎司罐身版。长曝光会把太阳每天走过的弧线叠在一张纸上。照片里的空隙也有信息：一段阴天可能只留下一截断线。 <a href="https://www.riphotocenter.org/update-from-the-director-december-2026/">摄影中心的针孔罐说明</a></p>
+<p><strong>10. 一趟水星任务带了两台飞船，到地方才散开</strong></p>
+<p>BepiColombo 已进入水星轨道，ESA 计划 12 月 9 至 10 日让两台轨道器分离。动画值得看中间那段：一路像一摞积木叠着飞，接下来才分到各自的轨道，分别看行星本身和它周围的磁场环境。 <a href="https://www.esa.int/media/about-us/directorates/science/bepicolombo-entering-orbit-around-mercury">ESA 入轨动画</a> · <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december">分离计划</a></p>
+<p><strong>11. 定格片里的场景、假脸和衣服能摆满一场展</strong></p>
+<p>洛杉矶电影学院博物馆 12 月 12 日起展出 LAIKA 的偶、布景、服装和道具。翻展览页时可以拿《鬼妈妈》《魔弦传说》的成片印象比一比：银幕上看着像一栋真的房子，摆到台面上，墙皮、衣料和木纹都得重新选尺度。 <a href="https://www.academymuseum.org/exhibitions/hidden-worlds-the-films-of-laika">博物馆展览页</a></p>
+<p><strong>12. 给 Windows 桌面做几个可切换的文件抽屉</strong></p>
+<p>DeskBox 可以把磁盘上的原有文件夹映射成桌面小组件，不用搬文件。11 月的 1.6 版把文件夹等组件收进了可合并的标签组。拿下载和截图目录做两个标签，比重新把文件堆抄一遍省事。 <a href="https://github.com/Tianyu199509/DeskBox">Windows 项目主页</a> · <a href="https://github.com/Tianyu199509/DeskBox/releases">1.6 版本记录</a></p>
+<p><strong>13. 《流放之路 2》结束抢先体验后，可以免费开一局</strong></p>
+<p>官方公布 1.0 于 12 月 11 日推出，正式版采用免费游玩模式，还预告了暗影职业。如果一直等它转免费，可以先看游戏首页的新职业预告，判断那种近身找角度的打法对不对胃口。 <a href="https://pathofexile2.com/en/home">官方游戏首页</a> · <a href="https://pathofexile2.com/register">正式版日期</a></p>
+<p><strong>14. 3D 打印玻璃换个方向掰，强度差了四倍多</strong></p>
+<p>11 月发表的一项实验里，同组玻璃样件两种受力方向的平均弯曲强度约为 50.5 和 11.6 MPa。论文的断口图能看出为什么：挤出层表面的凹沟会集中应力，裂纹更容易从沟底起头。 <a href="https://ceramics.onlinelibrary.wiley.com/doi/10.1111/jace.71354?af=R">论文与断面照片</a></p>
+<p><strong>15. 在浏览器里拨个旋钮，听见波形变了</strong></p>
+<p>今年启动的 PlasticSynth 做了一套可直接打开的网页乐器，还有用小实验讲合成、节奏和采样的 Academy。可以先用同一个音换几个波形，听哪一种更薄，再把滤波器拉下来，听它们什么时候变得几乎分不出来。 <a href="https://plasticsynth.com/about">浏览器乐器和课程入口</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-08</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-08</guid>
 <pubDate>Tue, 08 Dec 2026 02:46:04 GMT</pubDate>
