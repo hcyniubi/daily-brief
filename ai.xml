@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-09</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 01:57:40 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Cohere 开放两档语音转写模型，最小 4.5 亿参数</strong></p>
+<p><strong>进展：</strong>Transcribe 2 有 2B 和 Nano 450M 两档，支持普通话、英语、日语等 14 种语言，可输出逐词时间戳。逐字稿保留重复和语气词，清稿模式会去掉它们。</p>
+<p><strong>值得试：</strong>拿同一小段夹杂英文软件名的中文录音试两档。专有名词错几个，比总错字率更能决定这模型适不适合日常听写。做字幕时再看看逐词时间戳会不会在停顿处抢拍。</p>
+<p><strong>怎么跑：</strong>两档权重都是 Apache 2.0。官方离线示例用 Transformers，要求 Python 3.11+；模型卡另列了社区的 MLX 和 GGUF 实现。 <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0">2B 模型卡</a> · <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano">Nano 模型卡</a> · <a href="https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0">官方在线体验</a></p>
+<p><strong>2. HappyWan 上了 ComfyUI 合作节点，单次可生成最长 45 秒</strong></p>
+<p><strong>进展：</strong>阿里云将文生视频、首尾帧控制、多素材参考和视频续写放在同一个模型里，提供 480p、720p 和 1080p。</p>
+<p><strong>值得试：</strong>用同一个角色参考和首尾帧，做一段 8 秒、一段 30 秒。先看长片里衣服细节和场景布局从什么时候开始漂，再决定哪些镜头值得一口气生成。</p>
+<p><strong>怎么跑：</strong>Comfy 的官方合作节点调用云端服务，阿里云也有独立 API；目前未见公开下载的权重或本地许可。 <a href="https://comfy.org/happywan/">Comfy 入口</a> · <a href="https://www.alibabacloud.com/help/en/model-studio/happywan-video-generation-api-reference">阿里云 API 说明</a></p>
+<p><strong>3. ManyUp 用多个视角让同一物体的分割边缘对得上</strong></p>
+<p><strong>进展：</strong>KAIST 团队把不同照片里落在同一片三维表面上的特征合起来，提高特征图的分辨率。做多视角分割时，可以改善同一部件换角度后边界不一致的问题。</p>
+<p><strong>值得试：</strong>拍一个有细腿或把手的物件，拿四个角度跑作者的样例，和原始 DINOv3 特征图对照。细部能否连贯，比整体特征图看起来更清楚更重要。</p>
+<p><strong>怎么跑：</strong>官方仓库提供 PyTorch 推理与 3.4 MB 的 ManyUp 权重。代码 Apache 2.0，权重 CC BY-NC 4.0；完整示例还需 DINOv3 和需申请访问的 VGGT-Omega，分别适用各自条款。 <a href="https://cvlab-kaist.github.io/ManyUp/">项目对比图</a> · <a href="https://github.com/cvlab-kaist/ManyUp">代码和权重入口</a></p>
+<p><strong>4. Ling-3.2-flash 开放 FP8 权重，能同时读图、视频和文本</strong></p>
+<p><strong>进展：</strong>inclusionAI 公布旗舰多模态 MoE，模型卡标注 560B 总参数、每个 token 激活 25B，部署配方可把上下文从约 26 万扩展到约 105 万 token。</p>
+<p><strong>值得试：</strong>给它一段带设置菜单的录屏，要求输出每次设置变更和对应的画面证据；再用只给截图的版本对照，看看视频输入能不能少漏掉中间状态。</p>
+<p><strong>怎么跑：</strong>权重 MIT，模型卡提供 SGLang 和 vLLM 配方。百万上下文的官方 SGLang 示例列出 8 张 H200 级 GPU，另有 Blackwell 节点配置；25B 激活量不能拿来估算整套权重的显存。 <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash">模型卡与部署</a> · <a href="https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.2-flash">SGLang 部署指南</a></p>
+<p><strong>5. Omni-H3-AV 修老片时，尽量把音乐留在声轨里</strong></p>
+<p><strong>进展：</strong>上海交大团队公开了音视频修复项目。画面分段处理时试图压住接缝的颜色跳变；声音根据内容分别处理人声与音乐，避免把伴奏和乐器泛音一起降掉。</p>
+<p><strong>值得试：</strong>官方演示里有《马路天使》的唱段，切换原声和修复声，重点听二胡尾音会不会被吃掉。再看连续镜头里冷暖色是否在接缝处突然跳一下。</p>
+<p><strong>怎么跑：</strong>官方仓库代码 MIT，提供 CPU 音频工具和网页样片；未核实完整修复权重的可下载性。项目披露的一次三分钟完整演示约用 55 GB 加速器显存，网页样片不需要本地跑模型。 <a href="https://redroman.github.io/Omni-H3-AV/">交互样片</a> · <a href="https://github.com/RedRoman/Omni-H3-AV">工具与代码</a></p>
+<p><strong>6. Bielik 11B v3.2 技术报告公开，同一个模型也能给选项打分</strong></p>
+<p><strong>进展：</strong>波兰团队 12 月 8 日详述了 11B 模型的后训练改动。除了对话和工具调用，它可以按指定选项输出分布，并提供多个推理强度。权重在 11 月下旬已开放。</p>
+<p><strong>值得试：</strong>做个波兰语或英语的工单分类小样本，把信息不足的工单单独留出来。看最高概率是否能区分明确和模糊工单，再决定什么时候交给人处理。</p>
+<p><strong>怎么跑：</strong>Apache 2.0。官方有 GGUF 量化供本地运行；需要通过接口获取结构化工具调用与推理字段时，模型卡另给了 vLLM 解析器。 <a href="https://www.bielik.ai/en/blog/bielik-11b-v32-reliable-tool-use-adjustable-reasoning-and-a-built-in-decision-model">技术发布</a> · <a href="https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct">模型卡</a> · <a href="https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct-GGUF">官方 GGUF</a></p>
+<p><strong>7. Spirit v1.8 放出两套机器人操作权重，可先离线回放</strong></p>
+<p><strong>进展：</strong>千寻智能公开 Moz1 基础权重及基于 DROID 数据微调的 Franka 版本。团队报告，新版用 500 小时数据预训练时的动作预测误差低于旧版用 5,000 小时训练的结果。</p>
+<p><strong>值得试：</strong>用仓库的离线回放看抓瓶子或开抽屉的动作。比起挑成功片段，更有用的是找物体一被遮住就开始偏离的例子，看看失误集中在哪个阶段。</p>
+<p><strong>怎么跑：</strong>模型权重 Apache 2.0，官方 PyTorch 代码 MIT。Franka 目录有 DROID 离线回放；接真机还需对应的机械臂、相机和控制环境。 <a href="https://github.com/Spirit-AI-Tech/spirit-v1.8">官方代码</a> · <a href="https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1">Moz1 权重</a> · <a href="https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Franka">Franka 权重</a></p>
+<p><strong>8. 首尔驾驶世界模型，可以从同一条街上的不同车辆看同一场景</strong></p>
+<p><strong>进展：</strong>NAVER AI Lab 与 KAIST 的研究将真实首尔街道、交通行为模拟和视频生成接在一起。先设定路上车辆如何行动，再生成不同车位和时刻的画面。</p>
+<p><strong>值得试：</strong>看演示切换车视角时，道路标线、邻车位置和转向是否仍然对得上。交通模拟最怕换机位就换了一套世界，这个比画面够不够像实拍更能检验它的价值。</p>
+<p><strong>怎么跑：</strong>目前能看作者仓库内的三分钟演示与论文。仓库标为 Apache 2.0，推理代码和模型均标注待发布，权重许可尚未确认。 <a href="https://github.com/naver-ai/seoul-drive-model">官方演示与仓库</a> · <a href="https://arxiv.org/abs/2612.11222">论文</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-08</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-08</guid>
 <pubDate>Tue, 08 Dec 2026 01:26:25 GMT</pubDate>
