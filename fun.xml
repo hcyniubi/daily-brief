@@ -7,6 +7,41 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-10</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 02:13:29 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 这只打印怀表，连走时用的游丝都打印了</strong></p>
+<p>Nerdy3D 把机械怀表做到了苹果大小，透过侧窗能看到齿轮和擒纵机构，表盘还能夜光。视频里最值得看的是他怎么调摆轮：改的是摆动的快慢，不是给表针偷偷加个电机。 <a href="https://www.youtube.com/watch?v=2I1gO858bkY">原作者视频</a></p>
+<p><strong>2. 一套图标换配色，可以保留颜色之间的关系</strong></p>
+<p>Inkscape 1.5 的测试版加入选区重着色，可以成组调整颜色，还能让文字绕着物件轮廓走。拿一组有明暗层次的 SVG 试试，看看整体换色时能不能留住原先的层次。 <a href="https://inkscape.org/news/2026/12/02/calling-for-testers-for-inkscape-15alpha/">Inkscape 发布说明</a></p>
+<p><strong>3. 《Warframe》去了 Tau，还能在休息室坐下来打牌</strong></p>
+<p>12 月 9 日上线的 Tau 是一次大型免费更新。官方补丁里还有个容易漏掉的细节：Portau 是游戏里第一套官方卡牌玩法，得分取决于牌和周围格子的位置关系，打累了可以去 Lastbloom Lounge 找张桌子。 <a href="https://www.warframe.com/en/patch-notes/pc/45-0-0">Warframe 官方补丁</a></p>
+<p><strong>4. 在宝龙美术馆看《大闹天宫》是怎么做出来的</strong></p>
+<p>上海宝龙美术馆的《东方光影志》把《大闹天宫》的创作脉络和后来的跨媒介作品放在一起。适合先看老动画如何用戏曲式的轮廓与色块把角色立住，再去看这些造型被挪到今天的媒介里还剩下什么。 <a href="https://www.powerlongmuseum.com/exhibition_detail/144.html">宝龙美术馆展览页</a></p>
+<p><strong>5. 在浏览器里长一簇会变色的金属晶体</strong></p>
+<p>Luis Bizarro 的 WebGPU 小作品 Bismuth 从一块阶梯形晶体开始。点到哪里，那里就冒出一块新晶体，颜色从银色慢慢过到金、紫和蓝。拖着转一圈，比光看截图更容易发现它的层层台阶。 <a href="https://webgpu.toys/bismuth/">打开互动作品</a></p>
+<p><strong>6. 同一趟掠过地球，拍出了两种完全不同的照片</strong></p>
+<p>欧罗巴快船用热成像仪拍到了南美洲，也在离开时转身，用平时识别星星的导航相机拍下弯月形的地球。看 NASA 并排放的图：一张能读出冷热，另一张只剩太阳擦亮的一道边。 <a href="https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/">NASA 图集</a></p>
+<p><strong>7. 先像做衣服一样打版，再浇三米长的混凝土梁</strong></p>
+<p>MIT 把优化后的梁体拆成平面布片，缝成模具，再用木架撑住浇筑。样梁设计承重与对照梁相同，用了约三分之一的混凝土和一半的钢筋。成品照里还看得出布模受重后下垂的弧度。 <a href="https://news.mit.edu/2026/fabric-molds-could-bring-material-saving-concrete-beams-within-reach-1106">MIT 实验照片和说明</a></p>
+<p><strong>8. 把实体 MIDI 控制器的固件，装进 iPhone 和 iPad</strong></p>
+<p>LinnStrument 的付费应用运行的是硬件用的那套固件，触摸音垫后横滑能弯音，上下滑能改音色。比起再下一台合成器，它更像把一块原本需要实体控制器的演奏界面搬到了玻璃上。 <a href="https://apps.apple.com/tw/app/linnstrument/id6829040906">App Store</a></p>
+<p><strong>9. 凭一张图，把答案圈在地图的一个格子里</strong></p>
+<p>Bellingcat 的 12 月地图谜题不要求你输入城市名。你可以在地图和卫星图之间切换，最后用一个方格提交答案。先看图片里的道路和建筑怎么排列，再缩小范围，猜对城市只是第一步。 <a href="https://challenge.bellingcat.com/december-2026/7/">打开第七天谜题</a></p>
+<p><strong>10. 把歌单做成能拿起来刷一下的东西</strong></p>
+<p>Matthew Harmon 做了一台机器人外壳的树莓派点唱机，用 NFC 触发本地音乐。设计最有趣的地方是把选歌从屏幕菜单变成了一个动作：拿起对应的标签，往机器上一碰。 <a href="https://magazine.raspberrypi.com/articles/nfc-music-player">树莓派官方杂志项目</a></p>
+<p><strong>11. 苹果带屏音箱拆起来，底座和屏幕像两家人做的</strong></p>
+<p>iFixit 拆 HomeView 时发现，底座颇有 HomePod 那种分模块的味道；拆到屏幕一侧，排线接头和扬声器却都吃了胶的亏。看他们试图把扬声器完整取下那一段，就知道为什么外壳开得开，零件还未必换得了。 <a href="https://www.ifixit.com/News/120317/homeview-teardown-a-surprising-step-backward">iFixit 实拆</a></p>
+<p><strong>12. Windows 文件管理器左右分栏，各自保留标签页</strong></p>
+<p>开源项目 FilesMate 这几天有更新，左右窗格可以各开一组标签，固定后下次还能回到原来的窗格。可以先下载便携版，不必设成默认管理器：左边开源素材，右边开导出目录，试试预览和批量改名能不能省来回切换。 <a href="https://github.com/DieDust/FilesMate/releases">FilesMate 发布页</a></p>
+<p><strong>13. 一桩激光专利争执，翻出了发明人的第一本笔记</strong></p>
+<p>美国国会图书馆 12 月公开了一篇馆藏文章，把 Gordon Gould 的笔记、后来的复印件和诉讼证物放在一起。最有意思的是看同一本笔记如何从随手记下的想法，变成多年后不得不解释日期和版本的证据。 <a href="https://blogs.loc.gov/manuscripts/2026/12/the-poetry-of-lasers-and-gordon-goulds-notebook-1/">美国国会图书馆馆藏文章</a></p>
+<p><strong>14. 一只 67W 旅行充电器里，几种插头怎么互相让位</strong></p>
+<p>ChargerLAB 拆了绿联 X576。外面是多规格插头、三个 USB 口和一块状态屏，拆开才能看见插脚如何用机械互锁，以及几块电路板怎么叠着给滑动部件腾空间。 <a href="https://www.chargerlab.com/teardown-of-the-ugreen-67w-gan-travel-ultra-fast-charger/">ChargerLAB 拆解图</a></p>
+<p><strong>15. 《雷顿教授》新作里，解谜解着解着就把镇子修起来了</strong></p>
+<p>LEVEL5 公布的《雷顿教授与蒸汽新世界》发售日是 12 月 10 日。舞台是座靠蒸汽技术发展起来的发明小镇，有些谜题解完会给镇上设施升级；预告片里可以先看看这次的街景和机械装置。 <a href="https://www.layton.jp/jouki/en-us/">LEVEL5 官网与预告片</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-09</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-09</guid>
 <pubDate>Wed, 09 Dec 2026 02:58:32 GMT</pubDate>
