@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-10</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 01:24:52 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Ideogram 4.6 Dev 放出可下载权重，ComfyUI 已合入本地支持</strong></p>
+<p><strong>进展：</strong>9.3B 的同一套权重能文生图，也能按文字编辑已有图片。ComfyUI 的 Snapback 节点可以把未改区域的原图像素放回去。</p>
+<p><strong>值得试：</strong>拿一张有文字、反光和细纹理的图，连续改三次同一个物件，对照开启和关闭 Snapback 后，非编辑区有没有漂。</p>
+<p><strong>怎么跑：</strong>官方 BF16 支持 Diffusers；FP8、NF4 可用官方推理代码，官方称两种量化都能整模放进单张 24 GB 卡。ComfyUI 本地支持已合入，和收费的 Partner Node 分开。代码 Apache 2.0；权重需要接受条款，商用有营收等限制。 <a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev">官方权重</a> · <a href="https://github.com/ideogram-oss/ideogram4.6">官方仓库</a> · <a href="https://github.com/Comfy-Org/ComfyUI/pull/18322">ComfyUI 本地支持</a></p>
+<p><strong>2. Nano Banana 3 能拆图层，API 可以导出带可编辑文字的 SVG</strong></p>
+<p><strong>进展：</strong>谷歌上线了局部编辑、分层和遮挡补全。支持 SVG 输出的入口还可以保留可编辑文字。</p>
+<p><strong>值得试：</strong>拿一张带招牌、半遮挡人物和投影的海报，拆层后把人物移开，顺手改一行原文。看看补出来的背景能否用，以及文字还在不在文字层。</p>
+<p><strong>怎么跑：</strong>Gemini 可试编辑；带可编辑文字的 SVG 看 Google Flow 或 Gemini API 的分层入口。托管服务，未公开下载权重。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">谷歌发布说明</a> · <a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3">API 分层示例</a></p>
+<p><strong>3. Code Any Shape：一张图生成可改参数的 Blender 物件</strong></p>
+<p><strong>进展：</strong>4B 视觉语言模型从单图写出 GeoFunc 程序，交给 Blender 执行；作者同时放出了推理代码、权重和在线演示。</p>
+<p><strong>值得试：</strong>拿一个轮廓清晰的台灯或手柄，改生成代码里的厚度或圆角，看能不能保住整体比例。它好玩的地方是出图以后还有参数可改。</p>
+<p><strong>怎么跑：</strong>从项目页进在线演示也行；本地按官方仓库走，作者指定 Blender 5.0.1。模型与主代码 Apache 2.0，随附的部分第三方组件另有条款。 <a href="https://dyfcalid.github.io/code-any-shape/">项目与演示</a> · <a href="https://github.com/dyfcalid/code-any-shape">官方仓库</a></p>
+<p><strong>4. Magenta RealTime 3 能听着你弹，再跟着伴奏</strong></p>
+<p><strong>进展：</strong>Google DeepMind 放出了实时音乐伴奏模型，接收现场音频，可指定它主要补贝斯、鼓或其他声部。</p>
+<p><strong>值得试：</strong>不用准备完整歌曲。先用手打出四拍，再故意换个重音，听它能不能跟上；接一段吉他，则可以试试换和弦以后贝斯会怎么走。</p>
+<p><strong>怎么跑：</strong>官方 HelloA2A 面向 Apple Silicon Mac，也有音频转音频文档。代码 Apache 2.0，权重 CC BY 4.0 并附使用条款。 <a href="https://magenta.withgoogle.com/mrt3">HelloA2A</a> · <a href="https://huggingface.co/google/magenta-realtime-3">官方权重</a></p>
+<p><strong>5. AmphionLive 放出四档全双工语音模型</strong></p>
+<p><strong>进展：</strong>团队公开了技术报告、0.6B 到 9B 的四档模型和语音代理框架；对话时可以打断模型，框架也可把任务交给外部编码工具。</p>
+<p><strong>值得试：</strong>说到一半故意停住，接着追加一句；再在模型回答中途纠正一个名词。这比单看回答快不快，更容易测出它能不能管好双方的话轮。</p>
+<p><strong>怎么跑：</strong>官方网页可听演示，仓库有本地运行入口；型号页有共享 Talker 以及部分 MLX、FP8 变体。仓库列明代码与模型贡献按 Apache 2.0 发布，衍生模型另查各自底座条款。 <a href="https://github.com/AmphionTeam/AmphionLive">官方仓库</a> · <a href="https://huggingface.co/AmphionLive">模型合集</a></p>
+<p><strong>6. SANA-Video 2.5 开放基础版和少步版，同步生成立体声</strong></p>
+<p><strong>进展：</strong>NVlabs 公布 5 至 15 秒、1344×768 的文生视频模型，输出 32 kHz 立体声。基础版之外有 4 或 8 步的蒸馏版。</p>
+<p><strong>值得试：</strong>先做一个 5 秒、声音必须卡准画面的镜头，比如一颗球弹两次、第二次滚进画外。两版用同一个提示词，比较落地声和时间点。</p>
+<p><strong>怎么跑：</strong>可先用官方在线演示。官方文档的默认 5 秒 BF16 配置约需 46 GB 显存。模型卡标注权重 Apache 2.0；官方说明少步版及 MiniMax 音频 VAE 的使用还涉及 MiniMax H3 社区条款。 <a href="https://nvlabs.github.io/Sana/docs/sana_video25/">运行文档</a> · <a href="https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5">官方权重及条款</a></p>
+<p><strong>7. Sage-Evolve-35B 可下载，项目公开了模型如何按失败案例迭代</strong></p>
+<p><strong>进展：</strong>上海人工智能实验室团队发布 35B MoE 权重及配套框架。框架把测试暴露的问题变成训练实验，再用隔离的测评检查这一轮改动。</p>
+<p><strong>值得试：</strong>同一批资料给底座和后训练版各跑一次：塞进两份口径冲突的长文档，让它们找出矛盾并定位原句。结果比总分更能看出改进在哪里。</p>
+<p><strong>怎么跑：</strong>官方模型卡列出 Transformers、vLLM 和 SGLang；模型权重 MIT，硬件配置以实际精度和上下文长度为准。 <a href="https://huggingface.co/internlm/Sage-Evolve-35B">官方模型卡</a> · <a href="https://github.com/InternLM/Sage-Evolve">训练框架</a></p>
+<p><strong>8. FLUX 3.1 Video 可以把图、视频和音频一起当参考</strong></p>
+<p><strong>进展：</strong>Black Forest Labs 的新版支持混合参考输入，也能用提示词改已有视频。可以分别指定哪份素材约束人物、场景、动作或声音。</p>
+<p><strong>值得试：</strong>分别给一张道具图、一段运镜和一段短音轨，要求保留道具轮廓与镜头运动。先测一个短镜头，再看哪种参考最容易被忽略。</p>
+<p><strong>怎么跑：</strong>首发走 BFL API，提供快档和质量档。未提供公开可下载权重，企业授权和微调另行洽谈。 <a href="https://bfl.ai/blog/flux-3-1-video">BFL 发布说明</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-09</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-09</guid>
 <pubDate>Wed, 09 Dec 2026 01:57:40 GMT</pubDate>
