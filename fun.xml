@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-11</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 02:44:11 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 把墨水屏翻开，左页读书，右页写字</strong></p>
+<p>InkLeaf 用铰链并排接上两块 10.3 英寸 E Ink Carta。看官方演示里，读到哪儿就在哪一页旁边写，不必贴着书页挤注释框，也不用缩窄 PDF。团队计划 2027 年 1 月 26 日启动众筹，目前还不是现货。</p>
+<p><a href="https://useinkleaf.com/">InkLeaf 实机演示与规格</a></p>
+<p><strong>2. 3D 打印机换完喷头，接着在塑料上镀铜</strong></p>
+<p>Johnson Che 给一台 Voron 加装喷涂、供液和电镀工具，让打印机构在塑料件上沿预定路线形成铜线。最好看的是四个工具头各自回到磁吸停靠位的片段。作者也贴出了线阻实测，正好能看到这台原型离电路板有多远。</p>
+<p><a href="https://faradaic-printer.netlify.app/">Faradaic 原型、过程视频和数据</a></p>
+<p><strong>3. 《GT7》把经典 Autumn Ring 拉出了一条 8.7 公里长线</strong></p>
+<p>免费更新 Spec IV 第二部分让经典 Autumn Ring 回归，除了那个标志性的绕圈弯和 Mini 短线，还有 8.723 公里的 GP 布局。可以先跑一圈短线找回节奏，再换 GP 看同一座赛道怎么从连弯练习变成长距离比赛。</p>
+<p><a href="https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/">PlayStation 官方更新说明</a></p>
+<p><strong>4. 用四道闪电给一株棕榈树曝光</strong></p>
+<p>上海 Fotografiska 的「风暴」开幕，展到 2027 年 2 月 21 日。先看罗伯托·乌尔卡亚那件作品：在亚马孙河床，用四道闪电在一张长达 30 米的感光纸上留下棕榈树。再对照展里新井卓的小幅银版，同样是记录现场，照片的尺寸完全改变了观看距离。</p>
+<p><a href="https://shanghai.fotografiska.com/zh/exhibitions/prixpictet">展方中文页</a></p>
+<p><strong>5. 视频暂停之后，可以往回退一帧</strong></p>
+<p>Frame Player 2 是面向 Windows 和 macOS 的播放器，支持双向逐帧，12 月 10 日有新的测试版。拿一段动作很快的录像试逗号和句号键，比拖进度条更容易找到碰撞那一帧，或对准转场接上的地方。</p>
+<p><a href="https://github.com/risenxxx/frame-player">逐帧功能与安装</a> · <a href="https://github.com/risenxxx/frame-player/releases/tag/v2.0.0-beta.89">测试版发布页</a></p>
+<p><strong>6. 转一下屏幕里的蓝闪蝶，翅膀的颜色跟着换</strong></p>
+<p>这只 Morpho didius 用高斯泼溅重建，模型能保留一点随视角变化的反光。别光把翅膀放大，从正面慢慢拖到斜侧面，看蓝色亮斑怎么从翅面滑开。</p>
+<p><a href="https://superspl.at/scene/5a0f9818">在 SuperSplat 旋转标本</a> · <a href="https://news.ycombinator.com/item?id=50807506">作者的拍摄说明</a></p>
+<p><strong>7. 一副开放式耳机，把材料功夫花在了 50 毫米振膜上</strong></p>
+<p>HEDDphone DX 用了新做的 50mm 高冲程薄层碳纤维振膜。厂商想同时把振膜做轻、做硬，又留足重放低频需要的行程。技术页有材料设计的来路；官方的 20Hz 下潜说法值得和独立测量分开看。</p>
+<p><a href="https://hedd.audio/products/heddphone-dx">DX 结构与规格</a> · <a href="https://hedd.audio/pages/thin-ply-carbon-diaphragm">薄层碳纤维振膜说明</a></p>
+<p><strong>8. 问一群人最早上网在干什么，再去档案里找回那些网页</strong></p>
+<p>美国国会图书馆 12 月分享了一次旧网寻宝：读者用便签写下最早的上网记忆，馆员再把其中的线索接到网页存档。点进去可以沿正文里的旧网页入口逛一圈，看看那些当年很普通的页面是怎么保存下来的。</p>
+<p><a href="https://blogs.loc.gov/thesignal/2026/12/surfacing-memories-of-the-early-internet-in-our-web-archives/">馆员文章与网页档案入口</a></p>
+<p><strong>9. Justice 给《GTA VI》做的配乐，可以单独听了</strong></p>
+<p>原声专辑标注 12 月 11 日发行，收的是 Justice 为游戏写的配乐，和车里 Flash FM 的电台选曲各有一套。可先试听《Flower In A Hurricane》：SZA、Tame Impala 和 King Gizzard &amp; The Lizard Wizard 都在里面，听吉他和人声怎么接进同一条复古电子声线。</p>
+<p><a href="https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134">Apple Music 原声专辑</a> · <a href="https://www.rockstargames.com/VI/music">Rockstar 游戏音乐入口</a></p>
+<p><strong>10. 同一条骑行记录，为什么换个软件累计爬升就变了</strong></p>
+<p>GradeTrace 是 iPhone 和 iPad 上读取 GPX 的付费工具。导入一条轨迹，拖动它的海拔过滤设置，看看沿途小起伏被算进去或滤掉后，累计爬升会差多少。适合拿自己走过的路线验证。</p>
+<p><a href="https://apps.apple.com/jp/app/gradetrace-gpx-elevation/id6843567836">App Store 功能页</a></p>
+<p><strong>11. 一张指向银河中心的照片，原图里有约三亿颗星</strong></p>
+<p>NASA 把罗曼望远镜首批图像之一单独做成了每日天文图。顺着页面进原图，先看那些像烟雾的暗带，再放大暗带边缘：缩略图上像一块底色的地方，放大后仍能看到密密的点。</p>
+<p><a href="https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/">NASA 每日天文图与原图入口</a></p>
+<p><strong>12. 机位怎么摆，可以拿一台虚拟相机试</strong></p>
+<p>Scene 把景别、机位、焦距和运镜拆成图解，在网页里还能自己摆相机。试着维持人物在画面里的大小，先把机位推近，再用更广的焦距补回来，背景大小和空间关系的变化比背术语直观得多。</p>
+<p><a href="https://scene.p10node.org/">Scene 摄影机位手册</a></p>
+<p><strong>13. 制鞋工厂原本的声音，撑起了一整部短片</strong></p>
+<p>Jack Orton 的《The Lift Tower》跟拍英格兰北安普顿的制鞋车间。可以留意一双鞋经过多少人的手：机器声时紧时松，手上动作却很稳，工序接工序本身就剪出了一拍一拍的节奏。</p>
+<p><a href="https://www.nowness.com/films/the-lift-tower-northampton-jack-orton/">NOWNESS 正片</a></p>
+<p><strong>14. DxO 连 iPhone 的前摄也单独做了光学校正</strong></p>
+<p>DxO 12 月 8 日更新的校正模块给六款 iPhone Pro 分别测了主摄、超广角、长焦和前摄，也补进一批相机镜头。最适合对照的是同一个超广角 RAW DNG 开关校正前后，看看墙线被拉直多少、画面边角为此裁掉多少。模块在支持的 DxO 软件内下载。</p>
+<p><a href="https://www.dxo.com/en/news/optics-modules-december-2026/">DxO 官方机型和镜头清单</a></p>
+<p><strong>15. 给麦克风哼一声，网页画出一张等高线地图</strong></p>
+<p>SOUNDTAPE 把录音的频谱当成地形：强的频率是山脊，弱的是谷。先哼一个稳住的长音，再加几个短促的拍手声，看平滑的山脊怎样被一座座尖峰切开。允许麦克风后可录制，页面支持回放和下载。</p>
+<p><a href="https://hellojomp.com/soundtape/">SOUNDTAPE 在线作品</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-10</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-10</guid>
 <pubDate>Thu, 10 Dec 2026 02:13:29 GMT</pubDate>
@@ -215,26 +265,6 @@
 <p>Ron Howard 的《Avedon》在 11 月上线，收录了摄影师的私人档案、幕后影像和合作者访谈。可以先看预告，再留意他拍时装模特和普通劳动者时，怎么用表情和姿势把两者拍出很不一样的张力。 <a href="https://www.netflix.com/tudum/articles/avedon-release-date-news">纪录片预告和介绍</a></p>
 <p><strong>15. 这副真无线耳机，连充电盒电池也能单独换</strong></p>
 <p>Fairphone 10 月推出 Fairbuds 2，耳机电池、盒子电池和外壳等可单独更换。看配件图时值得留意的是哪些接缝真的留给了维修：电池先老化以后，可以只处理那一个部件。 <a href="https://www.fairphone.com/stories/the-new-fairbuds-2-your-sound-made-better?previous_path=%2Fstories">可替换部件和产品图</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-04 样刊</title>
-<guid isPermaLink="false">urn:daily-brief:fun:sample:2026-12-04</guid>
-<pubDate>Fri, 04 Dec 2026 09:40:00 GMT</pubDate>
-<description><![CDATA[<p>1. <strong>圆周率电台</strong>：把小数位变成一直往下播的 lo-fi。配套长文还收了一张用一千亿位数字画出来的随机游走图。<a href="https://pudding.cool/projects/lopi/">听电台</a> · <a href="https://pudding.cool/2026/11/pi/">看长文</a></p>
-<p>2. <strong>Prusa INDX 换喷嘴</strong>：最多八个喷嘴轮着用，需要哪个才加热哪个。值得看它怎么用一个加热头做多色、多材料打印。<a href="https://blog.prusa3d.com/prusa-core-one-indx-orders-now-open_134915/">看换头方案</a></p>
-<p>3. <strong>先做微缩布景，再搬进游戏</strong>：《Out of Words》先手做实体偶和 1:5 布景，再扫描进 UE5。可以对照看看手工留下的凹痕在游戏画面里是什么样。<a href="https://www.unrealengine.com/developer-interviews/crafted-by-hand-out-of-words-melds-traditional-art-with-modern-tech-using-ue5">制作采访</a></p>
-<p>4. <strong>深海 600 米拍到透明头的鱼</strong>：那两颗绿球才是眼睛，可以在透明头罩下转动。MBARI 这回第一次拍到 4K。<a href="https://www.mbari.org/news/mbari-researchers-film-rarely-seen-deep-sea-barreleye-fish-in-4k/">看原片</a></p>
-<p>5. <strong>Xteink X4 Pro 磁吸墨水屏</strong>：4.3 英寸、带前光，能吸在手机背面，揭下来也能独立读书。<a href="https://www.xteink.com/blogs/product/x4-pro-faq-specs-support">看实物和规格</a></p>
-<p>6. <strong>七个车位做成实时 3D 街景</strong>：现实里有车停进去，网页模型里才会出现一辆。作者还给路面做了轮胎磨亮的痕迹和车位上的油渍。<a href="https://joseandgoose.com/writing/how-i-built-a-3d-model-of-my-block">看街景和制作过程</a></p>
-<p>7. <strong>《PRAGMATA》</strong>：一边躲敌人，一边解格子谜题打掉它的防御。这套玩法适合直接上手试，Steam 有免费试玩。<a href="https://store.steampowered.com/app/3357650/PRAGMATA/">试玩</a></p>
-<p>8. <strong>一块钛坯怎么变成表壳</strong>：先烧到接近 950°C 再冲压；表盘那段也好看，喷完漆又把小表盘铣到露出黄铜，再单独上色。<a href="https://www.hodinkee.com/articles/making-a-tudor-a-behind-the-scenes-look-from-raw-material-to-finished-product-video">工厂跟拍</a></p>
-<p>9. <strong>理光 GR IV Monochrome</strong>：把彩色滤镜从传感器上拿掉，直接拍黑白 RAW。值得看样片里细小纹理和灰阶的表现。<a href="https://news.ricoh-imaging.co.jp/rim_info2/2026/20260115_041600.html">理光发布页</a></p>
-<p>10. <strong>静安雕塑公园的四面滑梯</strong>：这件钢铝雕塑靠人滑、踩、转才动起来。展览到 12 月 31 日。<a href="https://wadeandleta.com/works/catching-feelings">现场照片</a> · <a href="https://www.ucca.org.cn/lab/shapes-of-becoming/">展览信息</a></p>
-<p>11. <strong>《挽救计划》的实体 Rocky</strong>：工作室探访能看到操偶团队怎么让一个没有脸的角色，单靠身体和几条腿把情绪演出来。<a href="https://www.iflscience.com/project-hail-mary-behind-the-scenes-how-rocky-the-alien-came-to-life-using-out-of-this-world-puppet-technology-83327">看片场幕后</a></p>
-<p>12. <strong>Steam Controller 的握把感应</strong>：握住时开陀螺仪，松手就能把手柄摆回舒服的位置，再接着瞄。比单看「有陀螺仪」更有意思的设计。<a href="https://store.steampowered.com/hardware/steamcontroller">看手柄</a></p>
-<p>13. <strong>ArcBrush 一起修整套材质图</strong>：旋转一块划痕，底色、粗糙度跟着走，法线方向也一起修正。接个 3D 预览就能看打光效果。<a href="https://arcbrush.com/press/arcbrush-1-7/">看节点示例</a></p>
-<p>14. <strong>《REPLACED》</strong>：一款横版叙事动作游戏。预告里最值得看的是像素人物怎么在有纵深的城市场景里吃到灯光，街道远近几层看得很清楚。<a href="https://store.steampowered.com/app/1663850/REPLACED/">Steam 页面</a></p>
-<p>15. <strong>从月球背面看地球落下去</strong>：月面陨石坑占了画面大半，弯弯的地球只在边上露一点。建议直接打开 NASA 原图看。<a href="https://images.nasa.gov/details/art002e021219">原图下载</a></p>]]></description>
 </item>
 </channel>
 </rss>
