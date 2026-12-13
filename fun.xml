@@ -7,6 +7,41 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-13</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-13</guid>
+<pubDate>Sun, 13 Dec 2026 03:00:48 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 《Assetto Corsa EVO》终于能开出纽北赛道了</strong></p>
+<p>0.10 的自由驾驶开放了纽北周边的 Adenau、Nürburg 和乡间公路。可以单人开、有日夜变化和背景车流。先在电脑后台放自己的歌，再进游戏兜一圈；车载界面能显示曲目和控制播放。 <a href="https://assettocorsa.gg/assetto-corsa-evo-early-access-010-out-now/">Kunos 更新与预告</a></p>
+<p><strong>2. 把 1698 年的地图当导航，逛一圈旧上野</strong></p>
+<p>摄影档案 Old Photos of Japan 新增 Time Walk，第一站是德川幕府的宽永寺。点开地图上的标记，会跳到对应地点十八、十九世纪的图像；先看寺院当年占了多大一片，再认今天上野公园周边的地名。 <a href="https://oldphotosjapan.substack.com/p/new-feature-walk-into-a-lost-japan">作者介绍与地图入口</a></p>
+<p><strong>3. 按一下 3D 打印件，表面就能换一张图</strong></p>
+<p>MIT 的 ShiftLens 在条纹图案上覆了一层微型柱状透镜。透镜层挪一点，就会放大底下另一组条纹，原来的图案随之换掉。项目演示值得看的是，提示直接出现在手碰到的地方，不用另装屏幕或供电。 <a href="https://hcie.csail.mit.edu/research/shiftlens/shiftlens.html">ShiftLens 论文与演示</a></p>
+<p><strong>4. 贴参考图的白板，也能直接转动 3D 模型</strong></p>
+<p>Kanvaz 可以把截图、视频、笔记和 GLB、OBJ 模型放进同一块离线画板。对照造型时，拖动白板上的模型就能看侧面，不用重新渲染一张参考图。12 月 8 日版也提供 Windows 免安装包。 <a href="https://github.com/p4inz-code/kanvaz/releases/tag/v9.9.12">Kanvaz 发布页</a></p>
+<p><strong>5. 在上海西岸，试新作的同时打局《星际争霸》</strong></p>
+<p>12 月 18 至 20 日的星图游戏嘉年华上，《黑神话：悟空》和《影之刃零》将参展。游戏博物馆另外做了一块千禧年主题区，现场能玩《反恐精英 1.6》《帝国时代》和《星际争霸》。 <a href="https://www.taptap.cn/moment/875394748636988841?group_id=159750">游戏博物馆参展说明</a></p>
+<p><strong>6. 把夏威夷一座岛的海岸线，拉直当乐谱</strong></p>
+<p>Stamen 把欧胡岛的海岸线摊成一条滚动长图，每公里算一拍，海岸、溪流和公路分别发声。可以在混音台上把公路静音，只听溪流，边听边看小地图上的游标绕岛走。 <a href="https://stamen.github.io/30-day-map-is-this-a-map/">打开 Oʻahu 有声地图</a></p>
+<p><strong>7. 一张卡给老 IBM PS/2 补上声卡、软驱和网卡</strong></p>
+<p>WonderMCA 用 RP2350 给采用 MCA 总线的 IBM PS/2 模拟外设。比起凑齐一套原装扩展卡，这张板可以同时扮演几种老声卡、软驱和硬盘，甚至能把老电脑的声音送到蓝牙耳机。 <a href="https://www.r3tr0.net/index.php/wondermca/">WonderMCA 作者项目页</a></p>
+<p><strong>8. 画动画时翻几帧看看，松手就回到正在画的那帧</strong></p>
+<p>iPad 上的 Procreate Dreams 2.1 把翻页器缩成可以拖动的小窗。锁住当前帧后转一下拨轮就能回看动作，放手会跳回原位。想看线条有没有抖，又不想在时间线上重新找笔画，这个改动很省事。 <a href="https://procreate.com/cn/dreams/whats-new">Procreate 演示</a></p>
+<p><strong>9. 看 iPhone 的可变光圈，拆开后到底有多小</strong></p>
+<p>iFixit 把 iPhone 18 Pro 主摄的机械光圈拆开了。文章里那段手动拨动叶片的特写，比参数更直观：这个结构缩到手机里，零件小到拆散后只能先装回一片做演示。 <a href="https://www.ifixit.com/News/119329/inside-the-tiny-unfixable-eye-iphone-18-pro-and-pro-max-teardown?frmapp=yes">iFixit 拆解与动图</a></p>
+<p><strong>10. 安迪·沃霍尔旁边，是东南亚艺术家画的广告和银幕</strong></p>
+<p>新加坡国家美术馆的《Pop after Pop》展到 2027 年 4 月 4 日。馆方图文里，沃霍尔、利希滕斯坦和 FX Harsono、Ming Wong 等人的作品放在一起；看同样的广告、漫画和电影符号，在不同地方被拿来讲什么。 <a href="https://www.nationalgallery.sg/sg/en/about/media-centre/National-Gallery-Singapore-presents-Pop-after-Pop-Art-around-Us.html">馆方展览图文</a></p>
+<p><strong>11. 切视频时，把已有文件的音轨标签直接抄过来</strong></p>
+<p>LosslessCut 的秋季更新让元数据编辑器能从另一个已打开文件复制标签。多音轨素材处理完，语言和轨名可以直接套过来；有些 HEVC 导出缺少苹果设备所需的 hvc1 标记时，界面也会提醒。Windows 可从 3.70.2 稳定版入手。 <a href="https://github.com/mifi/lossless-cut/releases/tag/v3.70.2">LosslessCut 稳定版</a></p>
+<p><strong>12. VR 追踪有死角，闲置接收器可以帮忙补包</strong></p>
+<p>面向 SteamVR Lighthouse 的开源项目 openhouse 1.0.5 给 Doorman 接收器加了中继模式：没配对设备的接收器可以补转主接收器没收到的数据。管理面板还能看每个中继帮上了多少忙，挪位置时有个量可对照。 <a href="https://github.com/YusufOzmen01/openhouse/releases/tag/v1.0.5">openhouse 1.0.5 更新</a></p>
+<p><strong>13. 这台 16 英寸笔记本，底盖做了个不用工具的卡扣</strong></p>
+<p>宏碁公布的 Vero 16 把拆机图刻在机器上，底盖卡扣打开后可更换电池和 SSD，转轴也能单独从机身拆下。值得看的是厂商把检修从哪儿开始这件事直接做进了结构里；欧洲等市场计划 2027 年一季度上市。 <a href="https://news.acer.com/acer-unveils-new-vero-16-laptop-designed-around-repairability-ai-powered-performance-and-a-commitment-to-reducing-environmental-impact">Acer 结构图与发布说明</a></p>
+<p><strong>14. 一台数码相机，外壳是长出来的</strong></p>
+<p>Sree Krishna Pillarisetti 的 Soft-Pixel 是今年获奖的设计样机：外壳由菌丝体、麻纤维和 PHA 生物塑料做成，照片在本地保存和分享。点开看近照，外壳的纤维和压制痕迹都留在了表面。 <a href="https://www.productdesignaward.eu/winners/country/2026/22888426/">Soft-Pixel 奖项图集</a></p>
+<p><strong>15. 一间卡拉 OK 包厢，伴奏每一遍都不固定</strong></p>
+<p>Dataland 的 Plus Ultra 展里，Maya Man 做了一间霓虹卡拉 OK 包厢，屏幕给唱词，模型实时生成伴奏。网页上能看幕后片和四位驻留艺术家的作品；这件最有意思的是，大家认得同一套唱词，却不一定会唱出同一首歌。 <a href="https://artsandculture.google.com/experiment/dataland-ai-artist-residency/wgGx8qzaQGOeFg?hl=en">Plus Ultra 幕后短片</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-12</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-12</guid>
 <pubDate>Sat, 12 Dec 2026 02:45:55 GMT</pubDate>
@@ -230,41 +265,6 @@
 <p>《光与影：33 号远征队》的免费更新快满一年。新区域 Verso’s Drafts 把童年的想象画进地形里，连镰刀都有糖果造型。玩完本篇就放下的话，可以先翻预告看看这张画风很不一样的图。 <a href="https://blog.playstation.com/2025/12/11/new-clair-obscur-expedition-33-content-available-today-including-versos-drafts-level/">看关卡预告</a></p>
 <p><strong>15. 用 Arduino 做一台能拧的合成器</strong></p>
 <p>Arduino 把 UNO Q 的合成器项目和以前的自制乐器放在同一篇里。往前翻还能看到把吉他、小提琴和 MIDI 控制器揉到一起的 XT Synth，适合想看看电子乐器能长成什么样的人。 <a href="https://blog.arduino.cc/2026/11/09/learn-to-make-your-own-music-with-the-arduino-uno-q-board/">看项目入口</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-06</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-06</guid>
-<pubDate>Sun, 06 Dec 2026 02:39:30 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Framework 做了把可以放在腿上用的触控板键盘</strong></p>
-<p>键盘和触控板连在一起，触控板标称 120Hz，电池可换。它还公开了外壳曲面文件，可以照着做支架。官方首批计划 2027 年一季度发货。点开先看操作演示：坐沙发上只拿这一件，移动光标和打字怎么切换。 <a href="https://frame.work/blog/pre-orders-open-for-framework-wireless-touchpad-keyboard/">看官方演示</a></p>
-<p><strong>2. 在上海看何藩之外的香港街头</strong></p>
-<p>《再构香港》展出 15 位摄影师的作品，到 2027 年 2 月 21 日。展览页已经能翻到样片：先看何藩把人放进一道硬阴影，再看有建筑背景的邵珍如何用楼梯、墙面和人物重组画面。 <a href="https://shanghai.fotografiska.com/en/exhibitions/group-exhibition-hk">看展览与样片</a></p>
-<p><strong>3. Steam Frame 拆开后，镜头屏幕是两块可取出的组件</strong></p>
-<p>iFixit 把电池所在的头带和光学部分分开，再拆出固定在磁性底座上的显示模组。值得往下翻风扇那一节：屏坏了不用拆到最深，换风扇反而要钻到主板下面。 <a href="https://www.ifixit.com/News/119488/steam-frame-teardown-were-fans-except-of-the-fan">看拆解照片</a></p>
-<p><strong>4. Windows 搜索框里直接找表格内容</strong></p>
-<p>开源工具 Lumen 用 Win+Space 唤出搜索，既能找程序和文件，也能索引本地电子表格的内容。适合试试这种情况：只记得一格里的项目名，已经忘了它在哪个工作簿。 <a href="https://github.com/seanmcmahon101/lumen">看功能和搜索示例</a></p>
-<p><strong>5. 《丝之歌》下一片地图是一座被遗忘的海</strong></p>
-<p>Team Cherry 把首个大型内容更新《Sea of Sorrow》定在 12 月 11 日，对本体玩家免费。预告里的路线会从岛屿、堡垒一路进到海面下的洞穴，想看它怎么处理纵向探索，直接跳到发布会的这段。 <a href="https://www.teamcherry.com.au/blog/its-cherry-time">看开发组发布会</a></p>
-<p><strong>6. 明治珐琅和假刺身，可以摆进同一个工艺展</strong></p>
-<p>日本国际交流基金会把明治金工、漆器和刺绣，与现代模型和食品样品放在一起。网页有七段工艺影片入口。先看展页上的仿真刺身船，再回去看金鱼作品，留意两件东西怎么做出湿润、有纵深的表面。 <a href="https://www.sg.emb-japan.go.jp/JCC/invite_superlative_artistry_2026.html">看作品与工艺影片</a></p>
-<p><strong>7. 在 iPad 上试试老式合成器的逐键力度</strong></p>
-<p>AudioKit 的 Super C80 受 Yamaha CS-80 启发，支持 MPE 和复音触后。最有意思的试法是按住一个和弦，单独加重其中一个音，听那一声怎么从其余音里浮上来。官网有音色试听。 <a href="https://audiokitpro.com/releasedsuperc80/">听开发者演示</a></p>
-<p><strong>8. 用恒星的位置和运动，看一座邻居星系的盘怎么翘</strong></p>
-<p>ESA 刚放出 Gaia 第四批数据，覆盖近 20 亿颗恒星。配套动画能直接看；再翻到大麦哲伦云那节，看视差测量怎么把原本平铺在夜空里的星点还原成一张翘曲的盘。 <a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond">看 ESA 动画与说明</a></p>
-<p><strong>9. Blender 的剪辑时间线能直接调合成节点参数</strong></p>
-<p>5.3 的视频序列编辑器可以把合成条带的节点组输入露到属性面板。比如做好一个带颗粒、暗角的效果，此后在时间线上调强弱就行，不必为了改每段素材再钻回节点图。 <a href="https://developer.blender.org/docs/release_notes/5.3/sequencer/">看 Blender 更新说明</a></p>
-<p><strong>10. 一台像小笔记本的墨水屏打字机，靠合盖结束写作</strong></p>
-<p>Zerowriter Fold 把六英寸带暖色前光的墨水屏和机械键盘做成翻盖，厂方计划 12 月先发给众筹支持者。项目页值得看的是屏幕和键盘的比例：盖子打开只有短短几行字，视线一直留在正在写的那段。 <a href="https://zerowriter.ink/">看实物和进度</a></p>
-<p><strong>11. 从纽约地铁图看到密尔沃基的老车票</strong></p>
-<p>Letterform Archive 把地铁图、交通视觉系统和老车票拉到一块展出，12 月 5 日开幕。可以从展页对比两种极小的版面任务：一张地图塞进整座城，一张车票只用几行字说明怎么坐。 <a href="https://letterformarchive.org/exhibitions/">看展页</a></p>
-<p><strong>12. 树莓派桌面的十二年，压缩成两张截图</strong></p>
-<p>Raspberry Pi 采访了桌面设计师 Simon Long，把他 2014 年接手时的桌面和今天的版本摆在一起。两张图比履历更好看：先盯任务栏，再看菜单和系统图标怎么从零散的默认件变成一套。 <a href="https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/">看对照图和访谈</a></p>
-<p><strong>13. 博物馆藏品换成会开口的网页展品</strong></p>
-<p>Google Arts & Culture 的《The Talking Museum》是驻留艺术家 Lex Fefegha 的网页实验。先随便点进一件原本不会留意的东西，试试声音能不能让你多停一会儿，再决定这种导览和墙签哪个更有意思。 <a href="https://artsandculture.google.com/experiment/the-talking-museum/XAHyUTtHIxB_tw?hl=en">打开互动展</a></p>
-<p><strong>14. 不用把语音传出去，也能在当前输入框打字</strong></p>
-<p>Handy 是用快捷键触发的本地语音转文字工具，Windows 也能用，11 月有新版本。比起拿它转一整场会议，更适合先试一条夹杂中文、英文名和碎句的工作消息，看能省几次手动改字。 <a href="https://github.com/cjpais/Handy/releases">看项目和安装包</a></p>
-<p><strong>15. 把 3D 地图的纹理扒开，看曼哈顿哪里被拍坏了</strong></p>
-<p>MIT Media Lab 的《Every Building on the Manhattan Grid》把 Google 的城市三维重建当摄影对象。网站有展览图；值得找找那些看上去像融化的楼，猜猜是遮挡、贴图错位，还是本来就没拍到。 <a href="https://www.media.mit.edu/events/exhibition-every-building-on-the-manhattan-grid/">看展览图与制作说明</a></p>]]></description>
 </item>
 </channel>
 </rss>
