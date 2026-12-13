@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-13</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-13</guid>
+<pubDate>Sun, 13 Dec 2026 01:09:24 GMT</pubDate>
+<description><![CDATA[<p><strong>1. MoBack-Turbo 换视频背景，也会重做前景受光</strong></p>
+<p><strong>进展：</strong>Orange 3DV 团队在 10 日补上 Windows、单文件 BF16/Scaled FP8 权重和官方 ComfyUI 插件。四步模型能按文字、背景参考图或编辑过的关键帧换景，不需要预先画遮罩。</p>
+<p><strong>值得试：</strong>用一段头发或半透明衣料会扫过背景的视频，试着把室内暖光换成阴天。看边缘、人物身上的光和脚下阴影能不能一起对上。</p>
+<p><strong>入口：</strong>这是作者提供的独立节点，不是 ComfyUI 核心节点。代码 Apache 2.0，模型及依赖的底模以各自条款为准。 <a href="https://github.com/ShaoDingBao/ComfyUI-MoBack">官方节点与示例</a> · <a href="https://huggingface.co/ShaoDingBao/MoBack-Turbo/tree/main/comfyui">单文件权重</a></p>
+<p><strong>2. ACE Music v1 Flash：整首歌可以在本机边生成边听</strong></p>
+<p><strong>进展：</strong>ACE Music 公开面向本地推理的 Flash 版，基于改造过的 Qwen3.5 2B；解码分块输出音频，不用等整首导出才能听。</p>
+<p><strong>值得试：</strong>用同一段文字给两版编曲，一版留空鼓和贝斯，一版要求更密的节奏。先听第一段和副歌的编排是否真的不同，再比较音质。</p>
+<p><strong>入口：</strong>权重用 ACE Music v1 Flash Community License。官方桌面包支持 Windows、macOS 和 Linux，开发者给出的低端 GPU 起点是 8 GB 显存。Comfy-Org 也提供重打包权重。 <a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash">原版权重与安装</a> · <a href="https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash">Comfy 权重包</a></p>
+<p><strong>3. Direct3D-V3 1.1：把参考图上的浅浮雕带进网格</strong></p>
+<p><strong>进展：</strong>DreamTech 重训了 512、1024、1536 三个体素阶段，作者示例把盔甲纹样等浅几何细节刻进表面。默认流程先生成粗网格，再分阶段细化。</p>
+<p><strong>值得试：</strong>拿有压纹的配件做一次 1024 和 1536 对比。关掉材质看白模，最容易分清哪些是网格变化、哪些原本只是参考图上的颜色。</p>
+<p><strong>入口：</strong>1.1 的形状权重是 MIT，作者提供本地脚本，前置粗模方案可能使用另有条款的模型。ComfyUI 0.48 原生支持 V3；Comfy 权重包和作者 1.1 权重是两个入口。 <a href="https://huggingface.co/wushuang98/Direct3D-V3-1.1">作者 1.1 权重</a> · <a href="https://github.com/DreamTechAI/Direct3D-V3">推理脚本</a> · <a href="https://huggingface.co/Comfy-Org/Direct3D-v3">Comfy 权重包</a></p>
+<p><strong>4. GPT‑6.3 Astra 把声音和画面放在同一次分析里</strong></p>
+<p><strong>进展：</strong>OpenAI 发布新版 Astra，开始在 ChatGPT、Codex 和 API 推出。它可以直接处理音频、结合视频动作判断声画关系，而不只依赖转写和抽出的单帧。</p>
+<p><strong>值得试：</strong>拿一段有点击音的界面录屏，问它哪个操作发出了声音、动效和声音差了多少帧，再对照剪辑时间线。这样很容易看出它有没有真正把两条线索对上。</p>
+<p><strong>入口：</strong>闭源、托管访问。音视频能力在陆续推出，官方列出支持的入口；这里没有本地权重。 <a href="https://openai.com/index/introducing-gpt-6-3-astra/">发布与示例</a> · <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">API 模型文档</a></p>
+<p><strong>5. Clef 2：一次给截图或 JSON 判完一张表</strong></p>
+<p><strong>进展：</strong>Cloudflare 基于 Qwen4-35B-A3B 发布决策模型。输入是一份材料和带类型的问题，模型一次前向计算给出各候选项的概率，不另写一段自由文本让程序去解析。</p>
+<p><strong>值得试：</strong>做一组容易混淆的界面截图，同时问是不是弹窗、主按钮是否可用、有没有遮挡。看各字段概率，优先把信心低的截图交给人工复核。</p>
+<p><strong>入口：</strong>权重 Apache 2.0，模型卡给 Python 使用方式；Cloudflare 也提供 Workers AI 托管入口。 <a href="https://huggingface.co/Cloudflare/clef-2">权重与 Python 示例</a> · <a href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/">Workers AI 发布</a></p>
+<p><strong>6. FastPAN2：二十秒视频，把去噪主干调用压到八次</strong></p>
+<p><strong>进展：</strong>IFM 将 29B 的 PAN 2 蒸馏成 FastPAN2，同一基线的 50 步设置含条件与无条件两路、共 100 次主干调用。团队的端到端实测中，八张 B300 生成 704×1248 的 20 秒片段用时 9.03 秒。</p>
+<p><strong>值得试：</strong>用一张房间图做首帧，设计「绕过桌子，再把镜头转回来」的连续动作。比只向前推镜更容易看出长片段里空间关系有没有走样。</p>
+<p><strong>入口：</strong>Apache 2.0 权重，官方 FastVideo 技术说明和 ComfyUI 工作流已公开；上述速度是数据中心配置实测。 <a href="https://ifm.ai/blog/fastpan2/">官方数据与样片</a> · <a href="https://huggingface.co/IFM/FastPAN2">模型权重</a> · <a href="https://comfy.org/hub/workflows/fastpan2-world-model/">ComfyUI 工作流</a></p>
+<p><strong>7. InvokeAI 7 把画布、节点图和生成记录装进同一个项目</strong></p>
+<p><strong>进展：</strong>本周发布的 InvokeAI 7 把画布、工作流、队列记录和素材板放进独立项目，支持标签页切换和 `.invk` 整项目导出，也提供现成的视频工作流。</p>
+<p><strong>值得试：</strong>用一个物件做两种材质方案，各开一个项目。第二天再回来检查参考图、蒙版和生成设定能不能一起接上，比比较界面好看更容易判断是否省事。</p>
+<p><strong>入口：</strong>应用 Apache 2.0，可本地运行；用不同图像或视频模型时仍按各自许可证。 <a href="https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0">正式版说明</a> · <a href="https://invoke.ai/users-guide/video-generation/video-workflows/">视频模板</a></p>
+<p><strong>8. EditAnimate：参考视频照跳，手的动作可以另写一句</strong></p>
+<p><strong>进展：</strong>Adobe 等团队展示了参考视频驱动的人物动画。他们让训练更关注「有指令」和「无指令」之间的动作差异，目的是保留原来的步伐或身体节奏，同时修改指定肢体。</p>
+<p><strong>值得试：</strong>看同一段走位的对照样片，只盯手部要求是否生效，以及脚落地的时刻有没有被带乱。这个局部变化比整段重做更难糊弄过去。</p>
+<p><strong>入口：</strong>目前可看作者样片与论文，未确认可下载的推理权重或运行许可。 <a href="https://arxiv.org/abs/2612.15464">论文</a> · <a href="https://editanimate.github.io/">作者演示</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-12</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-12</guid>
 <pubDate>Sat, 12 Dec 2026 01:18:12 GMT</pubDate>
@@ -219,35 +256,6 @@
 <p><strong>8. 英伟达公布 Nemotron 4，第一款 Super 计划明年初提供</strong></p>
 <p><strong>消息：</strong>英伟达披露新家族将先出 Super，再推 Ultra、Lightning；Super 面向长时间运行的编程和知识工作任务。此次公开的是路线图，Super 权重尚未随公告开放下载。 <a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/">英伟达公告</a></p>
 <p><strong>怎么看：</strong>等权重上线后，值得做一张首轮到末轮的耗时曲线：让模型反复读文件和调用工具，把上下文越拉越长，同时记录跑完任务的比例。峰值吞吐看不出它会不会在后半段越来越慢。</p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-06</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-06</guid>
-<pubDate>Sun, 06 Dec 2026 01:42:56 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 百度开放 Unlimited-SVG，位图可以重画成可编辑的矢量路径</strong></p>
-<p><strong>消息：</strong>百度公开 Unlimited-SVG 的权重，模型卡标注 MIT，提供 Transformers 推理示例。它读入位图，输出 SVG；模型卡提供最高 2048×2048 的整图推理方案。 <a href="https://huggingface.co/baidu/Unlimited-SVG">百度模型卡与推理示例</a></p>
-<p><strong>怎么看：</strong>先试一张带小字、细轮廓和镂空的标识。导进矢量编辑器，把底色换掉，再选中并移动一个部件。肉眼相似是一关，路径能不能单独改才是第二关。</p>
-<p><strong>2. Comfy Agent 进了桌面版，能拿本机的节点和模型搭工作流</strong></p>
-<p><strong>消息：</strong>ComfyUI 12 月 4 日宣布桌面版可用。它可以在画布上搭建和运行工作流，获准后读取已装的模型和节点，并提示缺哪些文件。推理工作流可以用本机 GPU；对话模型仍走 Comfy 的 API，Agent 消耗 Comfy Credits。 <a href="https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop">ComfyUI 官方更新</a></p>
-<p><strong>怎么看：</strong>比起让它从零搭流程，我会拿一个原来能跑的工作流，只让它加一条低分辨率预览支路。主流程不改，预览能单独跑起来，才值得拿它接手更复杂的图。</p>
-<p><strong>3. Juice-1 预览版上线，从一句需求给出带图片的 HTML</strong></p>
-<p><strong>消息：</strong>Juice-1 面向网页和应用界面草稿，提供研究预览、API 和给编程助手用的插件。官方开放的是使用入口，未提供下载权重。 <a href="https://tryjuice.ai/manifesto">Juice 发布说明</a> · <a href="https://tryjuice.ai/platform/docs">API 与插件文档</a></p>
-<p><strong>怎么看：</strong>给它一张已有组件和内容都很明确的页面，只让它重排信息层级。再缩到手机宽度，走一遍找功能、确认信息的过程。首屏好看很容易判断，任务走起来顺不顺得单独试。</p>
-<p><strong>4. Molmo 3 开放 4B、8B 权重，可以在多张照片里指认同一部位</strong></p>
-<p><strong>消息：</strong>Ai2 12 月 3 日发布 Molmo 3，权重采用 Apache 2.0，模型卡同时列明训练所用第三方数据的使用限制。模型能输出点位、分割遮罩，还能估计点的深度或找出跨视角对应点；官方提供 Transformers 示例。 <a href="https://huggingface.co/blog/allenai/molmo3">Ai2 技术说明</a> · <a href="https://huggingface.co/allenai/Molmo3-4B">4B 权重与示例</a> · <a href="https://huggingface.co/allenai/Molmo3-8B">8B 权重</a></p>
-<p><strong>怎么看：</strong>拍同一件物品的正侧两面，让它找出同一个开关，再把其中一张换成有遮挡的角度。这个小测试比问它图里有什么，更能看出它能不能帮忙核对装配图。</p>
-<p><strong>5. Haru 122B 公开语音预览权重，可以边听边说</strong></p>
-<p><strong>消息：</strong>Haru-122B-A10B-Preview 是全双工语音模型。权重采用 Apache 2.0，所用 VibeVoice 音频编码组件采用 MIT。项目提供 vLLM-Omni 和 GGUF 接入；GGUF 路线把部分计算移到 CPU，并使用系统内存存放专家权重。 <a href="https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview">122B 权重及各版本</a> · <a href="https://github.com/higurashi-ai/Haru">官方运行代码</a></p>
-<p><strong>怎么看：</strong>它的卖点是会不会接话。让它口头讲一段步骤，讲到一半插一句纠正，再听它是顺着纠正说下去，还是继续念旧答案。想先体验机制，官方还有更小的 Haru-4B。</p>
-<p><strong>6. Tripo H3.5 有了四视角建模的 ComfyUI 工作流</strong></p>
-<p><strong>消息：</strong>Comfy 放出了 Tripo H3.5 的单图和多视角模板。多视角接收正、左、后、右四张图，示例开启材质和 PBR，输出 GLB。这是 Comfy 合作节点的服务入口。 <a href="https://comfy.org/hub/workflows/tripo-h3-5-multiview-to-model/">Comfy 四视角模板</a> · <a href="https://comfy.org/hub/workflows/tripo-h3-5-image-to-model/">单图模板</a></p>
-<p><strong>怎么看：</strong>把同一件带凹槽或孔洞的物品分别跑单图和四图版，导入 Blender 转一圈。侧面的孔有没有被填平、前后纹理接缝在哪里，比正面像不像更影响后续能不能用。</p>
-<p><strong>7. IBM 的 Docling V2 用小模型把扫描页还原成结构化文档</strong></p>
-<p><strong>消息：</strong>IBM 开放了 500M 和 2B 两档 Granite Docling V2，许可证为 Apache 2.0，官方列出 Transformers、vLLM、MLX-VLM 和 Docling 入口。模型按整页处理版面、文本和表格。 <a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM 发布说明和权重入口</a></p>
-<p><strong>怎么看：</strong>拿有跨栏脚注和合并单元格的 PDF 试，两种模型同跑一页。普通段落差距可能不大，表格里错配一个行列就会改掉数据含义，这才是值得多用算力的地方。</p>
-<p><strong>8. Olmicro 放出了五个小语言模型，还有训练到一半的版本</strong></p>
-<p><strong>消息：</strong>Ai2 在本周的开放研究系列中发布 Olmicro，五档从 275M 到 2.7B，权重采用 Apache 2.0。项目同时公开训练数据、代码及 1,707 个中间检查点。 <a href="https://allenai.org/blog/olmicro">Ai2 技术说明</a> · <a href="https://huggingface.co/collections/allenai/olmicro">官方模型及检查点</a></p>
-<p><strong>怎么看：</strong>做小模型微调时，可以拿同一尺寸的两个训练阶段作为起点，在相同数据和预算下比较。这样能分清结果是自己这轮微调带来的，还是底模原本就会。</p>]]></description>
 </item>
 </channel>
 </rss>
