@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-14</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-14</guid>
+<pubDate>Mon, 14 Dec 2026 02:49:37 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 把便签钉在 Raycast 搜索框底下</strong></p>
+<p>Windows 版 Raycast 2.16 能在搜索结果上方放最多四个小组件。Notes 小组件能把常用便签留在眼前：临时记个地址、色值或一句待办，下次唤出搜索框就能接着看。</p>
+<p><a href="https://www.raycast.com/changelog/windows/2-16">更新说明</a></p>
+<p><strong>2. 打开浏览器，走进一座玻璃花园</strong></p>
+<p>Gloria Fan Duan 把自己的玻璃雕塑延伸成了可漫游的网页作品。走近植物时，光和声音会随距离变化；戴耳机走一段，比只看展览截图更能体会作品怎么用声音标出空间。</p>
+<p><a href="https://www.plexusprojects.org/programming/gloria-fan-duan-the-origins-of-the-glass-garden">线上展览入口</a></p>
+<p><strong>3. 给翻拍底片做一盏能校准的灯</strong></p>
+<p>Spectrilux 把四通道 RGBW 光源和无线光谱探头拆成了两个开源设备。最值得看的是作者怎么把问题往前挪了一步：先量穿过底片的光，再做颜色校正。自动走片机构仍在开发。</p>
+<p><a href="https://github.com/BOBSONIC-LAB/Spectrilux">设计资料和模拟器入口</a></p>
+<p><strong>4. 《辛普森一家：横冲直撞》重制版公布</strong></p>
+<p>Beenox 做的重制版计划在 2027 年夏天登陆 PC 和主机。预告先用一段新做的二维动画把人带回春田镇，末尾露出了重制后的游戏开场；可以拿它和当年的开场对着看。</p>
+<p><a href="https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/">预告和平台列表</a></p>
+<p><strong>5. 把 1980 年代的苹果概念机做出来</strong></p>
+<p>Snow White Happy Pi 用旧 iPad 的 9.7 英寸屏和树莓派 5，把 Frog Design 的概念草图做成可打印的桌面机。屏幕偏向一侧，下面一排黑色肋片把它和底座分开，做薄了仍保留原草图的轮廓。</p>
+<p><a href="https://github.com/wottle/snow-white-happy-pi">成品照片、模型与零件表</a></p>
+<p><strong>6. 手机投屏窗口按实际像素算账了</strong></p>
+<p>scrcpy 5.1 在高分屏上用物理像素计算窗口大小。用可随窗口伸缩的虚拟屏时，画面会按窗口实际尺寸渲染，少一次先画小再放大的模糊；原来写死窗口宽高的快捷方式可以顺手检查一下。</p>
+<p><a href="https://github.com/Genymobile/scrcpy/releases/tag/v5.1">新版说明和下载</a></p>
+<p><strong>7. 一张照片里，流星从自己的母体旁掠过</strong></p>
+<p>NASA 12 月 12 日的每日天文图重刊了一张 2017 年的照片：背景里浅浅的平行线是双子座流星，中间那道短轨迹是小行星法厄同。两分钟曝光把小行星慢慢留下的轨迹和转瞬即逝的流星收进了同一个画面。</p>
+<p><a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/">看原图和说明</a></p>
+<p><strong>8. Fender 做了副能换头梁的无线耳机</strong></p>
+<p>12 月 9 日在日本开售的 MIX，头梁和耳垫都能更换。厂商标称开降噪 52 小时、关降噪最多 100 小时，还保留了没电时可用的 3.5 mm 被动输入。</p>
+<p><a href="https://prtimes.jp/main/html/rd/p/000000772.000021878.html">Fender 日本发布资料</a></p>
+<p><strong>9. 去上海看摄影师怎么把照片编成一本书</strong></p>
+<p>12 月 17 日起，德文摄影书奖和无像摄影样书奖在上海联展，展到 2027 年 1 月 20 日。值得留意相邻两张照片如何接上、翻页在哪里故意停顿，这些都是单张作品看不出来的。</p>
+<p><a href="https://www.goethe.de/ins/sha/zh/ver.cfm?event_id=27402269">展览时间和地点</a></p>
+<p><strong>10. 《原子之心》新作把地图做成了会转的魔方</strong></p>
+<p>《The CUBE》首次展示实机玩法。巨型立方体的行列会转动，区域重新拼接，原来的路线会被打断。预告可以专门看一次转动前后两块地形怎么接上；目前公开的是演示和试玩报名。</p>
+<p><a href="https://mundfish.com/en/projects/the-cube">Mundfish 项目页</a></p>
+<p><strong>11. Godot 安卓编辑器能竖屏用了</strong></p>
+<p>12 月 10 日发布的 Godot 4.8 改善了安卓编辑器的触控，脚本能用文本选择手柄，标签可以长按拖动。项目管理器和专注模式里的主界面支持竖屏，拿手机随手改几行、看看场景时更方便。</p>
+<p><a href="https://godotengine.org/releases/4.8/">Godot 4.8 功能演示</a></p>
+<p><strong>12. 两台很薄的 VR 头显，拆起来是两回事</strong></p>
+<p>iFixit 把 Pimax Dream Air 和初代 Bigscreen Beyond 摆到一起拆。看它们怎么把风扇、显示屏和板子塞在镜片后面，再看拆到这些零件要经过几层，比光比机身重量更能看懂薄在哪里。</p>
+<p><a href="https://www.youtube.com/watch?v=p6FGqIQe8BI">iFixit 拆解视频</a></p>
+<p><strong>13. 看建筑模型，也看房子被住过以后</strong></p>
+<p>Vitra 设计博物馆的 Geoffrey Bawa 回顾展把图纸、模型、家具和 Iwan Baan 新拍的照片放在一起。网上图集也值得逛：从建筑师画的线条切到现实照片，看看树冠、阴影和日常摆设各自改变了什么。</p>
+<p><a href="https://www.design-museum.de/en/exhibitions/detailpages/geoffrey-bawa.html">展方图集</a></p>
+<p><strong>14. 一屏会动的网页粒子是怎么做的</strong></p>
+<p>Gen.new 公布了自家网站的制作笔记：主页的互动粒子用 Three.js 和自定义着色器渲染。可以先玩主页，再看他们把动态画面交给 WebGL、让正文和导航留在常规网页层的做法。</p>
+<p><a href="https://gen.new/guides/awwwards-nomination">站点制作笔记</a></p>
+<p><strong>15. 从空中看风洞，原来是一整片厂房</strong></p>
+<p>NASA 12 月 11 日整理的历史相册里，有格伦研究中心两座风洞设施的航拍，还有高中学生自己做的风洞。先看 10×10 英尺风洞那张：这个数字指测试段，照片里的整套建筑要大得多。</p>
+<p><a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/">NASA 风洞历史相册</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-13</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-13</guid>
 <pubDate>Sun, 13 Dec 2026 03:00:48 GMT</pubDate>
@@ -230,41 +280,6 @@
 <p>12 月活动把 Yukimi 体育场做成计时和漂移两条路线，也添了野生动物摄影挑战。想试车可以先用同一辆车跑两条线路：前一条看能不能稳定贴线，后一条更容易看出车尾何时脱开、能不能接住。 <a href="https://forza.net/news/forza-horizon-6-series-8">看路线图和更新时间</a></p>
 <p><strong>15. 把发电厂留下，让涡轮厅变成公共客厅</strong></p>
 <p>美国康涅狄格的 Manresa Wilds 今年公布最终方案，拟把旧发电厂和封闭海岸改成公共公园。效果图先看烟囱下面怎么留出遮阴和下水空间，再看原涡轮厅为什么保留整块高空间；项目目前是分期推进的规划。 <a href="https://www.manresawilds.org/the-park/power-plant">看建筑剖面与效果图</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-07</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-07</guid>
-<pubDate>Mon, 07 Dec 2026 02:04:48 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 一台不到 2.5 厘米的相机，拍照要等几秒</strong></p>
-<p>澳洲制作者 Luke Fazekas 做的 Pocket Obscura，三边都不到 2.5 厘米。它靠针孔成像，晴天也得曝光几秒。点开看样片：盒子小得像个零件，拍出来的东西却有老照片那种软边。 <a href="https://www.guinnessworldrecords.com/news/2026/12/teacher-builds-worlds-smallest-camera-thats-tinier-than-a-paperclip-but-takes-pictures">看相机和样片</a></p>
-<p><strong>2. Windows 两台屏幕的亮度，可以一起拖了</strong></p>
-<p>PowerToys 的 PowerDisplay 加了联动亮度：支持亮度控制的显示器共用一个滑块，也可以把某块屏排除。白天和夜里频繁调两块屏的人，可以少按一轮显示器按键。 <a href="https://github.com/microsoft/PowerToys/releases">看 PowerDisplay 更新</a></p>
-<p><strong>3. 把一幅画拆成青、品红、黄、黑四层</strong></p>
-<p>《See in CMYK》从 Stefanie Posavec 的一幅壁画出发：近看都是小云朵、嘴唇和猫，叠起四张颜色层才看见完整画面。在线版值得亲手切一遍，盯着同一小块看少了一层后颜色怎么变。 <a href="https://blog.google/company-news/outreach-and-initiatives/arts-culture/see-in-cmyk/">打开在线实验</a></p>
-<p><strong>4. 《漫威金刚狼》更新后，翻滚不会把连招清零</strong></p>
-<p>12 月更新加了永久死亡模式和新招式，回去重开一档之前，我更想试的是闪避后的连段：现在躲完可以接着打，不必回到第一下起手。 <a href="https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/">看制作组演示</a></p>
-<p><strong>5. 把吃剩的椰枣核，磨成一块建筑材料</strong></p>
-<p>Datecrete 用废弃椰枣核做建筑材料，拿到了今年首尔设计奖的特别奖。项目页能看到原料、试块和成品，现在最值得看的是表面：颗粒留在里面，看着更像石材样板。 <a href="https://www.seouldesignaward.or.kr/winners/2026/datecrete">翻项目照片</a></p>
-<p><strong>6. iPhone 的立体视频，也能边看 LUT 边拍</strong></p>
-<p>Spatialify 今年加的专业相机支持 Apple Log、录制时的 LUT 预览、峰值对焦，也能录并排双画面或直接写入外置存储。想把空间视频拿去调色或转到别的设备看，这比直接留在相册里多了几条路。 <a href="https://apps.apple.com/us/app/spatialify/id6471922894">看 App Store 版本记录</a></p>
-<p><strong>7. 显微镜里的倒伏树林，其实是打印坏了</strong></p>
-<p>英国皇家学会今年的摄影获奖图乍看像一场风暴过后的树林。拍的是倒伏的 3D 打印微丝，每根约为头发丝宽度的五十分之一。先看图再读作者讲怎么失手，反差挺大。 <a href="https://royalsociety.org/blog/2026/12/photo-comp-winner-2026/">看原图与拍摄过程</a></p>
-<p><strong>8. 打印件刚离开热床，底面就有一层暗纹</strong></p>
-<p>Prusa 的新打印板把亮面和缎面做在同一块板上，纹路会印到模型第一层。不用改单独的模型文件，也不用后贴膜。看看不同角度的成品图，图案有时像消失了，转一下才亮起来。 <a href="https://blog.prusa3d.com/the-decor-sheet-contest-choose-the-next-design-and-win-a-usd-500-voucher/">看底纹实拍</a></p>
-<p><strong>9. 把一台小电脑塞进薄荷糖盒</strong></p>
-<p>有人把 Raspberry Pi Zero、电池和两英寸屏幕装进 Altoids 铁盒，又手焊了一把小键盘。装起来最有意思的是铁盒口卷边会卡住内托，最后要用能弯进去的打印件。 <a href="https://www.raspberrypi.com/news/curiously-minty-raspberry-pi-zero-cyberdeck/">看装机录像</a></p>
-<p><strong>10. 一份舞台设计展，能看到大场面从哪张草图开始</strong></p>
-<p>伦敦设计博物馆把 Es Devlin 三十年的雕塑、舞台和灯光作品摆在一起。展页先看作品照片和幕后材料，对照同一个想法如何从纸面挪到观众能走进去的尺度。 <a href="https://designmuseum.org/exhibitions/es-devlin-other-worlds">看展览与作品图</a></p>
-<p><strong>11. 剪长录像，先让软件找一遍黑场和静音</strong></p>
-<p>LosslessCut 3.70.2 修好了 Windows 上的黑场和静音检测。拿一段直播录像试试，先让它标出空段，再挑哪些要剪掉。只改剪点、不加特效的场合，可以用它省掉重新编码。 <a href="https://github.com/mifi/lossless-cut/releases/tag/v3.70.2">看更新与下载</a></p>
-<p><strong>12. 这份天气预报里，鸟群会慢慢变成风筝</strong></p>
-<p>Theo Triantafyllidis 用实时大气数据和近期鸟类目击记录做了一块实时模拟屏。画面先按你熟悉的天气节目慢慢变化，随后开始出岔子。作者页有作品图和两轮展出安排。 <a href="https://slimetech.org/news/behind-the-screen-funny-weather">看作者的作品页</a></p>
-<p><strong>13. 七千片镜面，把海滩变成了一张会动的照片</strong></p>
-<p>Christopher Joshua Benton 的《A Lore Supreme》把七千多片镜面拼成一座海滩装置。点开照片时别只看整体，放大看同一块表面怎么同时收进沙滩、天光和人的倒影。 <a href="https://www.faenaart.org/exhibitions/lore-supreme">看装置照片</a></p>
-<p><strong>14. 错过的话，33 号远征队还有一张童年画稿里的地图</strong></p>
-<p>《光与影：33 号远征队》的免费更新快满一年。新区域 Verso’s Drafts 把童年的想象画进地形里，连镰刀都有糖果造型。玩完本篇就放下的话，可以先翻预告看看这张画风很不一样的图。 <a href="https://blog.playstation.com/2025/12/11/new-clair-obscur-expedition-33-content-available-today-including-versos-drafts-level/">看关卡预告</a></p>
-<p><strong>15. 用 Arduino 做一台能拧的合成器</strong></p>
-<p>Arduino 把 UNO Q 的合成器项目和以前的自制乐器放在同一篇里。往前翻还能看到把吉他、小提琴和 MIDI 控制器揉到一起的 XT Synth，适合想看看电子乐器能长成什么样的人。 <a href="https://blog.arduino.cc/2026/11/09/learn-to-make-your-own-music-with-the-arduino-uno-q-board/">看项目入口</a></p>]]></description>
 </item>
 </channel>
 </rss>
