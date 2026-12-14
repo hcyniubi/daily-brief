@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-14</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-14</guid>
+<pubDate>Mon, 14 Dec 2026 01:36:21 GMT</pubDate>
+<description><![CDATA[<p><strong>1. MT Forcing 可以从改图的第三步另开一条分支</strong></p>
+<p><strong>进展：</strong>SenseNova U1.5 的多轮改图方法这周补了可用网页和 v0.1 下载。训练时让模型拿自己上一步的产物继续改，并参考累计指令，让多轮下来不容易把已经定好的部分改掉。</p>
+<p><strong>值得试：</strong>拿一张轮廓已经定稿的物件，依次改材质、主色和局部光照。到第三步分两条支线，回头叠图看外轮廓、装饰位置和第一轮的材质有没有漂。</p>
+<p><strong>入口：</strong>权重是 Apache 2.0，BF16 单个检查点下载约 35 GB。网页可以直接试；本机有官方 Python 推理。ComfyUI 有权重和工作流，多轮节点仍在待合入的 PR 里，稳定版不能照图直接跑。 <a href="https://huggingface.co/houyuanchen/MT-Forcing">模型卡</a> · <a href="https://huggingface.co/spaces/houyuanchen/MT-Forcing">网页 Studio</a> · <a href="https://github.com/Comfy-Org/ComfyUI/pull/18021">ComfyUI PR</a></p>
+<p><strong>2. 4K4World 用少量正面照片重建可转动的场景</strong></p>
+<p><strong>进展：</strong>作者已经放出推理代码和重建权重。输入 3 至 9 张照片，推荐 5 张；模型可以在不知道相机位姿的情况下处理正面有限角度的场景。</p>
+<p><strong>值得试：</strong>拍一个陈列柜或有前后遮挡的桌面，别把照片分别裁过再喂。转到两侧专门看文字和细物边缘，最容易看出这种少视角重建比原图补了什么，又在哪儿穿帮。</p>
+<p><strong>入口：</strong>代码和自研权重是 MIT，第三方检查点各按原条款。作者验证环境是 Python 3.10、PyTorch 2.6、CUDA 12.4，可从仓库跑本地推理。约 1.12 GB 是模型文件量，不是运行显存。 <a href="https://github.com/weiyixue999/4K4World">代码及安装</a> · <a href="https://huggingface.co/WEIYIXUE/4K4World">权重</a></p>
+<p><strong>3. BiRefNet-V2 的四套分割权重已经打包给 ComfyUI</strong></p>
+<p><strong>进展：</strong>Comfy 官方发布了 DIS5K、Lite、COD 和 HRSOD 四种本地权重，可以按细边、高分辨率主体或低反差场景换模型。原作者目前放出的是学术基准权重，仍将成熟项目的通用抠图推荐给 V1。</p>
+<p><strong>值得试：</strong>用两张难图做对比：一张有细天线或发丝，一张是主体颜色接近背景。拿 V1、DIS5K 和 COD 输出的蒙版先分别叠到黑底、白底上，差异比在透明棋盘格上更明显。</p>
+<p><strong>入口：</strong>在支持 BiRefNet-V2 的 ComfyUI 版本里加载官方重打包文件。原项目代码为 MIT；Comfy 权重仓按 DINOv3 License 标注，生产使用看权重条款。 <a href="https://huggingface.co/Comfy-Org/BiRefNet-v2">Comfy 官方权重</a> · <a href="https://github.com/ZhengPeng7/BiRefNet-V2">原项目说明</a></p>
+<p><strong>4. SoloSpec 为 Nemotron Lightning 放出可下载的推理加速适配器</strong></p>
+<p><strong>进展：</strong>NVIDIA 把草稿和校验都放在同一套主模型里：开启 LoRA 时并行提议几个 token，关闭 LoRA 后再由原模型逐个核对。发布物是适配器和配套打分头，要和指定底模一起用。</p>
+<p><strong>值得试：</strong>用同一批提示，先测普通解码，再测 SoloSpec。让两边各跑一次长段落和一次短问答，只对比解码速度和可接受的草稿长度，别把启动时间混进去。</p>
+<p><strong>入口：</strong>OpenMDW 1.1。官方 vLLM 配方以 Linux arm64 的 GB200 为验证环境，另有 PyTorch 参考实现；没有把它当成 GGUF 或 LM Studio 的即插即用补丁。模型卡也注明论文数据使用了与下载版不同的检查点。 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec">NVIDIA 模型卡与配方</a> · <a href="https://github.com/NVlabs/SoloSpec">SoloSpec 代码</a></p>
+<p><strong>5. TranscribePsy2 有两档 GGUF，可离线转写欧洲语言</strong></p>
+<p><strong>进展：</strong>QVAC 开放 627M 和 254M 两档。大档覆盖 25 种欧洲语言，可选逐字或清稿输出；小档覆盖英、法、德等 8 种。两档都没列普通话。</p>
+<p><strong>值得试：</strong>拿一段有口头禅、自我纠正和英文专名的录音。先对比大小两档漏不漏词，再拿大档的两种输出模式对照，看看清稿有没有把关键数字和人名也顺手改了。</p>
+<p><strong>入口：</strong>发布方把权重标为 Apache 2.0；博客另写明发布面向研究和教育。官方同时提供 GGUF 和本地语音运行器，GPU 路径有 NeMo 和 TensorRT。 <a href="https://huggingface.co/blog/qvac/transcribepsy2">官方发布与数据</a> · <a href="https://huggingface.co/qvac/TranscribePsy2-0.6B-ggufs">0.6B GGUF 文件</a></p>
+<p><strong>6. EdenLive 的 5B Diffusers 版，可以给灰模预演换画面</strong></p>
+<p><strong>进展：</strong>VAST 放出 5B 双向检查点的 Diffusers 版。输入一段代理视频、一张外观参考和文字；代理视频提供运动、构图与场景结构。该包走离线推理，实时流式是另一套检查点和运行方式。</p>
+<p><strong>值得试：</strong>先在引擎里用几块灰模走个短镜头，固定同一段视频，分别换两张光照差异明显的参考图。对比遮挡和机位回来后是否仍对得上，这比单看首帧像不像更有用。</p>
+<p><strong>入口：</strong>官方模型卡有 Diffusers 示例和 CPU 卸载方式。EdenLive 自身组件是 Apache 2.0，DINOv3 组件另用其许可证。 <a href="https://huggingface.co/VAST-AI/EdenLive-5B-Diffusers">5B Diffusers 权重</a> · <a href="https://github.com/VAST-AI-Research/EdenLive">工程与其他检查点</a></p>
+<p><strong>7. BlenderCLI 能让命令连续改同一个可编辑场景</strong></p>
+<p><strong>进展：</strong>这是基于 Blender 5.4 Alpha 的独立无界面分支。一个常驻进程可以接多条 JSON 命令，累积建模、检查和保存，输出的仍是 Blender 场景。</p>
+<p><strong>值得试：</strong>让它按尺寸出三个带开口的面板变体，每次改一个参数，最后打开 .blend 检查尺寸和网格，省得把一批生成图逐个重建。</p>
+<p><strong>入口：</strong>GPL-3.0 预览版，项目放出了 Win x64、Linux 和 Apple Silicon 包；Windows 包未签名。先拿副本测试，只运行可信命令。不需要下载模型。 <a href="https://github.com/SamG-Coder/BlenderCLI">BlenderCLI 项目</a> · <a href="https://github.com/SamG-Coder/BlenderCLI/releases">各平台预览包</a></p>
+<p><strong>8. OpenAI 更新数学手稿，附有可检查的 Lean 材料</strong></p>
+<p><strong>进展：</strong>OpenAI 的公开仓库新增一批日期标为 12 月 11 日的内部模型手稿，涉及 abc 猜想、Schanuel 猜想等。作者把这批文件当作研究记录公开，所涉主张还不能当作公认结果。</p>
+<p><strong>值得试：</strong>从同一命题的手稿点到形式化目录，核对有没有对应 Lean 条目、写出的命题是不是原来那条、依赖了哪些假设。值钱的是能找到论证具体在哪一步不成立。</p>
+<p><strong>入口：</strong>公开库标 Apache 2.0，含手稿和部分可验证材料；生成这些手稿的模型没有开放。 <a href="https://github.com/openai/math">OpenAI 数学仓库</a> · <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md">Schanuel 手稿</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-13</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-13</guid>
 <pubDate>Sun, 13 Dec 2026 01:09:24 GMT</pubDate>
@@ -227,35 +264,6 @@
 <p><strong>进展：</strong>腾讯团队把页面截图、文字和素材对应到多页网站。训练用浏览器回放路径和组件动作，并把操作前后的不同画面作为反馈。</p>
 <p><strong>值得试：</strong>值得把它的验收办法拿来测其他生成工具：从同一张页面稿出发，点开弹窗、切标签、走到下一页再返回，看状态有没有按预期保留。比对一张首页截图更容易发现实现漏项。</p>
 <p><strong>怎么跑：</strong>MIT 仓库有训练入口和配置；本地训练说明引用独立的 InteractiveCoder 检查点路径，未在这份发布中核实可下载的成品权重。 <a href="https://github.com/Tencent/WebVibe">官方仓库</a> · <a href="https://arxiv.org/abs/2611.34292">论文与评测</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-07</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-07</guid>
-<pubDate>Mon, 07 Dec 2026 01:50:37 GMT</pubDate>
-<description><![CDATA[<p><strong>1. MiniCPM5 出了 15B 端侧版，官方同时放出多种本地格式</strong></p>
-<p><strong>消息：</strong>OpenBMB 开放 MiniCPM5-15B-A2.5B，约 150 亿总参数、每次激活约 25 亿，采用 Apache 2.0。官方模型卡列出 vLLM、GGUF、MLX 和 LiteRT 版本；部分端侧量化需要项目指定的运行器。 <a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B">OpenBMB 权重与运行入口</a></p>
-<p><strong>怎么看：</strong>找一套本地文档，先让它抽取字段，再用工具改一份副本。模型能不能严格按字段返回、遇到错误会不会停下来，比单测每秒出字更能决定是否适合常驻。</p>
-<p><strong>2. 微软放出四档 Android 界面操作模型，最小 0.8B</strong></p>
-<p><strong>消息：</strong>Sico-GUI 根据屏幕截图输出点击、输入、滚动等结构化操作。微软 12 月 4 日开放 0.8B、2B、4B 和 9B 四档，0.8B 模型卡标注 MIT，并提醒遵守底模许可；给出 vLLM 运行示例。 <a href="https://huggingface.co/microsoft/Sico-GUI-0.8B">微软模型卡</a> · <a href="https://github.com/microsoft/Sico">Sico 项目</a></p>
-<p><strong>怎么看：</strong>先用模拟器里无账号的设置页试，比如让它把显示字号调一档。记录它在找不到按钮时会翻页、询问还是随手点击，比看一次成功录屏更有价值。</p>
-<p><strong>3. Kandinsky 视频超分 2.0：两步处理每个分块，支持 2 倍到 4 倍</strong></p>
-<p><strong>消息：</strong>Kandinsky Lab 提供约 1.4B 的视频超分模型，Diffusers 模型卡标注 MIT，支持 2×、2.25×、4×，另有项目方维护的 ComfyUI 节点。Diffusers 包只处理视频，原音轨要另外合回。 <a href="https://huggingface.co/kandinskylab/Kandinsky-6.0-VSR-2.0-distilled2steps-Diffusers">官方权重</a> · <a href="https://github.com/kandinskylab/kandinsky-video-sr">ComfyUI 与 Diffusers 入口</a></p>
-<p><strong>怎么看：</strong>挑一段横移镜头，画面里放细网格、招牌或细发丝。逐帧看有没有突然闪一下或在分块边缘断开；单张截图再锐，也掩盖不了播放时的抖动。</p>
-<p><strong>4. Salesforce 开放一个能直接听录音、给文本答案的 31B 模型</strong></p>
-<p><strong>消息：</strong>SOV-Omni-1-Mini 把语音编码器接到 Gemma 4 31B 骨干，Apache 2.0 开放权重。它可以听语音再推理或选择工具；要念出回复，官方示例另接语音合成模型。 <a href="https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini">Salesforce 发布说明和运行入口</a> · <a href="https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini">权重</a></p>
-<p><strong>怎么看：</strong>录一段自己先说错日期、隔两句才纠正的请求。让它只输出一份结构化草稿，再和先转写后推理的方案比一遍，差距最容易出在改口和说话人交替处。</p>
-<p><strong>5. FLUX 团队做了个用去噪方式生成文本的研究模型</strong></p>
-<p><strong>消息：</strong>Black Forest Labs 的 FLUNG 8B 采用流匹配，可在一次前向计算中并行更新多个文本位置。模型卡开放权重、代码和运行用法，采用 CC BY-NC 4.0，限非商业用途。 <a href="https://huggingface.co/black-forest-labs/flung-8b">模型卡及运行示例</a> · <a href="https://arxiv.org/abs/2612.06003">研究论文</a></p>
-<p><strong>怎么看：</strong>适合拿同一个固定长度的 JSON 任务试不同采样步数。除了速度，数一数缺字段、坏括号和格式漂移；并行多吐几个 token，只有在整段结果也能直接用时才省时间。</p>
-<p><strong>6. MiniMax H3 有了把三份适配器并为一份的加速 LoRA</strong></p>
-<p><strong>消息：</strong>LightX2V 发布 H3 Turbo Fusion，把三个上游更新融合为单个适配器，提供 4 步、8 步，以及相应的 ComfyUI 格式。它是社区方案，模型卡列出 MiniMax H3 社区许可及上游署名。 <a href="https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion">LightX2V 权重、对比样片与说明</a></p>
-<p><strong>怎么看：</strong>拿同一张人物参考图做一段转头视频，分别跑 4 步和 8 步。别只放大看首帧，看看转头后五官、衣领和背景有没有一起变形，再决定少跑几步值不值。</p>
-<p><strong>7. Vidu S3 论文演示用实时视频模型给可玩的游戏换画风</strong></p>
-<p><strong>消息：</strong>论文展示 Avatar、Editing 和 Game 三种用途。Game 由代码运行游戏逻辑，视频模型接收原始画面并按风格重绘。作者写明计划从 12 月 7 日发布权重和代码，截稿时尚未核实可下载文件和许可证。 <a href="https://huggingface.co/papers/2612.05429">论文和演示入口</a></p>
-<p><strong>怎么看：</strong>演示里最值得盯的是拐角和物件遮挡：如果推门前后门框位置漂移，视频虽好看，玩家却很难判断自己能不能走过去。先看连续操作片段，再看单帧美术。</p>
-<p><strong>8. 英伟达公布 Nemotron 4，第一款 Super 计划明年初提供</strong></p>
-<p><strong>消息：</strong>英伟达披露新家族将先出 Super，再推 Ultra、Lightning；Super 面向长时间运行的编程和知识工作任务。此次公开的是路线图，Super 权重尚未随公告开放下载。 <a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/">英伟达公告</a></p>
-<p><strong>怎么看：</strong>等权重上线后，值得做一张首轮到末轮的耗时曲线：让模型反复读文件和调用工具，把上下文越拉越长，同时记录跑完任务的比例。峰值吞吐看不出它会不会在后半段越来越慢。</p>]]></description>
 </item>
 </channel>
 </rss>
