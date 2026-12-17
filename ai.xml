@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-17</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-17</guid>
+<pubDate>Thu, 17 Dec 2026 01:44:16 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Comfy Tatami：一张平面纹理，拆出五张 PBR 贴图</strong></p>
+<p><strong>进展：</strong>Comfy Org 发布 Apache 2.0 权重。五个 LoRA 基于 Marigold V2，分别估算固有色、法线、高度、粗糙度和环境遮蔽。这一版没有金属度，输入以平拍或俯视的纹理为主。</p>
+<p><strong>值得试：</strong>先拿一张无明显阴影的皮革或石材图跑一遍，在 Blender 里转动灯光，看看凹槽和反光有没有粘在固有色上。还可以把无缝平铺接在前面，检验五张贴图能不能一起拼接。</p>
+<p><strong>入口：</strong>ComfyUI 0.49.0+ 原生模板「Comfy Tatami: Image to Material」；Comfy Desktop 1.3.0+ 可用 Texture Generator。 <a href="https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material">官方说明</a> · <a href="https://huggingface.co/Comfy-Org/Comfy-Tatami">权重</a></p>
+<p><strong>2. OpenOCRv2：中日英混排不用先指定语言</strong></p>
+<p><strong>进展：</strong>复旦 OpenOCR 团队发布技术报告、评测数据与查看器。检测器与两套识别器的权重可下载，模型卡标注 Apache 2.0。AR 档偏准确率，CTC 档用并行解码提速，两档都支持 229 种语言。</p>
+<p><strong>值得试：</strong>拿一张混有日文、英文和数字的小字号票据，对比两档会在哪些字符上分歧。输出还有文字区域坐标，做截图 OCR 时可以同时检查文字和位置。</p>
+<p><strong>入口：</strong>项目有 Transformers 的 CPU、CUDA 示例；仓库也链接了 Hugging Face 网页演示。 <a href="https://github.com/Topdu/OpenOCR/blob/main/docs/openocrv2.md">官方快速开始</a> · <a href="https://huggingface.co/Yesianrohn/OpenOCRv2">权重和许可</a></p>
+<p><strong>3. Gemini Live Duplex 1：说话中途还能听见你改口</strong></p>
+<p><strong>进展：</strong>Google 发布 Gemini Live 1 和全双工版。Duplex 版在持续接收声音、摄像头或共享画面的同时能发声，支持自然插话；这是托管服务，未发布本地权重。</p>
+<p><strong>值得试：</strong>共享一张页面，让模型讲某个控件。讲到一半换页并纠正它指的对象，看它能否接住新画面、顺势结束旧解释。这比单测语音打断更接近实际用法。</p>
+<p><strong>入口：</strong>两款模型可在 Google AI Studio 试用，开发入口是 Live Interactions API。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google 发布说明</a> · <a href="https://deepmind.google/models/model-cards/gemini-live-duplex-1/">Duplex 模型卡</a></p>
+<p><strong>4. SceneFields：一套模型同时出双目深度和实例分割</strong></p>
+<p><strong>进展：</strong>NVIDIA 发布共享视觉模型及配套研究。它从双目图像估计视差，同时做物体和机器人检测、分割，模型卡标注 NVIDIA Open Model License。</p>
+<p><strong>值得试：</strong>看官方的遮挡例子：当前景物体移开，深度图和物体边界能否一起更新。做空间扫描时，两张图不对齐比单张图少几个细节更麻烦。</p>
+<p><strong>入口：</strong>项目页有代码和模型。作者报告 RTX 5090 在 848×480 时联合推理中位数为 4.12 毫秒，这是网络前向，不含整个采集、建图流程。 <a href="https://research.nvidia.com/labs/lpr/scenefields/">官方项目</a> · <a href="https://huggingface.co/nvidia/scenefields">模型卡</a></p>
+<p><strong>5. 火山方舟上线 Seed 2.2 Turbo 和 Coze 2.2 Turbo</strong></p>
+<p><strong>进展：</strong>两款新模型均支持文本、图像、视频和音频输入，官方列出 1024K 上下文窗口、工具调用和结构化输出。Seed 偏通用与办公，Coze 针对企业生产任务增强；均是托管 API。</p>
+<p><strong>值得试：</strong>比较两款时，用同一份带截图的产品说明，要求输出具体控件、对应截图依据和待核实项。这样能看出差距来自读图、找证据，还是 JSON 表达。</p>
+<p><strong>入口：</strong>方舟文档列出两个可调用模型 ID，并说明 Chat、Responses 和 Messages API 的参数差异。 <a href="https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh">火山方舟公告</a> · <a href="https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh">API 参数</a></p>
+<p><strong>6. Inkling 2 Mini Base：开放聊天版训练之前的底模</strong></p>
+<p><strong>进展：</strong>Thinking Machines Lab 放出了 Inkling 2 Mini 后训练前的多模态检查点，接收文字和图片、输出文本。权重为 Apache 2.0，面向微调和对照实验。</p>
+<p><strong>值得试：</strong>把同一份图文样例分别交给 Base 和已经调好的 Mini，比较格式遵循和事实遗漏。要练特定写法，也可以先用一小组样例测 LoRA，看看底模原来的回答习惯有多强。</p>
+<p><strong>入口：</strong>官方提供 Tinker 采样与 LoRA 入口；模型卡列有本地 SGLang、vLLM 等方案，推荐 GPU 显存 32 GB 或更高。 <a href="https://thinkingmachines.ai/news/inkling-2-mini-base/">发布说明</a> · <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base">模型卡</a></p>
+<p><strong>7. HiDream API World：生成的场景可以回 Godot 改</strong></p>
+<p><strong>进展：</strong>HiDream 公开 API World 框架与基准，把文字和可选参考图交给编码助手，由它写出可编辑的 Godot 场景和行为脚本。仓库的项目代码和基准资源为 MIT；调用的模型及 SAM 3 有各自条款。</p>
+<p><strong>值得试：</strong>看同一个场景能否保留原有灯光、位置和相机轨迹，只改一个物件的行为，再重出一版。这套方法值得看的地方是场景还在，可以复拍和迭代。</p>
+<p><strong>入口：</strong>官方仓库有示例视频与安装指引；完整场景流程列出 Linux、Godot 4.3+ 和配合 SAM 3 的 CUDA 环境。 <a href="https://github.com/HiDream-ai/API-World">代码与示例</a> · <a href="https://arxiv.org/abs/2612.22396">论文</a></p>
+<p><strong>8. Optio-Audio-Jev：直接给声音分类选项打分</strong></p>
+<p><strong>进展：</strong>Idiap 公开基于 Qwen2-Audio-7B、Qwen3-Omni-30B-A3B 的两款音频判断模型，代码和作者发布的权重均标注 Apache 2.0。它们可一次前向返回各选项的概率。</p>
+<p><strong>值得试：</strong>用同一段有风声的录音试「雨声、风扇、空调」几个标签，再换顺序、加一个干扰项，比较排序有没有不合理地翻转。</p>
+<p><strong>入口：</strong>作者仓库有 Transformers 用法、模型集合及推理示例。 <a href="https://github.com/idiap/optio-audio-jev">作者仓库</a> · <a href="https://arxiv.org/abs/2612.04027">论文</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-16</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-16</guid>
 <pubDate>Wed, 16 Dec 2026 01:40:16 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p><strong>进展：</strong>Google 上线批量转写和 Live 流式两版。批量版的转写和逐词时间戳最长支持 8 小时；如果还要区分说话人，单段最多 15 分钟，最多识别 8 位。</p>
 <p><strong>值得试：</strong>做长访谈索引可以先整段转出时间戳；需要分人时再按话题分段。测试词表时可以拿一段有产品名、人名的录音，看看专有名词有没有少改几遍。</p>
 <p><strong>入口：</strong>经 Gemini API 调用，没有本地权重。流式版和批量版的输入、接入方式不同。 <a href="https://deepmind.google/models/model-cards/gemini-transcribe-1/">DeepMind 模型卡</a> · <a href="https://docs.cloud.google.cn/gemini/platform/models/gemini/transcribe-1">Google Cloud 接入说明</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-10</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-10</guid>
-<pubDate>Thu, 10 Dec 2026 01:24:52 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Ideogram 4.6 Dev 放出可下载权重，ComfyUI 已合入本地支持</strong></p>
-<p><strong>进展：</strong>9.3B 的同一套权重能文生图，也能按文字编辑已有图片。ComfyUI 的 Snapback 节点可以把未改区域的原图像素放回去。</p>
-<p><strong>值得试：</strong>拿一张有文字、反光和细纹理的图，连续改三次同一个物件，对照开启和关闭 Snapback 后，非编辑区有没有漂。</p>
-<p><strong>怎么跑：</strong>官方 BF16 支持 Diffusers；FP8、NF4 可用官方推理代码，官方称两种量化都能整模放进单张 24 GB 卡。ComfyUI 本地支持已合入，和收费的 Partner Node 分开。代码 Apache 2.0；权重需要接受条款，商用有营收等限制。 <a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev">官方权重</a> · <a href="https://github.com/ideogram-oss/ideogram4.6">官方仓库</a> · <a href="https://github.com/Comfy-Org/ComfyUI/pull/18322">ComfyUI 本地支持</a></p>
-<p><strong>2. Nano Banana 3 能拆图层，API 可以导出带可编辑文字的 SVG</strong></p>
-<p><strong>进展：</strong>谷歌上线了局部编辑、分层和遮挡补全。支持 SVG 输出的入口还可以保留可编辑文字。</p>
-<p><strong>值得试：</strong>拿一张带招牌、半遮挡人物和投影的海报，拆层后把人物移开，顺手改一行原文。看看补出来的背景能否用，以及文字还在不在文字层。</p>
-<p><strong>怎么跑：</strong>Gemini 可试编辑；带可编辑文字的 SVG 看 Google Flow 或 Gemini API 的分层入口。托管服务，未公开下载权重。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">谷歌发布说明</a> · <a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3">API 分层示例</a></p>
-<p><strong>3. Code Any Shape：一张图生成可改参数的 Blender 物件</strong></p>
-<p><strong>进展：</strong>4B 视觉语言模型从单图写出 GeoFunc 程序，交给 Blender 执行；作者同时放出了推理代码、权重和在线演示。</p>
-<p><strong>值得试：</strong>拿一个轮廓清晰的台灯或手柄，改生成代码里的厚度或圆角，看能不能保住整体比例。它好玩的地方是出图以后还有参数可改。</p>
-<p><strong>怎么跑：</strong>从项目页进在线演示也行；本地按官方仓库走，作者指定 Blender 5.0.1。模型与主代码 Apache 2.0，随附的部分第三方组件另有条款。 <a href="https://dyfcalid.github.io/code-any-shape/">项目与演示</a> · <a href="https://github.com/dyfcalid/code-any-shape">官方仓库</a></p>
-<p><strong>4. Magenta RealTime 3 能听着你弹，再跟着伴奏</strong></p>
-<p><strong>进展：</strong>Google DeepMind 放出了实时音乐伴奏模型，接收现场音频，可指定它主要补贝斯、鼓或其他声部。</p>
-<p><strong>值得试：</strong>不用准备完整歌曲。先用手打出四拍，再故意换个重音，听它能不能跟上；接一段吉他，则可以试试换和弦以后贝斯会怎么走。</p>
-<p><strong>怎么跑：</strong>官方 HelloA2A 面向 Apple Silicon Mac，也有音频转音频文档。代码 Apache 2.0，权重 CC BY 4.0 并附使用条款。 <a href="https://magenta.withgoogle.com/mrt3">HelloA2A</a> · <a href="https://huggingface.co/google/magenta-realtime-3">官方权重</a></p>
-<p><strong>5. AmphionLive 放出四档全双工语音模型</strong></p>
-<p><strong>进展：</strong>团队公开了技术报告、0.6B 到 9B 的四档模型和语音代理框架；对话时可以打断模型，框架也可把任务交给外部编码工具。</p>
-<p><strong>值得试：</strong>说到一半故意停住，接着追加一句；再在模型回答中途纠正一个名词。这比单看回答快不快，更容易测出它能不能管好双方的话轮。</p>
-<p><strong>怎么跑：</strong>官方网页可听演示，仓库有本地运行入口；型号页有共享 Talker 以及部分 MLX、FP8 变体。仓库列明代码与模型贡献按 Apache 2.0 发布，衍生模型另查各自底座条款。 <a href="https://github.com/AmphionTeam/AmphionLive">官方仓库</a> · <a href="https://huggingface.co/AmphionLive">模型合集</a></p>
-<p><strong>6. SANA-Video 2.5 开放基础版和少步版，同步生成立体声</strong></p>
-<p><strong>进展：</strong>NVlabs 公布 5 至 15 秒、1344×768 的文生视频模型，输出 32 kHz 立体声。基础版之外有 4 或 8 步的蒸馏版。</p>
-<p><strong>值得试：</strong>先做一个 5 秒、声音必须卡准画面的镜头，比如一颗球弹两次、第二次滚进画外。两版用同一个提示词，比较落地声和时间点。</p>
-<p><strong>怎么跑：</strong>可先用官方在线演示。官方文档的默认 5 秒 BF16 配置约需 46 GB 显存。模型卡标注权重 Apache 2.0；官方说明少步版及 MiniMax 音频 VAE 的使用还涉及 MiniMax H3 社区条款。 <a href="https://nvlabs.github.io/Sana/docs/sana_video25/">运行文档</a> · <a href="https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5">官方权重及条款</a></p>
-<p><strong>7. Sage-Evolve-35B 可下载，项目公开了模型如何按失败案例迭代</strong></p>
-<p><strong>进展：</strong>上海人工智能实验室团队发布 35B MoE 权重及配套框架。框架把测试暴露的问题变成训练实验，再用隔离的测评检查这一轮改动。</p>
-<p><strong>值得试：</strong>同一批资料给底座和后训练版各跑一次：塞进两份口径冲突的长文档，让它们找出矛盾并定位原句。结果比总分更能看出改进在哪里。</p>
-<p><strong>怎么跑：</strong>官方模型卡列出 Transformers、vLLM 和 SGLang；模型权重 MIT，硬件配置以实际精度和上下文长度为准。 <a href="https://huggingface.co/internlm/Sage-Evolve-35B">官方模型卡</a> · <a href="https://github.com/InternLM/Sage-Evolve">训练框架</a></p>
-<p><strong>8. FLUX 3.1 Video 可以把图、视频和音频一起当参考</strong></p>
-<p><strong>进展：</strong>Black Forest Labs 的新版支持混合参考输入，也能用提示词改已有视频。可以分别指定哪份素材约束人物、场景、动作或声音。</p>
-<p><strong>值得试：</strong>分别给一张道具图、一段运镜和一段短音轨，要求保留道具轮廓与镜头运动。先测一个短镜头，再看哪种参考最容易被忽略。</p>
-<p><strong>怎么跑：</strong>首发走 BFL API，提供快档和质量档。未提供公开可下载权重，企业授权和微调另行洽谈。 <a href="https://bfl.ai/blog/flux-3-1-video">BFL 发布说明</a></p>]]></description>
 </item>
 </channel>
 </rss>
