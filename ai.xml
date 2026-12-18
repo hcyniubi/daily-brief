@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-18</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 01:45:20 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 混元图像 3.5 正式版：同一套素材可以一起出透明底</strong></p>
+<p>进展：腾讯混元发布 Hy Image 3.5 正式版。支持组图生成、带透明通道的输出，以及用点选位置指向局部编辑。</p>
+<p>值得试：用同一张参考图出四个物件，再只改其中一个的配色。把 PNG 放到深色和浅色背景上，接缝、半透明边和投影最容易看出是不是能直接交付。</p>
+<p>入口：腾讯云 TokenHub 的模型页面提供调用入口；未见可下载权重。 <a href="https://cloud.tencent.com/tokenhub/hy-image-v3.5">腾讯云模型页</a> · <a href="https://hunyuan.tencent.com/blog">腾讯混元发布列表</a></p>
+<p><strong>2. dflow_2b 1.1：独立生图模型换用 Apache 2.0 权重许可</strong></p>
+<p>进展：作者更新了 2B 文生图模型。1.1 模型卡将权重及推理包列为 Apache 2.0，ComfyUI 自定义节点为 GPL-3.0，Gemma 文本编码器和解码器遵循各自条款。</p>
+<p>值得试：模型既吃普通描述，也支持 JSON 布局。同一份海报构图，分别用两种输入出图，看看哪种更能稳住标题和主体的位置。</p>
+<p>入口：作者提供 ComfyUI 自定义节点和示例工作流。模型卡的 Python 路径给出约 9 GB 空闲显存、支持 BF16 的 NVIDIA GPU，或至少 16 GB 内存的 Apple Silicon；这两项是作者给出的运行条件。 <a href="https://huggingface.co/data-archetype/dflow_2b">模型卡及下载</a> · <a href="https://huggingface.co/data-archetype/dflow_2b/commits/main">1.1 提交记录</a></p>
+<p><strong>3. Mistral 5 Nano 和 Flash 开放预览权重</strong></p>
+<p>进展：Mistral 和 NVIDIA 合作训练两款 MoE：Nano 总参数 95.2B、每 token 激活 6.7B；Flash 为 422.1B、激活 24.1B。两款文档均标注 100 万 token 上下文。</p>
+<p>值得试：用同一个小项目让两款模型各做一次跨文件修改，直接比改动是否命中需求、有没有破坏原交互。Nano 每步激活的参数虽少，部署仍要考虑完整专家权重的存放。</p>
+<p>入口：发布页链接官方权重及 API。使用 Mistral Ecosystem Open-Weight 5 许可，由 MIT 修改而来，商业部署先看实际条款。 <a href="https://mistral.ai/news/mistral-5/">Mistral 发布说明</a> · <a href="https://docs.mistral.ai/models/mistral-5-nano">Nano 文档</a> · <a href="https://docs.mistral.ai/models/mistral-5-flash">Flash 文档</a></p>
+<p><strong>4. Muse Video 2：拿现有片段改画面，也能改声音</strong></p>
+<p>进展：Meta 同时推出 Muse Video 2 和 Muse Image 2。视频模型可用图像、视频或音频作参考，官方展示单次生成最长 30 秒，并展示对已有片段的镜头运动、外观和声音进行编辑。</p>
+<p>值得试：找一段带对白的移动镜头，只让模型换一个道具。看人物口型、运镜和对白有没有被一起改掉，比从零生成更能测出它是否适合返工。</p>
+<p>入口：Meta 提供 Muse 与开发者 API 入口，未公布下载权重；产品页上有原片和编辑结果可对照。 <a href="https://research.meta.ai/blog/muse-video2-and-image2">Meta 发布页与样片</a></p>
+<p><strong>5. Visual Finisher：从旧图里挑一张，接回 ComfyUI 做后期</strong></p>
+<p>进展：社区扩展 v3.21 能把既有输出读入图库，作者标注最多 2 万张。可以选中一张旧图接回已有后处理流程，并在面板比较处理前后。</p>
+<p>值得试：找一张构图满意但细节发虚的旧图，沿用现有放大流程只重做这张。图库能直接接回工作流，才是它比普通图片浏览器省事的地方。</p>
+<p>入口：从作者 GitHub Releases 下载安装，属于社区扩展，标准版 AGPL-3.0。 <a href="https://github.com/flynbird-cyber/Visual-Finisher">项目与安装说明</a></p>
+<p><strong>6. Seed3D 3.0：同一件模型，可以只细化其中一个零件</strong></p>
+<p>进展：字节 Seed 公布 Seed3D 3.0，可输入 1 至 6 张参考图，选择五档几何细节，支持 4K 或 8K PBR 贴图，并可只细化选定部件的几何。</p>
+<p>值得试：先用同一张正视图配两套背视图，比较背部几何是否真的跟着参考变化。看部件细化样片时，重点留意拆回去后边缘能不能对上。</p>
+<p>入口：官方发布页有多视角、拆件和细化对照。BytePlus API 在官方说明中仍列为计划上线，未见开放权重。 <a href="https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control">ByteDance Seed 发布页</a></p>
+<p><strong>7. NVIDIA Kumo TLP：给几行已标注的样例，让模型判断剩下的行</strong></p>
+<p>进展：NVIDIA 发布 Kumo TLP 的说明和权重。它先用表格模型读样本行，再让 Nemotron 3 Nano 结合列名、说明和样本，为待判断行输出各类别概率。</p>
+<p>值得试：拿一份匿名化的工单表预测是否需要返工。先只给列名，再加每列的业务含义，对比同一批验证行，看看文字背景有没有带来实际增益。</p>
+<p>入口：官方有模型卡和 Python 示例。表格权重用 OpenMDW 1.1，语言模型及 tokenizer 用 NVIDIA Nemotron Open Model License。 <a href="https://docs.nvidia.com/sdgm/structured-data-models/models/tlp">NVIDIA 文档</a> · <a href="https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor">模型卡</a></p>
+<p><strong>8. OpenEmbed：按画面描述找图片，也能找扫描文档页</strong></p>
+<p>进展：OpenEmbed 提供 0.8B、2B、4B 和 9B 权重，将文字、图片和扫描页映射到同一套检索向量。团队也公开了后训练数据、训练代码及缓存的教师向量。</p>
+<p>值得试：用一句描述找出参考图库里相似的画面，再试一句只在图表里有答案的问题，看看能否把正确的扫描页排到前面。这是用来找素材的模型，找出的页可以交给别的模型读。</p>
+<p>入口：从作者 2B 模型卡可下载权重，卡上标注 CC BY-NC 4.0，并给出 Transformers、Sentence Transformers 与 vLLM 示例。 <a href="https://huggingface.co/UCSC-VLAA/OpenEmbed-2B">OpenEmbed-2B 模型卡</a> · <a href="https://arxiv.org/abs/2612.02432">论文</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-17</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 01:44:16 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p><strong>进展：</strong>KAIST、ETH 和索尼的研究把长序列分成小段处理。新画面进来时先复用已经建好的高斯点，主要补建缺失或质量差的区域，最后可以导出常见的 PLY。</p>
 <p><strong>值得试：</strong>看长序列对比时，找相机两次经过同一扇门的片段。留意门框有没有叠影，新补的部分会不会把原来的边缘带歪。</p>
 <p><strong>入口：</strong>官方已公开 Apache 2.0 代码和按相机位姿输入的推理示例；仓库将预训练权重列为待发布，目前先看成果和评测。 <a href="https://github.com/cvlab-kaist/ReMemSplat">官方代码</a> · <a href="https://arxiv.org/abs/2612.17335">论文与对比</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-11</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-11</guid>
-<pubDate>Fri, 11 Dec 2026 01:48:18 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Qwen-SVG 把插画、动效、字幕和声音写进同一个文件</strong></p>
-<p><strong>进展：</strong>阿里 Qwen 团队公布研究样例：图形由路径和渐变组成，动效由时间和变换参数控制，声音用 JavaScript 从文件里的系数还原。</p>
-<p><strong>值得试：</strong>先看蝴蝶样例：改翅膀拍动的节奏只用动关键帧，不必重生成整段视频。</p>
-<p><strong>入口：</strong>仓库可看样例与技术报告，未见推理权重。需要解码的音频样例用项目的网页入口。 <a href="https://github.com/QwenLM/Qwen-SVG">官方样例和报告</a></p>
-<p><strong>2. SAMTok-v2：用一句话选中画面里的具体部件</strong></p>
-<p><strong>进展：</strong>发布 0.8B、2B、4B、9B、27B 权重和独立的区域编码器。它能把点、框或已有遮罩转换成模型可读的区域，也能从一句描述返回像素级遮罩。</p>
-<p><strong>值得试：</strong>试一张零件很多的图，分别指着「右边的金属扣」和「所有圆形螺丝」，看它能不能把多个相似对象选干净。</p>
-<p><strong>入口：</strong>作者提供 Transformers 推理、CLI 和 Colab 示例。项目按 Apache 2.0 发布，底模 Qwen 与 SAM 2.1 组件各自遵循原许可。 <a href="https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2">官方代码与 Notebook</a> · <a href="https://huggingface.co/MSALabPKU/SAMTok-v2-4B">4B 权重</a></p>
-<p><strong>3. Nanbeige4.3-3B 放出官方 GGUF</strong></p>
-<p><strong>进展：</strong>模型重复走同一组 Transformer 层，复用权重；3B 指非嵌入参数。团队同时发布了适配这个循环架构的量化权重。</p>
-<p><strong>值得试：</strong>本地拿同一份带错别字和模糊日期的中文会议纪要，分别让它提待办和输出 JSON，观察漏项和格式，比只跑一道数学题更实用。</p>
-<p><strong>入口：</strong>权重 Apache 2.0。模型卡有 Transformers 和 vLLM 示例，官方 GGUF 页另列 LM Studio、Ollama 和 llama.cpp 的运行方式。 <a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B">模型卡</a> · <a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF">官方 GGUF</a></p>
-<p><strong>4. 微信 WeMM-Embedding-Omni：一句话找回带声音的视频</strong></p>
-<p><strong>进展：</strong>微信视觉团队公开从 0.9B 到 35B-A3B 的五档嵌入模型，把文字、图片、扫描文档、音频和带声视频转换成同一空间里的向量，供检索使用。</p>
-<p><strong>值得试：</strong>用「关门后有脚步声」找素材，再用同一批视频对比只检索画面和检索画面加声音，看看缺的片段能不能找回来。</p>
-<p><strong>入口：</strong>正式权重采用 Apache 2.0，个别第三方组件沿用原许可。0.9B 模型卡有 PyTorch 和 Transformers 样例，也链接了 FP8、GGUF。 <a href="https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B">0.9B 权重与用法</a> · <a href="https://github.com/Tencent/WeMM-Embedding">官方仓库</a></p>
-<p><strong>5. SenseNova-Realita 公开推理代码和 FP8、GGUF 权重</strong></p>
-<p><strong>进展：</strong>商汤这套模型用参考图生成口播画面，可以跟着已有音轨做口型，也可以用文稿生成台词和对应的视频。12 月 10 日公开了推理代码。</p>
-<p><strong>值得试：</strong>用有使用权的虚拟角色图和一段有明显停顿的配音，看停顿时嘴和头部会不会还在动。</p>
-<p><strong>入口：</strong>LightX2V 有运行说明。作者 FP8 离线稳态测试超过 24 fps 时，544p 用 4 张 RTX 5090，768p 用 8 张。推理代码 Apache 2.0，基于 MiniMax-H3 的权重另受其社区许可约束。 <a href="https://huggingface.co/sensenova/SenseNova-Realita-V1.0">模型卡与推理说明</a> · <a href="https://github.com/ModelTC/LightX2V">LightX2V</a></p>
-<p><strong>6. Irodori-TTS v5 Small：旁白语气可以在一句话里切换</strong></p>
-<p><strong>进展：</strong>日语语音模型把音色描述和说话风格拆成独立输入，台词中可标注停顿、耳语或语气变化。单次最长 60 秒，还能接着已有片段往下生成。</p>
-<p><strong>值得试：</strong>同一段旁白先平静地读，到一句话的一半改成耳语，听转折有没有生硬停顿、是不是还像同一个人。</p>
-<p><strong>入口：</strong>作者发布 MIT 权重，仓库提供本地推理和 Gradio 界面；模型卡有可以直接听的样例。 <a href="https://huggingface.co/Aratako/Irodori-TTS-v5-Small">权重与音频示例</a> · <a href="https://github.com/Aratako/Irodori-TTS">推理代码</a></p>
-<p><strong>7. ReCAST 用 50 轮对照看图会不会越改越走样</strong></p>
-<p><strong>进展：</strong>Adobe 等研究者在训练时让模型看到前几轮自己造成的小偏差，再学习继续编辑。作者实验中，应用到 FLUX.3 Klein Base 后，第 20 轮的背景感知差异 LPIPS 从 0.423 降到 0.223。</p>
-<p><strong>值得试：</strong>拖动项目页滑块，专看没被点名的背景纹理和人物脸。某一轮改得漂亮、连续十几轮还稳住，是两件事。</p>
-<p><strong>入口：</strong>目前能看论文和交互对照，项目页未列可下载权重。 <a href="https://kim-dahye.github.io/recast/">交互对照和论文</a></p>
-<p><strong>8. Gemini Transcribe 1：长录音能一次交给 API</strong></p>
-<p><strong>进展：</strong>Google 上线批量转写和 Live 流式两版。批量版的转写和逐词时间戳最长支持 8 小时；如果还要区分说话人，单段最多 15 分钟，最多识别 8 位。</p>
-<p><strong>值得试：</strong>做长访谈索引可以先整段转出时间戳；需要分人时再按话题分段。测试词表时可以拿一段有产品名、人名的录音，看看专有名词有没有少改几遍。</p>
-<p><strong>入口：</strong>经 Gemini API 调用，没有本地权重。流式版和批量版的输入、接入方式不同。 <a href="https://deepmind.google/models/model-cards/gemini-transcribe-1/">DeepMind 模型卡</a> · <a href="https://docs.cloud.google.cn/gemini/platform/models/gemini/transcribe-1">Google Cloud 接入说明</a></p>]]></description>
 </item>
 </channel>
 </rss>
