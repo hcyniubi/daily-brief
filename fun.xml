@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-18</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 02:43:28 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 快充满的时候，这个 USB-C 转接头会自己拔掉</strong></p>
+<p>日本 AREA 的 MANTAN DETACHABLE PRO 支持最高 140 W USB PD，新增电压、电流和功率显示。设备接近充满时，转接头会把插头从接口里顶出来。发布页最值得看的是那段动作演示：为了解决一个软件也能处理的问题，它真的做了一套机械结构。</p>
+<p>入口：<a href="https://www.value-press.com/pressrelease/384638">AREA 发布公告</a></p>
+<p><strong>2. 在网页上选中一句话，字底下会冒火</strong></p>
+<p>HyperSelect 用 WebGL 替换普通的纯色选区，主页可直接试火焰、冰和电弧。用鼠标划过两行，再滚动页面，特效还会贴着选中的字走，复制仍沿用浏览器原来的选区。</p>
+<p>入口：<a href="https://alixsep.github.io/hyperselect/">作者演示</a></p>
+<p><strong>3. 浦东美术馆有一场可以躺着听的展</strong></p>
+<p>迪米特里·德·佩罗的《声音剧场》今天在浦东美术馆开幕，展至 2027 年 2 月 14 日。展览用光影、装置和游走的声音代替固定舞台；同一段声音，站着听和把身体贴近地面，感受会不一样。</p>
+<p>入口：<a href="https://whlyj.sh.gov.cn/gqfc/20261029/0ba333265e524e66a1784116e517f1ec.html">浦东美术馆展览介绍</a></p>
+<p><strong>4. Inkscape 能把多张 SVG 放进同一个窗口了</strong></p>
+<p>12 月放出的 1.5 Alpha 把不同文档做成标签页，还加了选区统一换色和沿路径直接放文字。拿一套图标副本试一下换色：同一颜色散在几个对象上时，这个入口比逐个进填充面板省事。</p>
+<p>入口：<a href="https://lists.inkscape.org/hyperkitty/list/inkscape-docs%40lists.inkscape.org/thread/U6VE6DIE7EMIGPUWMST6PYZW6COZJXMS/">Inkscape 开发团队说明</a></p>
+<p><strong>5. 把小方块斜过来，里面的水跟着晃</strong></p>
+<p>创客的 ELEMENT 方块用加速度计判断重力方向，让虚拟水随倾斜和摇晃起浪，还加了水声和火焰噼啪声。视频里尤其值得看的是猛转手腕后突然停住，画面和声音怎么一起让人觉得里面真有东西。</p>
+<p>入口：<a href="https://www.instructables.com/ELEMENT-the-Interactive-Universe-Cube/">作者制作记录</a></p>
+<p><strong>6. 《地平线 6》预告冲绳扩展，路面还能奏出旋律</strong></p>
+<p>Xbox 公布《Racers Paradise》将于 2027 年 1 月 21 日推出，加入冲绳新地图、新赛道和落后即淘汰的比赛。比车型名单有意思的是预告里的旋律公路：车沿着路开，路面本身会发出一段曲调。</p>
+<p>入口：<a href="https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/">Xbox 官方预告</a></p>
+<p><strong>7. 同一个地点，可以听到原声和一首用它改编的曲子</strong></p>
+<p>Cities and Memory 更新了全球声音地图，靠近的录音点会聚在一起，放大地图再分开，也能按作者或项目筛选。随手挑一个地点，先听现场录音，再听创作者怎样拿同一段环境声做成另一首作品。</p>
+<p>入口：<a href="https://citiesandmemory.com/sound-map/">声音地图</a></p>
+<p><strong>8. 大上把手机投屏器做成了一块 6.13 英寸彩墨屏</strong></p>
+<p>DASUNG Link2C 可以映出手机画面，也能从墨水屏端反控，设备本身还能读 EPUB 和 TXT。它值得看的是两种用法怎么衔接：平时拿它当手机的第二块屏，出门只看书时，可以不一直开着投屏。海外入口是众筹项目。</p>
+<p>入口：<a href="https://www.indiegogo.com/en/projects/dasung/worlds-first-613-inch-color-e-ink-wireless-secondary-monitor-for-phones/updates">DASUNG 众筹项目页</a></p>
+<p><strong>9. 同一台苹果家居屏，上半截靠胶，下半截靠螺丝</strong></p>
+<p>iFixit 拆开 HomeView 时，屏幕和上部扬声器都遇到难松开的胶；到底座，电源板反倒拆几颗螺丝就能取出。把拆解图上下对照着看，同一件产品的可维修性差在哪儿，一眼就能看出来。</p>
+<p>入口：<a href="https://www.ifixit.com/News/120317/homeview-teardown-a-surprising-step-backward">iFixit 原始拆解</a></p>
+<p><strong>10. 把椰枣核磨碎，做成像水磨石的砖</strong></p>
+<p>Datecrete 在 2026 首尔设计奖获特别奖，工作室拿废弃椰枣核做不含水泥和树脂的材料，用在砖、器物和建筑表面。近照能看到颗粒怎么留在基底里，比光看材料理念更有意思。</p>
+<p>入口：<a href="https://datecrete.com/">Datecrete 工作室</a></p>
+<p><strong>11. NASA 把太阳系做成了 32:9 的超宽画面</strong></p>
+<p>这段为展厅宽屏制作的可视化从地球附近一路扫到外行星，并用 NASA/JPL 的星历数据画出轨道。网页可下超宽版视频和静帧，想在宽屏上完整看一遍，选 3840×1080 的原始 MP4。</p>
+<p>入口：<a href="https://science.nasa.gov/svs/solar-system-eic-display/">NASA 可视化工作室</a></p>
+<p><strong>12. Safari 的标签页可以排到浏览器侧边</strong></p>
+<p>苹果 27.3 给 Mac、iPad 和 iPhone Duo 的 Safari 加了竖排标签，还能对没有深色主题的网页启用自适应深色模式。开十来篇长标题文章时，试试侧栏：标题不用挤成几个字，正文上方也不会再被标签横着占满。</p>
+<p>入口：<a href="https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/">苹果更新说明</a></p>
+<p><strong>13. Mac 静音，触控板却能开口说话</strong></p>
+<p>nospeaker 用 Force Touch 触控板里负责模拟点击的触觉马达振动玻璃，让它发出能听到的声音。先听作者录的演示，比装来当播放器更有意思：它把本来只给手指的反馈变成了空气里的声音。</p>
+<p>入口：<a href="https://github.com/os6/nospeaker">作者代码与演示</a></p>
+<p><strong>14. 《燕云十六声》的江南，第一站从水上进杭州</strong></p>
+<p>官方公布江南扩展将于 12 月 25 日开放首站杭州，并请叶锦添参与视觉设计。预告里可以留意河道旁的码头、桥和屋顶：同一条街，从船上和屋顶经过会是两条路线。</p>
+<p>入口：<a href="https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/">PlayStation 官方预览</a></p>
+<p><strong>15. 这个 VR 展里，上一位观众留下的痕迹还没散</strong></p>
+<p>何子彦的《P for Propositions》在新加坡 Padimai 开展，展至 2027 年 3 月 17 日。虚拟空间随访客移动和相遇而变，留下的痕迹会渐渐消退，却能影响下一位看到什么；这是现场体验，网页可看介绍。</p>
+<p>入口：<a href="https://padimai.net/announcements/p-for-propositions">Padimai 展览公告</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-17</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-17</guid>
 <pubDate>Thu, 17 Dec 2026 02:08:06 GMT</pubDate>
@@ -275,56 +325,6 @@
 <p>8BitDo 的 Forest Wonder 套系 11 月在欧洲开售。Retro 87 附带两颗可编程大按键，配套 R8 鼠标的底座既充电也收接收器。最有意思的是按键可以离开键盘摆，把最常按的两个快捷键变成伸手就能拍到的东西。 <a href="https://www.8bitdo.com/forest-wonder-keyboard-mouse-set/">产品图与按键布局</a></p>
 <p><strong>15. 让一群虚拟细胞自己聚拢，做成演出的开场动画</strong></p>
 <p>Computer Arts Society 12 月把会员展搬进可用方向键走动的在线展厅。先看 Andy Lomas 的《Crysalis》：他用自写程序模拟细胞对化学信号的反应，做出了随聚集过程变化的形体，这段影像也是 Max Cooper 今年一场演出的开场。 <a href="https://www.computer-arts-society.com/exhibitions/members-exhibition-2026/index.html">在线展厅</a> · <a href="https://www.computer-arts-society.com/exhibitions/members-exhibition-2026/andy-lomas.html">Crysalis 影像</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-11</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-11</guid>
-<pubDate>Fri, 11 Dec 2026 02:44:11 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 把墨水屏翻开，左页读书，右页写字</strong></p>
-<p>InkLeaf 用铰链并排接上两块 10.3 英寸 E Ink Carta。看官方演示里，读到哪儿就在哪一页旁边写，不必贴着书页挤注释框，也不用缩窄 PDF。团队计划 2027 年 1 月 26 日启动众筹，目前还不是现货。</p>
-<p><a href="https://useinkleaf.com/">InkLeaf 实机演示与规格</a></p>
-<p><strong>2. 3D 打印机换完喷头，接着在塑料上镀铜</strong></p>
-<p>Johnson Che 给一台 Voron 加装喷涂、供液和电镀工具，让打印机构在塑料件上沿预定路线形成铜线。最好看的是四个工具头各自回到磁吸停靠位的片段。作者也贴出了线阻实测，正好能看到这台原型离电路板有多远。</p>
-<p><a href="https://faradaic-printer.netlify.app/">Faradaic 原型、过程视频和数据</a></p>
-<p><strong>3. 《GT7》把经典 Autumn Ring 拉出了一条 8.7 公里长线</strong></p>
-<p>免费更新 Spec IV 第二部分让经典 Autumn Ring 回归，除了那个标志性的绕圈弯和 Mini 短线，还有 8.723 公里的 GP 布局。可以先跑一圈短线找回节奏，再换 GP 看同一座赛道怎么从连弯练习变成长距离比赛。</p>
-<p><a href="https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/">PlayStation 官方更新说明</a></p>
-<p><strong>4. 用四道闪电给一株棕榈树曝光</strong></p>
-<p>上海 Fotografiska 的「风暴」开幕，展到 2027 年 2 月 21 日。先看罗伯托·乌尔卡亚那件作品：在亚马孙河床，用四道闪电在一张长达 30 米的感光纸上留下棕榈树。再对照展里新井卓的小幅银版，同样是记录现场，照片的尺寸完全改变了观看距离。</p>
-<p><a href="https://shanghai.fotografiska.com/zh/exhibitions/prixpictet">展方中文页</a></p>
-<p><strong>5. 视频暂停之后，可以往回退一帧</strong></p>
-<p>Frame Player 2 是面向 Windows 和 macOS 的播放器，支持双向逐帧，12 月 10 日有新的测试版。拿一段动作很快的录像试逗号和句号键，比拖进度条更容易找到碰撞那一帧，或对准转场接上的地方。</p>
-<p><a href="https://github.com/risenxxx/frame-player">逐帧功能与安装</a> · <a href="https://github.com/risenxxx/frame-player/releases/tag/v2.0.0-beta.89">测试版发布页</a></p>
-<p><strong>6. 转一下屏幕里的蓝闪蝶，翅膀的颜色跟着换</strong></p>
-<p>这只 Morpho didius 用高斯泼溅重建，模型能保留一点随视角变化的反光。别光把翅膀放大，从正面慢慢拖到斜侧面，看蓝色亮斑怎么从翅面滑开。</p>
-<p><a href="https://superspl.at/scene/5a0f9818">在 SuperSplat 旋转标本</a> · <a href="https://news.ycombinator.com/item?id=50807506">作者的拍摄说明</a></p>
-<p><strong>7. 一副开放式耳机，把材料功夫花在了 50 毫米振膜上</strong></p>
-<p>HEDDphone DX 用了新做的 50mm 高冲程薄层碳纤维振膜。厂商想同时把振膜做轻、做硬，又留足重放低频需要的行程。技术页有材料设计的来路；官方的 20Hz 下潜说法值得和独立测量分开看。</p>
-<p><a href="https://hedd.audio/products/heddphone-dx">DX 结构与规格</a> · <a href="https://hedd.audio/pages/thin-ply-carbon-diaphragm">薄层碳纤维振膜说明</a></p>
-<p><strong>8. 问一群人最早上网在干什么，再去档案里找回那些网页</strong></p>
-<p>美国国会图书馆 12 月分享了一次旧网寻宝：读者用便签写下最早的上网记忆，馆员再把其中的线索接到网页存档。点进去可以沿正文里的旧网页入口逛一圈，看看那些当年很普通的页面是怎么保存下来的。</p>
-<p><a href="https://blogs.loc.gov/thesignal/2026/12/surfacing-memories-of-the-early-internet-in-our-web-archives/">馆员文章与网页档案入口</a></p>
-<p><strong>9. Justice 给《GTA VI》做的配乐，可以单独听了</strong></p>
-<p>原声专辑标注 12 月 11 日发行，收的是 Justice 为游戏写的配乐，和车里 Flash FM 的电台选曲各有一套。可先试听《Flower In A Hurricane》：SZA、Tame Impala 和 King Gizzard &amp; The Lizard Wizard 都在里面，听吉他和人声怎么接进同一条复古电子声线。</p>
-<p><a href="https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134">Apple Music 原声专辑</a> · <a href="https://www.rockstargames.com/VI/music">Rockstar 游戏音乐入口</a></p>
-<p><strong>10. 同一条骑行记录，为什么换个软件累计爬升就变了</strong></p>
-<p>GradeTrace 是 iPhone 和 iPad 上读取 GPX 的付费工具。导入一条轨迹，拖动它的海拔过滤设置，看看沿途小起伏被算进去或滤掉后，累计爬升会差多少。适合拿自己走过的路线验证。</p>
-<p><a href="https://apps.apple.com/jp/app/gradetrace-gpx-elevation/id6843567836">App Store 功能页</a></p>
-<p><strong>11. 一张指向银河中心的照片，原图里有约三亿颗星</strong></p>
-<p>NASA 把罗曼望远镜首批图像之一单独做成了每日天文图。顺着页面进原图，先看那些像烟雾的暗带，再放大暗带边缘：缩略图上像一块底色的地方，放大后仍能看到密密的点。</p>
-<p><a href="https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/">NASA 每日天文图与原图入口</a></p>
-<p><strong>12. 机位怎么摆，可以拿一台虚拟相机试</strong></p>
-<p>Scene 把景别、机位、焦距和运镜拆成图解，在网页里还能自己摆相机。试着维持人物在画面里的大小，先把机位推近，再用更广的焦距补回来，背景大小和空间关系的变化比背术语直观得多。</p>
-<p><a href="https://scene.p10node.org/">Scene 摄影机位手册</a></p>
-<p><strong>13. 制鞋工厂原本的声音，撑起了一整部短片</strong></p>
-<p>Jack Orton 的《The Lift Tower》跟拍英格兰北安普顿的制鞋车间。可以留意一双鞋经过多少人的手：机器声时紧时松，手上动作却很稳，工序接工序本身就剪出了一拍一拍的节奏。</p>
-<p><a href="https://www.nowness.com/films/the-lift-tower-northampton-jack-orton/">NOWNESS 正片</a></p>
-<p><strong>14. DxO 连 iPhone 的前摄也单独做了光学校正</strong></p>
-<p>DxO 12 月 8 日更新的校正模块给六款 iPhone Pro 分别测了主摄、超广角、长焦和前摄，也补进一批相机镜头。最适合对照的是同一个超广角 RAW DNG 开关校正前后，看看墙线被拉直多少、画面边角为此裁掉多少。模块在支持的 DxO 软件内下载。</p>
-<p><a href="https://www.dxo.com/en/news/optics-modules-december-2026/">DxO 官方机型和镜头清单</a></p>
-<p><strong>15. 给麦克风哼一声，网页画出一张等高线地图</strong></p>
-<p>SOUNDTAPE 把录音的频谱当成地形：强的频率是山脊，弱的是谷。先哼一个稳住的长音，再加几个短促的拍手声，看平滑的山脊怎样被一座座尖峰切开。允许麦克风后可录制，页面支持回放和下载。</p>
-<p><a href="https://hellojomp.com/soundtape/">SOUNDTAPE 在线作品</a></p>]]></description>
 </item>
 </channel>
 </rss>
