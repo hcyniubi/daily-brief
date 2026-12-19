@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-19</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-19</guid>
+<pubDate>Sat, 19 Dec 2026 02:50:05 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 450 个机械像素，只用九个电磁铁翻动</strong></p>
+<p>FlipTrack 的 50×9 显示板背后有一辆小滑车。马达把九个电磁铁拉过整面板，滑车每到一列就翻对应像素。看演示时留意滑车经过后图案仍会留在原位：写完一屏，像素自己保持，不必一直通电顶着。</p>
+<p>入口：<a href="https://github.com/griffotron/FlipTrack">作者仓库与演示</a></p>
+<p><strong>2. 同一组连拍，可以同时放大每张的同一个位置</strong></p>
+<p>Radiant Flow 的 Survey 视图把候选照片放在一块，联动 100% 放大镜，还能叠加对焦峰值。挑一组人像连拍时，把几张的眼睛对在一个位置看，省掉来回打开、放大、再找眼睛的动作。Mac 和 Windows 都有。</p>
+<p>入口：<a href="https://radiantimaginglabs.com/en/blog/meet-radiant-flow">开发者介绍</a></p>
+<p><strong>3. 这家设计工作室的网站，点「关于」要飞过去</strong></p>
+<p>Emotion Agency 把首页、办公室和山上的树做成同一片 3D 场景，菜单切换靠镜头飞行；项目页另做成一圈玻璃屏。幕后文章更好看的是他们解决卡顿的过程：提前编译了素材，第一次转场却还在编译，因为预热时用的渲染目标和正式转场不同。</p>
+<p>入口：<a href="https://tympanus.net/codrops/2026/12/18/emotion-agency/">制作团队拆解</a></p>
+<p><strong>4. 《仁王 3》第二个 DLC 把终盘做成逐层挑战</strong></p>
+<p>《Bloody Insurrection》已登陆 PS5 和 Steam。除了新章节，还加了 Battlefield of Carnage，每层先清场再打最后的对手。已经通关、想给成型配装找个用武之地的人，可以先看这部分；第二个 DLC 的剧情要在本篇通关后才能开始。</p>
+<p>入口：<a href="https://koei-tecmo-europe-pressroom.prezly.com/a-bloody-insurrection-awaits-in-nioh-3s-second-dlc-now-available">光荣特库摩发布说明</a></p>
+<p><strong>5. 先打印一片，再用手把它折成凳子</strong></p>
+<p>Oberdörfer 与 Krebs 用颗粒挤出把凳子平着打印，再沿预留的薄弱带热弯。内层打得更热、发泡后发粉且哑光，外层密实又亮。看成品边缘，折线和材料分层都被留下来了。</p>
+<p>入口：<a href="https://colorfabb.com/blog/post/Hand-bent-stool-after-3D-Printing-with-LW-PLA">材料方与设计师访谈</a></p>
+<p><strong>6. 外滩源能并排看法国御窑的瓷器和设计手稿</strong></p>
+<p>塞弗尔展在上海外滩源壹号展至 2027 年 2 月 28 日，展品含 150 余件瓷艺和 36 件原始图绘手稿，还有王后乳品坊的高柄奶壶与糖钵。比起只看金边，值得多花一会儿看纸上的线怎么变成器物真正的曲面。</p>
+<p>入口：<a href="https://www1.meet-in-shanghai.net/cn/news/french-national-treasures-arrive-in-shanghai-the-s%C3%A8vres-court-porcelain-art-exhibition-will-open-to-the-public-starting-tomorrow-502837/">上海市文旅推广网</a></p>
+<p><strong>7. Prism 下载器能自己拆包，也能把整个文件夹传给手机</strong></p>
+<p>Prism 1.4 系列加入下载完成后自动解压的选项，以及测试中的局域网 Prism Send。试传一组照片或素材时，可以整个文件夹发送，收件端还能设接受确认或 PIN，不用先手动做一个压缩包。</p>
+<p>入口：<a href="https://github.com/FortoGraphy/prism-download-manager/releases/">项目发布说明</a></p>
+<p><strong>8. 把一块大陆拖向北极，看它在地图上凭空变胖</strong></p>
+<p>The Mercator Horror Show 可以选国家，也可以自己画一个多边形；把它南北拖动，页面实时显示墨卡托投影上的面积变化。先画一个跨过赤道的矩形，再原封不动拖北，比只看两张地图更容易看懂变形是怎么来的。</p>
+<p>入口：<a href="https://themuseumofmaps.com/maps/mercator-horror-show.html">互动地图</a></p>
+<p><strong>9. 同一片星云，换个波段，最亮的大星几乎消失</strong></p>
+<p>韦布 12 月图片拍的是小麦哲伦云里的恒星形成区。中红外画面里，原本在可见光和近红外很抢眼的恒星不再显眼，尘埃后面的年轻星团反而亮了起来。官网有波段切换视频，值得拿两版对照着看。</p>
+<p>入口：<a href="https://esawebb.org/images/potm2612a/">ESA／Webb 原图及视频</a></p>
+<p><strong>10. 这部 1998 年的点击冒险，重做了手柄操作</strong></p>
+<p>《Sanitarium Enhanced》保留了原来那套俯视场景和心理恐怖故事，新增完整手柄支持、操作改进及未公开的附加材料。可以从商店展示先看老场景的美术和新操作如何接起来，重制的看点更多在手感。</p>
+<p>入口：<a href="https://store.steampowered.com/app/4980620/Sanitarium_Enhanced/">开发者 Steam 页面</a></p>
+<p><strong>11. 找不到小索尼的替换硬盘，他干脆自己画了一块</strong></p>
+<p>dosdude1 为第二代 Sony VAIO P 做了兼容机内接口的 IDE SSD，公布板卡设计，还把从原板分析到装回机器的过程拍了下来。值得看他怎么在原来的狭窄位置里做出能装回去的替代件，而不是另切一个口塞通用盘。</p>
+<p>入口：<a href="https://www.youtube.com/watch?v=3Y8-3f8afsM">作者制作视频</a></p>
+<p><strong>12. ContentCam 一次拍出横竖两版，iPhone Pro 新增 ProRes</strong></p>
+<p>这款相机应用能在一次录制中输出横竖两个版本，12 月的 iOS 3.2 又给 Pro 机型加了 ProRes。拍一段需要同时发横屏和竖屏的演示时，先用两个构图框看手和道具会不会被竖版切掉，再决定要不要开占空间的格式。</p>
+<p>入口：<a href="https://contentcam.app/changelog/">开发者版本记录</a></p>
+<p><strong>13. 巴黎这棵银色圣诞树，是把一堆日用品堆出来的</strong></p>
+<p>Harry Nuriev 在巴黎海军府庭院，把原本各不相干的日常物件叠成树的轮廓，再用统一的银色把它们连成一体。照片里先看整体，再放大辨认零件，同一个形状在远近两处看起来像两件作品。</p>
+<p>入口：<a href="https://www.hotel-de-la-marine.paris/en/agenda/transformism-harry-nuriev-s-christmas-tree">展方照片与介绍</a></p>
+<p><strong>14. 树莓派上的自奏合成器，现在打开网页就能听</strong></p>
+<p>AMBIENTWS 本来是一台用 Pico 2 做的小乐器，作者把它搬到 Web Audio。打开演示让它自己跑，再只改一个声音参数，适合听同一套生成规则怎么从稀疏音符变成持续的氛围。</p>
+<p>入口：<a href="https://plantssystem.github.io/AMBIENTWS/AMBIENTWS.html">作者网页演示</a></p>
+<p><strong>15. 香港电影资料馆把胶片库和修片设备搬进了展厅</strong></p>
+<p>25 周年《寻宝故事》展把海外征集现场和胶片库通道做成实景，还展出修复人员用过的设备，配入口述访谈。与经典片段相比，更值得留意的是一卷胶片从被找回到能够重新放映，中间要过哪些工序。展至 2027 年 5 月 9 日。</p>
+<p>入口：<a href="https://www.filmarchive.gov.hk/en/web/hkfa/2026/25a-fa-exhib/pe-event-2026-25a-fa-exhib.html">香港电影资料馆展览页</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-18</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 02:43:28 GMT</pubDate>
@@ -290,41 +340,6 @@
 <p>Sree Krishna Pillarisetti 的 Soft-Pixel 是今年获奖的设计样机：外壳由菌丝体、麻纤维和 PHA 生物塑料做成，照片在本地保存和分享。点开看近照，外壳的纤维和压制痕迹都留在了表面。 <a href="https://www.productdesignaward.eu/winners/country/2026/22888426/">Soft-Pixel 奖项图集</a></p>
 <p><strong>15. 一间卡拉 OK 包厢，伴奏每一遍都不固定</strong></p>
 <p>Dataland 的 Plus Ultra 展里，Maya Man 做了一间霓虹卡拉 OK 包厢，屏幕给唱词，模型实时生成伴奏。网页上能看幕后片和四位驻留艺术家的作品；这件最有意思的是，大家认得同一套唱词，却不一定会唱出同一首歌。 <a href="https://artsandculture.google.com/experiment/dataland-ai-artist-residency/wgGx8qzaQGOeFg?hl=en">Plus Ultra 幕后短片</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-12</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-12</guid>
-<pubDate>Sat, 12 Dec 2026 02:45:55 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 潜回销魂城：《生化奇兵》初代重制和新作同时亮相</strong></p>
-<p>2K 在 TGA 公布从头重做的初代，目标是 2028 年初；新作《Memento Mori》排在它后面。两个预告可以连着看：一个重访那座海底城市，一个是系列十多年未见的全新主线。 <a href="https://newsroom.2k.com/news/a-new-era-of-bioshock-begins-now">两支官方预告</a></p>
-<p><strong>2. 一面铜镜上，鱼是怎么变成龙的</strong></p>
-<p>浦东历史博物馆展出 120 面金代铜镜，免费，到 2027 年 2 月 28 日。先在网页放大看鱼化龙纹和八角镜上的缠枝：同样一圈边框，图案有的沿圆周走，有的把角落也用上了。 <a href="https://english.shanghai.gov.cn/en-ArtExhibitions/20261211/a719132df7ee433891dda42a53040a6d.html">展品图与地址</a></p>
-<p><strong>3. 细表盘、硬表壳、软表带，可以放在同一次打印里</strong></p>
-<p>拓竹 P3C 有七个换工具位，厂商用一只表演示三套工具的分工：0.2 mm 喷嘴跑表盘细节，0.4 mm 打硬壳，另一套工具走软 TPU。看点是它当前一把还在打印时就预热下一把，官方称换料约六秒。 <a href="https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/">换头结构与样件</a></p>
-<p><strong>4. 修到一半再裁图，蒙版不会和人脸错开</strong></p>
-<p>开源 RAW 编辑器 RapidRAW 1.7.3 让蒙版和修补点在旋转、裁切、调整镜头校正后继续跟着原图走。Windows 也能用。可以拿一张已经做过局部提亮的人像，最后再拉一次水平线，看看原本得返工的地方能省多少。 <a href="https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.3">更新说明与下载</a></p>
-<p><strong>5. 《EXODUS》把一整关做成免费试玩</strong></p>
-<p>科幻第三人称 RPG 的 Khonsu 任务现已在 PC、PS5 和 Xbox Series X|S 开放试玩，正式版定在 2027 年 4 月 7 日。想判断它合不合口味，可以走完一遍，看它怎么在探索、对话和战斗之间切换。 <a href="https://www.exodusgame.com/en-US/news/exodus-demo-out-now-new-trailer-and-pre-orders">官方试玩入口</a></p>
-<p><strong>6. 红色气泡数字管，做成了十六个字的桌面跑马灯</strong></p>
-<p>Joshua Coleman 从旧电子元件店买了四块 Litronix 显示模块，用 ESP32 把它们接成桌面跑马灯。单块只有四个字位，模块自己管字符的刷新。值得看他拿打印的盖子挡在面包板前、试着让字滚过去的那张照片。 <a href="https://colemanelectronics.com/2026/12/06/sixteen-characters-from-sim-lim-tower/">作者的制作记录</a></p>
-<p><strong>7. 在一个雪地小镇里拆体素素材包</strong></p>
-<p>Voxel Advent 2026 让圣诞倒数日历长成一个能在浏览器里走动的小世界。每天开一扇门，解锁小镇的一部分和一包可下载的 .vox、.glb 素材，按 CC BY 4.0 发布。来晚了也可以从之前的门开始翻。 <a href="https://jakamx.itch.io/voxel-advent-2026">打开小镇</a></p>
-<p><strong>8. 把一朵玫瑰印到卫衣上，过阵子还能换一朵</strong></p>
-<p>MIT 的 ChromoLCD 先给物体表面涂感光变色染料，再用 LCD 控制光照的位置。实验里，一件卫衣大约十五分钟就能换上新图案，之后还可以重新写入。值得看柔软的布和硬质白板怎么共用一台设备。这还在研究阶段。 <a href="https://news.mit.edu/2026/chromolcd-high-res-imagery-on-everyday-items-to-reprogram-appearance-0323">原型照片与原理</a></p>
-<p><strong>9. iPhone 对焦环，真的要你绕手指转一圈</strong></p>
-<p>(Not Boring) Camera 今年加了画圈转对焦环、快门优先和 ISO 优先，《App Store》版本记录还能看到最近新增的实体按键按下即拍。界面有光照变化、拨盘声和触感，值得试一试这种把相机操作搬到玻璃上的做法。免费下载，有内购。 <a href="https://apps.apple.com/us/app/not-boring-camera/id6737783441">App Store 与版本记录</a></p>
-<p><strong>10. 树莓派 5 也能像笔记本合盖那样睡着</strong></p>
-<p>官方放出了挂起到内存的预览版：运行状态留在 RAM，唤醒时不用从头开机。做间歇使用的小终端，可以考虑让它睡过去，下次直接回到原有界面。目前要用 64 位 Raspberry Pi OS Trixie，官方还不建议在 USB 或网络启动上试。 <a href="https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/">官方预览和兼容说明</a></p>
-<p><strong>11. MoMA 把维基页面的编辑历史挂在了墙上</strong></p>
-<p>信息设计展《Full Disclosure》里，History Flow 用连续色带显示不同编辑者的文字如何被保留或删掉。网页照片里还能看到用番茄数量表现贫困线的作品：同一场展里，数据可以靠颜色辨认，也可以靠食物分量体会。 <a href="https://press.moma.org/exhibition/fulldisclosure/">展品和现场照片</a></p>
-<p><strong>12. 拨一件金属工具，听一把平时碰不得的老乐器</strong></p>
-<p>爱丁堡的 Touching the Collection 让参观者移动金属物件，触发巴洛克长笛、鲁特琴、无侧板小提琴的采样。装置展已结束，网页还有现场图；博物馆今年重开后也上线了数字导览，可以沿着馆藏读来历、听部分乐器的录音。 <a href="https://efi.ed.ac.uk/creative-work/touching-the-collection/">装置照片</a> · <a href="https://library.ed.ac.uk/st-cecilias-hall-open">馆方数字导览说明</a></p>
-<p><strong>13. 太阳风遇到星际空间，边上起了一条细丝</strong></p>
-<p>NASA 的 IMAP 用高能中性原子绘出日球层的地图，本月公布的新图里出现一条更细的丝状结构。先看原先被当作一整条粗带的地方：分辨率提高后，才看清那里是几种结构挤在一起。 <a href="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/">NASA 原图和动画</a></p>
-<p><strong>14. 机械键盘旁边，单独摆两颗拳头那么大的键</strong></p>
-<p>8BitDo 的 Forest Wonder 套系 11 月在欧洲开售。Retro 87 附带两颗可编程大按键，配套 R8 鼠标的底座既充电也收接收器。最有意思的是按键可以离开键盘摆，把最常按的两个快捷键变成伸手就能拍到的东西。 <a href="https://www.8bitdo.com/forest-wonder-keyboard-mouse-set/">产品图与按键布局</a></p>
-<p><strong>15. 让一群虚拟细胞自己聚拢，做成演出的开场动画</strong></p>
-<p>Computer Arts Society 12 月把会员展搬进可用方向键走动的在线展厅。先看 Andy Lomas 的《Crysalis》：他用自写程序模拟细胞对化学信号的反应，做出了随聚集过程变化的形体，这段影像也是 Max Cooper 今年一场演出的开场。 <a href="https://www.computer-arts-society.com/exhibitions/members-exhibition-2026/index.html">在线展厅</a> · <a href="https://www.computer-arts-society.com/exhibitions/members-exhibition-2026/andy-lomas.html">Crysalis 影像</a></p>]]></description>
 </item>
 </channel>
 </rss>
