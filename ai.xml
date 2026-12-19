@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-19</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-19</guid>
+<pubDate>Sat, 19 Dec 2026 01:37:27 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Dust：生成 3D 模型时，把可改的建模代码也留下</strong></p>
+<p>进展：Sandflow 放出 Dust 2B、4B、9B。模型根据图片或文字输出 Sand3D 程序，作者的 ComfyUI 节点可以执行它并生成 GLB。</p>
+<p>值得试：用一张茶壶或台灯照片生成模型，再改代码里的一个尺寸。比起看首张渲染像不像，更值得看改了一个零件会不会牵连其它部分。</p>
+<p>入口：官网下载链接指向 2B/4B/9B 开放权重，许可为 CC BY-NC 4.0；ComfyUI 入口是作者维护的扩展，不是核心节点。 <a href="https://sandflow.ai/press/dust-9b/">官方来源</a> · <a href="https://huggingface.co/Sandflow/dust-research-v1-comfyui">模型或文档</a></p>
+<p><strong>2. RH-H3 Infinite：MiniMax H3 衍生视频模型给出单张 5090 实测</strong></p>
+<p>进展：RunningHub 放出本地生成带声音视频的 NVFP4 权重。作者记录单张 RTX 5090 在 768×1344 的 Cinema 模式下生成 5 秒约用 27.3 秒，峰值约 20.12 GiB；接近实时的同尺寸结果来自八卡配置。</p>
+<p>值得试：拿一个有持续环境音的短镜头试续写，专门听片段接点有没有断声，再看主角姿态有没有跳。</p>
+<p>入口：官方权重卡链接运行时和实测；代码 Apache 2.0，H3 衍生权重仍遵循 MiniMax H3 Community License。 <a href="https://huggingface.co/RunningHub-Official/RH-H3-Infinite-Weights">官方来源</a></p>
+<p><strong>3. Phonon 缩到约 12 MB，英语语音合成还能流式播放</strong></p>
+<p>进展：Gradium 发布三档小型英文 TTS，模型卡标注 Q8 权重约 11.5、14.6、22.1 MB，最小版带九个内置声音。</p>
+<p>值得试：用一段同时有缩写、数字和停顿的英文通知，从按下播放到第一句测一遍。短提示音更看重首字延迟和数字读法，没必要先比整篇朗读。</p>
+<p>入口：三档新权重均为 CC BY-NC 4.0，下载需按模型页访问要求操作；作者提供浏览器演示和本地入口，运行时另用 MIT 或 Apache 2.0。 <a href="https://gradium.ai/blog/phonon-gets-smaller-dec-2026">官方来源</a> · <a href="https://huggingface.co/gradium/phonon-13.3m-en">模型或文档</a></p>
+<p><strong>4. Relic-Y2K：让一款 20B 模型停在 1999 年底</strong></p>
+<p>进展：General Reasoning 放出 Relic-Y2K-20B-Chat，训练资料以 1999 年 12 月 31 日为时间截点，面向带历史时间边界的问答和预测实验。</p>
+<p>值得试：不要只问它知不知道某个流行梗。找一个 1999 年时已有信号、后来却走偏的技术预测，看它能不能把当时已知的证据和自己的推测分开。</p>
+<p>入口：Apache 2.0 权重和官方运行示例已放出，也可从作者发布页进入 ChatY2K。时间截点不等于每条回答都没有后来信息。 <a href="https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat">官方来源</a> · <a href="https://www.gr.inc/releases/relic">模型或文档</a></p>
+<p><strong>5. Qwen4 的 Pi 编程适配器：三个推理档共用一套 LoRA</strong></p>
+<p>进展：Hugging Face 给 Qwen4-35B-A3B 发布 Pi 适配器，覆盖 low、high、xhigh 三档。作者在两套代码评测中统计两边都解出的题，同档输出 token 分别少约 9–11% 和 19–33%。</p>
+<p>值得试：挑同一处有现成单元测试的代码改动，用同一推理档比较原模型和适配版。记下测试通过率、工具调用和总耗时，输出更短不一定等于总耗时更短。</p>
+<p>入口：官方模型卡提供适配器和合并 GGUF 链接，后者可用 llama.cpp；结果来自 Pi 环境，换别的编程工具需要重测。 <a href="https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted">官方来源</a> · <a href="https://huggingface.co/blog/qwen4-harness-adapters">模型或文档</a></p>
+<p><strong>6. Molmo 3 的 vLLM 插件，可以把遮罩当成独立输出取回</strong></p>
+<p>进展：Ai2 公布适配细节，基于 vLLM-Omni 把 Molmo 3 的点定位和分割头接入服务。客户端可从多模态输出取回位置和遮罩，不必从文字回答解析坐标。</p>
+<p>值得试：拿一张堆着相似物件的照片，指明「左边第三个杯子的把手」，看接口返回的是整个杯子还是把手本身。适合判断能否把结果接进后续抠图流程。</p>
+<p>入口：Ai2 提供官方插件入口和 Molmo 3 的 Apache 2.0 权重卡；具体数据使用条款见模型页。 <a href="https://huggingface.co/blog/allenai/molmo3-vllm">官方来源</a> · <a href="https://huggingface.co/allenai/Molmo3-4B">模型或文档</a></p>
+<p><strong>7. Seedance 2.6 的技术文档已上线，可核对长片段和编辑限制</strong></p>
+<p>进展：BytePlus 已发布 Dreamina-Seedance 2.6 系列文档，列出带音频的视频生成、首尾帧、编辑和续写等能力；文档标注单次生成最长 30 秒，也列出真人脸参考等限制。</p>
+<p>值得试：有权限时，先试同段四到十秒素材，只换环境、保留镜头运动。先摸清允许上传什么、能保住什么，再决定值不值得拿三十秒一把出。</p>
+<p>入口：官方 ModelArk 文档可读；账号能否调用以控制台权限为准，未见可下载权重。 <a href="https://docs.byteplus.com/en/docs/modelark/seedance-2-6">官方来源</a></p>
+<p><strong>8. Gemini Helium 面向批量任务，已开始推送</strong></p>
+<p>进展：Google 18 日发布 Gemini Helium，主打高频、多步骤任务的速度和成本，面向 Gemini API、AI Studio、Antigravity 及 Gemini 应用逐步开放。</p>
+<p>值得试：拿几十张不同布局的截图，要求输出相同字段。对比整批耗时、漏字段和重跑次数，比单测首字出来多快更接近实际使用。</p>
+<p>入口：Google 提供 AI Studio 和 API 入口；没有开放权重。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">官方来源</a> · <a href="https://deepmind.google/models/model-cards/gemini-helium/">模型或文档</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-18</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-18</guid>
 <pubDate>Fri, 18 Dec 2026 01:45:20 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p><strong>进展：</strong>Adobe 等团队展示了参考视频驱动的人物动画。他们让训练更关注「有指令」和「无指令」之间的动作差异，目的是保留原来的步伐或身体节奏，同时修改指定肢体。</p>
 <p><strong>值得试：</strong>看同一段走位的对照样片，只盯手部要求是否生效，以及脚落地的时刻有没有被带乱。这个局部变化比整段重做更难糊弄过去。</p>
 <p><strong>入口：</strong>目前可看作者样片与论文，未确认可下载的推理权重或运行许可。 <a href="https://arxiv.org/abs/2612.15464">论文</a> · <a href="https://editanimate.github.io/">作者演示</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-12</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-12</guid>
-<pubDate>Sat, 12 Dec 2026 01:18:12 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Code as Pixels：扩散到一半，先让代码把字和位置摆对</strong></p>
-<p><strong>进展：</strong>图像模型采样到中途时，框架把预览解码成像素，让视觉语言模型写代码修改文字、坐标或遮罩，再把结果送回扩散模型，只重绘改动范围。不用重新训练图像模型。</p>
-<p><strong>值得试：</strong>拿一张海报，把标题往左移并改两个字。看文字能不能改准，以及标题外的纹理有没有跟着变。</p>
-<p><strong>入口：</strong>官方实现用 MIT；支持 Qwen-Image、LongCat-Image 等底模，底模各有许可证。图像生成可本地跑，默认视觉语言后端调用付费 API。 <a href="https://github.com/Hongyang-Du/code_as_pixels">官方代码与示例</a> · <a href="https://hongyang-du.github.io/code_as_pixels/">交互演示</a></p>
-<p><strong>2. ComfyUI 0.48：给局部锐化接一张遮罩</strong></p>
-<p><strong>进展：</strong>原生 ImageSharpen 和 ImageBlur 节点都能接遮罩了，还新增 BiRefNet-v2 支持。Model Sparse Attention 节点也接入 Spark Attention，发行说明列出 NVIDIA 和 AMD 两类后端。</p>
-<p><strong>值得试：</strong>锐化材质细节时把背景留在遮罩外。先测原生节点能不能替掉工作流里原先单独合成局部锐化的那一段。</p>
-<p><strong>入口：</strong>官方本地版本，ComfyUI 代码为 GPL-3.0；Spark Attention 的收益要在同模型、分辨率和种子下实测。 <a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0">官方更新说明</a></p>
-<p><strong>3. Kanana-2-o：约 1.53B，就能看图、听音频、回文字</strong></p>
-<p><strong>进展：</strong>Kakao 新放出小型多模态权重，含语言、视觉和音频编码器，主打韩文和英文。除了图文问答，还能做多说话人转写和口语问答。</p>
-<p><strong>值得试：</strong>用一段两人轮流说话的韩语录音，让它分人转写。比单人朗读更容易看出换人时会不会串行。</p>
-<p><strong>入口：</strong>权重按 Kanana Open License 发布，有官方 W4A16 分支和 vLLM 插件；模型输出文字，不合成语音。 <a href="https://huggingface.co/kakaocorp/kanana-2-o-1.3b">官方权重及部署示例</a></p>
-<p><strong>4. LongCat-AudioDiT2：同一段中英旁白，可以试快慢两个版本</strong></p>
-<p><strong>进展：</strong>美团发布 2.5B 自回归和 3.5B 非自回归语音合成模型；两者都有 16 步 NFT 版本和 2 步蒸馏版，官方工具输出 24 kHz 单声道音频。</p>
-<p><strong>值得试：</strong>拿一段中间夹英文产品名的中文旁白，做两份音频。先听断句和英文重音，再决定值不值得为了更快的预览换两步版。</p>
-<p><strong>入口：</strong>权重 MIT；官方仓库提供 CUDA 示例、Python API 和 LoRA 后训练代码。 <a href="https://github.com/meituan-longcat/LongCat-AudioDiT2">官方推理仓库</a> · <a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B">2.5B 权重</a> · <a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B">3.5B 权重</a></p>
-<p><strong>5. Object Anchor：运镜转回来，尽量还是同一把椅子</strong></p>
-<p><strong>进展：</strong>GenuX 给场景里的物件分配持久的身份和空间锚点。公开的法线控制适配器还会用首帧、表面法线序列和物体对应信息，减少遮挡前后或换角度时的外观漂移。</p>
-<p><strong>值得试：</strong>先看同轨迹对比，挑一段镜头绕过墙面、再回到原位置的样例，专看家具和材质会不会被换掉。</p>
-<p><strong>入口：</strong>官方提供适配器、样片和推理代码；线上入口是看案例。公开测试用两张 80 GB A800，需配 MiniMax-H3 底模并遵守其条款；适配器卡未单列许可证。 <a href="https://genuxtech.com/research/object-anchor/">项目样片</a> · <a href="https://huggingface.co/GenuX-Tech/object-anchor">权重与说明</a> · <a href="https://github.com/GenuX-Tech/ObjectAnchor">推理仓库</a></p>
-<p><strong>6. O11y-1 Flash：把监控排查留在自己的机器上</strong></p>
-<p><strong>进展：</strong>Grafana 用 Qwen3.8-27B 微调出一个懂监控查询和看板的模型。在其公开评测中，同一项任务连续三次都成功的有 52/64 项，基础模型榜单最好结果是 41/64。</p>
-<p><strong>值得试：</strong>拿演示指标让它找一次延迟尖峰，先用只读工具。对比两边选的时间窗口和标签是否正确，比看最后的报告像不像更有用。</p>
-<p><strong>入口：</strong>官方提供 Apache 2.0 的 BF16 和 FP8 权重及 vLLM 配置。实际查询需要连接监控工具，光运行模型并不会读到指标。 <a href="https://huggingface.co/grafanalabs/o11y-1-flash">官方权重与服务配置</a> · <a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/">训练与评测</a></p>
-<p><strong>7. Dhīr 2B：报告公开了一套手机离线推理实测</strong></p>
-<p><strong>进展：</strong>ZenteiQ 的技术报告介绍了从头训练的 Dhīr 2B 和 5B 混合专家模型，重心是英语和十种印度语言。团队在一台骁龙 7s Gen 4 手机的 Hexagon NPU 上实测，指定的 4 位构建达到 11.3 token/s。</p>
-<p><strong>值得试：</strong>在电脑上可以先用 GGUF 测一段英印混写的短文。想看手机端上限，读报告里的 NPU 实验；它和通用的桌面 GGUF 有不同的构建。</p>
-<p><strong>入口：</strong>报告给出的权重许可证为 Apache 2.0；另附实际可下载的社区 GGUF，供 llama.cpp 等运行时使用。 <a href="https://arxiv.org/abs/2612.09052">技术报告</a> · <a href="https://huggingface.co/dassomnath/Dhir-2B-GGUF">社区 GGUF</a></p>
-<p><strong>8. ReMemSplat：扫一个空间，可以分段往已有地图上补</strong></p>
-<p><strong>进展：</strong>KAIST、ETH 和索尼的研究把长序列分成小段处理。新画面进来时先复用已经建好的高斯点，主要补建缺失或质量差的区域，最后可以导出常见的 PLY。</p>
-<p><strong>值得试：</strong>看长序列对比时，找相机两次经过同一扇门的片段。留意门框有没有叠影，新补的部分会不会把原来的边缘带歪。</p>
-<p><strong>入口：</strong>官方已公开 Apache 2.0 代码和按相机位姿输入的推理示例；仓库将预训练权重列为待发布，目前先看成果和评测。 <a href="https://github.com/cvlab-kaist/ReMemSplat">官方代码</a> · <a href="https://arxiv.org/abs/2612.17335">论文与对比</a></p>]]></description>
 </item>
 </channel>
 </rss>
