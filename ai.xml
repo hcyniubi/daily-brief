@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-20</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-20</guid>
+<pubDate>Sun, 20 Dec 2026 01:45:37 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Meta 开放 Muse Glimmer 1.5：30B 多模态模型有官方 GGUF</strong></p>
+<p>实质进展：Meta 在 12 月 18 日介绍了这款能读文字、图片和视频的稠密模型，权重采用 Apache 2.0，官方提供全精度、NVFP4、INT4 和 GGUF。</p>
+<p>值得试：拿同一段界面录屏，分别给它单张截图和完整视频，看它能不能从操作顺序里找出状态切换的问题。Meta 公布了单张 RTX 5090 跑 NVFP4 和 INT4 的测试；GGUF 的加载方式见官方指南。</p>
+<p>入口：<a href="https://research.meta.ai/blog/muse-glimmer-1-5">Meta 发布说明</a> · <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF">官方 GGUF</a></p>
+<p><strong>2. Apple FLiTo 放出单图转 3D 的一步与四步权重</strong></p>
+<p>实质进展：FLiTo 从单张图片生成 3D 高斯，也可导出网格。官方模型卡称一步版在 B200 上约 0.2 秒、M5 Max 上约 3.2 秒，计时只含图像到高斯，不含去背景和存盘。检查点使用 Apple Machine Learning Research Model 许可。</p>
+<p>值得试：从同一张带薄边的道具图分别跑一步和四步，再绕到背面看结构。官方有 Mac 和 Linux/NVIDIA 的演示程序；PBR 网格还是实验选项。</p>
+<p>入口：<a href="https://huggingface.co/apple/FLiTo">Apple 模型卡</a></p>
+<p><strong>3. ComfyUI 0.49.3 加入成组 SVG 图标节点</strong></p>
+<p>实质进展：12 月 18 日的官方更新把 Quiver Arrow 2.5 接到 SVG 节点，并新增 Icon Set 节点，用于生成一组风格协调的矢量图标。这批更新是合作方服务节点，需要联网，不是本地开放权重。</p>
+<p>值得试：给同一组线性图标布置几种结构不同的题目，比如筛选、收藏、播放和个人资料，导出 SVG 后放到 24 像素对照描边、留白和拐角。成组生成值不值，缩小看最快。</p>
+<p>入口：<a href="https://docs.comfy.org/changelog">ComfyUI 更新日志</a></p>
+<p><strong>4. Caramel-2：1.1B 英语语音合成可在 Apple Silicon 离线跑</strong></p>
+<p>实质进展：这个独立项目公开了 Apache 2.0 权重，提供一男一女两种英语声音。模型卡的本地入口面向 Apple Silicon Mac。</p>
+<p>值得试：用一段有反问、停顿和自我打断的短对白试一下，重点听句尾和节奏，而不是给它一段平铺直叙的旁白。当前模型卡列的是英语声音。</p>
+<p>入口：<a href="https://huggingface.co/naklecha/caramel-2">Caramel-2 模型卡</a></p>
+<p><strong>5. GPT-Live-1.2 在回答时也能继续读手机实时画面</strong></p>
+<p>实质进展：OpenAI 发布 GPT-Live-1.2，ChatGPT Voice 在 iOS 和 Android 支持实时视频和共享屏幕，模型说话时仍可处理新画面与声音。开发者入口是 Realtime API，未开放权重。</p>
+<p>值得试：共享屏幕后问某个控件在哪，等它刚开始说明就切到另一个页面，看它能不能跟上变化并修正指引。这比在静止画面里找一个按钮更能测出实时性。</p>
+<p>入口：<a href="https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/">OpenAI 发布说明</a> · <a href="https://developers.openai.com/api/docs/models/gpt-live-1.2">开发者模型页</a></p>
+<p><strong>6. Higgsfield Soul 2.0 可以把色板与参考图一起交给模型</strong></p>
+<p>实质进展：Soul 2.0 是 Higgsfield 的在线图像模型。官方帮助页列出预设、情绪板、Soul HEX 色板及角色一致性入口；传参考图后，文字提示栏不可用，但仍能加色板和角色。未见可下载权重。</p>
+<p>值得试：用同一张静物参考图做两版，只换色板。放在一起看它是只动了背景和服装，还是连皮肤、金属反光也一起染色。这个差别会决定它能不能用来统一一组图的色调。</p>
+<p>入口：<a href="https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-soul-to-generate-images">Higgsfield 使用文档</a></p>
+<p><strong>7. INTELLECT-4 开放 MIT 权重，长任务可走官方推理接口</strong></p>
+<p>实质进展：Prime Intellect 发布 INTELLECT-4，总参数 284B、每次激活 13B，上下文窗口 100 万 token，并给出官方 API 和 vLLM 部署示例。</p>
+<p>值得试：比起拿它做日常问答，更适合拿数份公开长文检查出处和前后矛盾。可以先走官方 API；自部署文档的示例使用四路张量并行，13B 激活量不能当成实际装载量。</p>
+<p>入口：<a href="https://www.primeintellect.ai/blog/intellect-4">Prime Intellect 发布说明</a> · <a href="https://huggingface.co/PrimeIntellect/INTELLECT-4">官方模型卡</a></p>
+<p><strong>8. Cohere Transcribe 2 有 450M 的 Nano 版和逐词时间戳</strong></p>
+<p>实质进展：Cohere 近期开放 Transcribe 2 与 450M 参数的 Nano 版，均为 Apache 2.0；提供逐词时间戳，API 支持逐字稿和清理口头语两种模式。官方列有本地推理及听写应用入口，支持情况随应用版本变化。</p>
+<p>值得试：同一段带口头语、停顿和专名的录音，分别出原样转写与清理稿。保留时间戳的逐字稿方便回剪，清理稿适合直接整理成笔记。</p>
+<p>入口：<a href="https://cohere.com/blog/transcribe-2">Cohere 模型说明</a> · <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano">官方 Nano 权重</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-19</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-19</guid>
 <pubDate>Sat, 19 Dec 2026 01:37:27 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p><strong>进展：</strong>OpenAI 的公开仓库新增一批日期标为 12 月 11 日的内部模型手稿，涉及 abc 猜想、Schanuel 猜想等。作者把这批文件当作研究记录公开，所涉主张还不能当作公认结果。</p>
 <p><strong>值得试：</strong>从同一命题的手稿点到形式化目录，核对有没有对应 Lean 条目、写出的命题是不是原来那条、依赖了哪些假设。值钱的是能找到论证具体在哪一步不成立。</p>
 <p><strong>入口：</strong>公开库标 Apache 2.0，含手稿和部分可验证材料；生成这些手稿的模型没有开放。 <a href="https://github.com/openai/math">OpenAI 数学仓库</a> · <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md">Schanuel 手稿</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-13</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-13</guid>
-<pubDate>Sun, 13 Dec 2026 01:09:24 GMT</pubDate>
-<description><![CDATA[<p><strong>1. MoBack-Turbo 换视频背景，也会重做前景受光</strong></p>
-<p><strong>进展：</strong>Orange 3DV 团队在 10 日补上 Windows、单文件 BF16/Scaled FP8 权重和官方 ComfyUI 插件。四步模型能按文字、背景参考图或编辑过的关键帧换景，不需要预先画遮罩。</p>
-<p><strong>值得试：</strong>用一段头发或半透明衣料会扫过背景的视频，试着把室内暖光换成阴天。看边缘、人物身上的光和脚下阴影能不能一起对上。</p>
-<p><strong>入口：</strong>这是作者提供的独立节点，不是 ComfyUI 核心节点。代码 Apache 2.0，模型及依赖的底模以各自条款为准。 <a href="https://github.com/ShaoDingBao/ComfyUI-MoBack">官方节点与示例</a> · <a href="https://huggingface.co/ShaoDingBao/MoBack-Turbo/tree/main/comfyui">单文件权重</a></p>
-<p><strong>2. ACE Music v1 Flash：整首歌可以在本机边生成边听</strong></p>
-<p><strong>进展：</strong>ACE Music 公开面向本地推理的 Flash 版，基于改造过的 Qwen3.5 2B；解码分块输出音频，不用等整首导出才能听。</p>
-<p><strong>值得试：</strong>用同一段文字给两版编曲，一版留空鼓和贝斯，一版要求更密的节奏。先听第一段和副歌的编排是否真的不同，再比较音质。</p>
-<p><strong>入口：</strong>权重用 ACE Music v1 Flash Community License。官方桌面包支持 Windows、macOS 和 Linux，开发者给出的低端 GPU 起点是 8 GB 显存。Comfy-Org 也提供重打包权重。 <a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash">原版权重与安装</a> · <a href="https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash">Comfy 权重包</a></p>
-<p><strong>3. Direct3D-V3 1.1：把参考图上的浅浮雕带进网格</strong></p>
-<p><strong>进展：</strong>DreamTech 重训了 512、1024、1536 三个体素阶段，作者示例把盔甲纹样等浅几何细节刻进表面。默认流程先生成粗网格，再分阶段细化。</p>
-<p><strong>值得试：</strong>拿有压纹的配件做一次 1024 和 1536 对比。关掉材质看白模，最容易分清哪些是网格变化、哪些原本只是参考图上的颜色。</p>
-<p><strong>入口：</strong>1.1 的形状权重是 MIT，作者提供本地脚本，前置粗模方案可能使用另有条款的模型。ComfyUI 0.48 原生支持 V3；Comfy 权重包和作者 1.1 权重是两个入口。 <a href="https://huggingface.co/wushuang98/Direct3D-V3-1.1">作者 1.1 权重</a> · <a href="https://github.com/DreamTechAI/Direct3D-V3">推理脚本</a> · <a href="https://huggingface.co/Comfy-Org/Direct3D-v3">Comfy 权重包</a></p>
-<p><strong>4. GPT‑6.3 Astra 把声音和画面放在同一次分析里</strong></p>
-<p><strong>进展：</strong>OpenAI 发布新版 Astra，开始在 ChatGPT、Codex 和 API 推出。它可以直接处理音频、结合视频动作判断声画关系，而不只依赖转写和抽出的单帧。</p>
-<p><strong>值得试：</strong>拿一段有点击音的界面录屏，问它哪个操作发出了声音、动效和声音差了多少帧，再对照剪辑时间线。这样很容易看出它有没有真正把两条线索对上。</p>
-<p><strong>入口：</strong>闭源、托管访问。音视频能力在陆续推出，官方列出支持的入口；这里没有本地权重。 <a href="https://openai.com/index/introducing-gpt-6-3-astra/">发布与示例</a> · <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">API 模型文档</a></p>
-<p><strong>5. Clef 2：一次给截图或 JSON 判完一张表</strong></p>
-<p><strong>进展：</strong>Cloudflare 基于 Qwen4-35B-A3B 发布决策模型。输入是一份材料和带类型的问题，模型一次前向计算给出各候选项的概率，不另写一段自由文本让程序去解析。</p>
-<p><strong>值得试：</strong>做一组容易混淆的界面截图，同时问是不是弹窗、主按钮是否可用、有没有遮挡。看各字段概率，优先把信心低的截图交给人工复核。</p>
-<p><strong>入口：</strong>权重 Apache 2.0，模型卡给 Python 使用方式；Cloudflare 也提供 Workers AI 托管入口。 <a href="https://huggingface.co/Cloudflare/clef-2">权重与 Python 示例</a> · <a href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/">Workers AI 发布</a></p>
-<p><strong>6. FastPAN2：二十秒视频，把去噪主干调用压到八次</strong></p>
-<p><strong>进展：</strong>IFM 将 29B 的 PAN 2 蒸馏成 FastPAN2，同一基线的 50 步设置含条件与无条件两路、共 100 次主干调用。团队的端到端实测中，八张 B300 生成 704×1248 的 20 秒片段用时 9.03 秒。</p>
-<p><strong>值得试：</strong>用一张房间图做首帧，设计「绕过桌子，再把镜头转回来」的连续动作。比只向前推镜更容易看出长片段里空间关系有没有走样。</p>
-<p><strong>入口：</strong>Apache 2.0 权重，官方 FastVideo 技术说明和 ComfyUI 工作流已公开；上述速度是数据中心配置实测。 <a href="https://ifm.ai/blog/fastpan2/">官方数据与样片</a> · <a href="https://huggingface.co/IFM/FastPAN2">模型权重</a> · <a href="https://comfy.org/hub/workflows/fastpan2-world-model/">ComfyUI 工作流</a></p>
-<p><strong>7. InvokeAI 7 把画布、节点图和生成记录装进同一个项目</strong></p>
-<p><strong>进展：</strong>本周发布的 InvokeAI 7 把画布、工作流、队列记录和素材板放进独立项目，支持标签页切换和 `.invk` 整项目导出，也提供现成的视频工作流。</p>
-<p><strong>值得试：</strong>用一个物件做两种材质方案，各开一个项目。第二天再回来检查参考图、蒙版和生成设定能不能一起接上，比比较界面好看更容易判断是否省事。</p>
-<p><strong>入口：</strong>应用 Apache 2.0，可本地运行；用不同图像或视频模型时仍按各自许可证。 <a href="https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0">正式版说明</a> · <a href="https://invoke.ai/users-guide/video-generation/video-workflows/">视频模板</a></p>
-<p><strong>8. EditAnimate：参考视频照跳，手的动作可以另写一句</strong></p>
-<p><strong>进展：</strong>Adobe 等团队展示了参考视频驱动的人物动画。他们让训练更关注「有指令」和「无指令」之间的动作差异，目的是保留原来的步伐或身体节奏，同时修改指定肢体。</p>
-<p><strong>值得试：</strong>看同一段走位的对照样片，只盯手部要求是否生效，以及脚落地的时刻有没有被带乱。这个局部变化比整段重做更难糊弄过去。</p>
-<p><strong>入口：</strong>目前可看作者样片与论文，未确认可下载的推理权重或运行许可。 <a href="https://arxiv.org/abs/2612.15464">论文</a> · <a href="https://editanimate.github.io/">作者演示</a></p>]]></description>
 </item>
 </channel>
 </rss>
