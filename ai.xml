@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-21</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-21</guid>
+<pubDate>Mon, 21 Dec 2026 01:20:07 GMT</pubDate>
+<description><![CDATA[<p><strong>1. TaoMate-RefVSR：拿细节参考图把视频放大到 2K</strong></p>
+<p>更新：团队公开超分适配器及配套上采样器，两步把低清视频放大到 2K，可接最多四张参考图。模型卡提供浏览器演示和作者仓库的 ComfyUI 工作流，后者需要 MiniMax H3 Ref2VA 底模。作者在 Linux 单卡上测一段 121 帧的 480p→2K 视频，峰值约 19.2 GiB 显存、50.2 GiB 主机内存；Windows 支持仍是实验性的。</p>
+<p>怎么试：适合补回产品视频里糊掉的图案或材质。先拿一小段带刻字或织纹的视频，对比加不加参考图时细节是否稳定，尤其看转动后字有没有变。权重受 MiniMax H3 社区许可约束，本次发布注明仅供研究和演示，不可商用。</p>
+<p>来源：<a href="https://huggingface.co/TaoLiveAIGC/TaoMate-RefVSR">模型卡、工作流与实测</a></p>
+<p><strong>2. 混元 PolyGen 3.0：可指定低模面数，也能接现成高模</strong></p>
+<p>更新：腾讯云开放 PolyGen 3.0 的图片转低模、高模转低模接口，可选三角面或四边面，目标面数最高 6 万。已有云端接口，未见可下载的 3.0 权重。</p>
+<p>怎么试：拿同一个带薄片、镂空或硬边的模型在两档面数下对比。进 Blender 看外轮廓、孔洞和转折处的布线，比只看面数更容易判断这一步能省多少手工重拓扑。</p>
+<p>来源：<a href="https://cloud.tencent.com/document/product/1823/141534">腾讯云高模接口</a> · <a href="https://cloud.tencent.com/document/product/1823/141535">图片接口</a></p>
+<p><strong>3. Matilda Quokka 1：40B 图文推理模型有官方 GGUF</strong></p>
+<p>更新：Maincode 放出 Apache 2.0 权重，支持图文输入、文字输出。官方 GGUF 由语言主文件和单独的视觉投影文件组成；文档给的是带 Quokka 架构补丁的 llama.cpp，也提供 CPU 容器。</p>
+<p>怎么试：想比较本地模型看截图的水平，挑一张有小字和图层列表的界面，让它逐项定位并转录。先用短上下文测图文，视觉文件和上下文缓存都占空间，别拿主权重文件大小当显存需求。</p>
+<p>来源：<a href="https://huggingface.co/Maincode/Matilda-Quokka-1-40B">主模型卡</a> · <a href="https://huggingface.co/Maincode/Matilda-Quokka-1-40B-GGUF">官方 GGUF 与推理说明</a></p>
+<p><strong>4. WorldSeek-Embedding-Mini：图片和文字可以共用一套本地索引</strong></p>
+<p>更新：约 4.39 亿参数，同一个模型接收图片、文字或两者组合，输出 768 维向量。作者提供 vLLM、llama.cpp 和 ONNX 包，覆盖桌面 CPU、DirectML 及指定的高通 Android NPU。权重标为 Apache 2.0，作者另注明使用还受上游 Gemma 使用政策约束。</p>
+<p>怎么试：给素材库做离线语义检索，可以先用一小批图测「深色骨质、银边、蓝色微光」这样的组合词，看前 10 张能否同时命中材质和颜色。作者的跨域测试里，小模型与大模型差距仍明显。</p>
+<p>来源：<a href="https://huggingface.co/WorldSeek-AI/WorldSeek-Embedding-Mini">模型卡及各端下载</a></p>
+<p><strong>5. Tela 0.5.25：给 MiniMax H3 接上深度、姿态和边缘约束</strong></p>
+<p>更新：这个第三方 CUDA 推理引擎更新后可挂 H3 Fun ControlNet-Union v2，支持深度图、人体姿态和 Canny 边缘；同版修复了显存流式调度的问题。引擎源码采用 BUSL 1.1，权重另外下载并按各自许可使用。</p>
+<p>怎么试：已经在跑 H3 的话，可以用同一输入和种子对比开关深度约束，挑遮挡变化较大的几帧看前后层次有没有串。发布里的显存修复不等于所有设置都能在 16GB 跑。</p>
+<p>来源：<a href="https://github.com/sfumato-ai/tela/releases/tag/v0.5.25">版本发布说明</a> · <a href="https://github.com/sfumato-ai/tela">引擎许可与使用说明</a></p>
+<p><strong>6. SANA-Video 2.5：同步立体声音画，放出 4 步和 8 步推理档</strong></p>
+<p>更新：NVIDIA 等团队提供基础权重、少步蒸馏权重和推理代码，输出 1344×768、5–15 秒的视频及立体声。官方有在线演示；少步权重和音频 VAE 受 MiniMax H3 社区许可约束。</p>
+<p>怎么试：可以用同一个动作测试 4 步和 8 步，比如物体落在木桌上，逐帧看接触时刻与声响对没对齐。论文的少步速度是在 GB200 上测的，先看演示比按这个数字估桌面卡快慢更靠谱。</p>
+<p>来源：<a href="https://nvlabs.github.io/Sana/docs/sana_video25/">官方文档、权重和演示</a></p>
+<p><strong>7. 混元 ASR 3.0 的字幕接口支持中英混说与方言</strong></p>
+<p>更新：腾讯云媒体处理可以用 Hy ASR 3.0 跑异步字幕，支持混说、热词和说话人区分，文档列出粤语、东北话、四川话等方言。可从腾讯云控制台发起，不是下载权重离线转写。</p>
+<p>怎么试：用一段带产品名、人名和英文缩写的会议录音，分别跑有无热词表两遍，看看专有名词少错了多少，再看它有没有把普通词误改成热词。</p>
+<p>来源：<a href="https://cloud.tencent.com.cn/document/product/862/135605">腾讯云接入文档</a></p>
+<p><strong>8. Seedance 2.6 有了 ComfyUI 官方模板，首尾帧可以一起接</strong></p>
+<p>更新：官方给出文生视频、图生视频、参考生成和视频编辑四套模板。图生视频可单接首帧，也可接尾帧固定终点；文档要求 0.49.3 或更新版本。它是联网付费的 Partner Node，本地运行工作流也会调用外部模型。</p>
+<p>怎么试：要在两张已定稿画面之间做转场，直接把两张接进首尾帧，比在提示词里复述终点构图更好验证。先出短片，看中间有没有变形，再决定是否上更长时长或 4K。</p>
+<p>来源：<a href="https://docs.comfy.org/zh/tutorials/partner-nodes/bytedance/seedance-2-6">ComfyUI 官方模板与使用文档</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-20</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-20</guid>
 <pubDate>Sun, 20 Dec 2026 01:45:37 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p><strong>进展：</strong>巴塞尔大学团队放出 1B 参数的 Basil 和时间自蒸馏版权重。与逐字预测不同，它能并行细化一块文本；项目提供 CUDA 推理程序。模型卡未列出明确的权重授权，别把可下载当作可商用。</p>
 <p><strong>值得试：</strong>拿一道有标准答案的短数学题，对比作者提供的保真与快速模式。记录答案、耗时和硬件，有助于看清它到底省了多少时间，又牺牲了什么。</p>
 <p><strong>入口：</strong><a href="https://huggingface.co/Rhine-AI/basil-1b">Basil-1B 模型卡</a> · <a href="https://github.com/Rhine-AI-Lab/basil">推理代码</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-14</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-14</guid>
-<pubDate>Mon, 14 Dec 2026 01:36:21 GMT</pubDate>
-<description><![CDATA[<p><strong>1. MT Forcing 可以从改图的第三步另开一条分支</strong></p>
-<p><strong>进展：</strong>SenseNova U1.5 的多轮改图方法这周补了可用网页和 v0.1 下载。训练时让模型拿自己上一步的产物继续改，并参考累计指令，让多轮下来不容易把已经定好的部分改掉。</p>
-<p><strong>值得试：</strong>拿一张轮廓已经定稿的物件，依次改材质、主色和局部光照。到第三步分两条支线，回头叠图看外轮廓、装饰位置和第一轮的材质有没有漂。</p>
-<p><strong>入口：</strong>权重是 Apache 2.0，BF16 单个检查点下载约 35 GB。网页可以直接试；本机有官方 Python 推理。ComfyUI 有权重和工作流，多轮节点仍在待合入的 PR 里，稳定版不能照图直接跑。 <a href="https://huggingface.co/houyuanchen/MT-Forcing">模型卡</a> · <a href="https://huggingface.co/spaces/houyuanchen/MT-Forcing">网页 Studio</a> · <a href="https://github.com/Comfy-Org/ComfyUI/pull/18021">ComfyUI PR</a></p>
-<p><strong>2. 4K4World 用少量正面照片重建可转动的场景</strong></p>
-<p><strong>进展：</strong>作者已经放出推理代码和重建权重。输入 3 至 9 张照片，推荐 5 张；模型可以在不知道相机位姿的情况下处理正面有限角度的场景。</p>
-<p><strong>值得试：</strong>拍一个陈列柜或有前后遮挡的桌面，别把照片分别裁过再喂。转到两侧专门看文字和细物边缘，最容易看出这种少视角重建比原图补了什么，又在哪儿穿帮。</p>
-<p><strong>入口：</strong>代码和自研权重是 MIT，第三方检查点各按原条款。作者验证环境是 Python 3.10、PyTorch 2.6、CUDA 12.4，可从仓库跑本地推理。约 1.12 GB 是模型文件量，不是运行显存。 <a href="https://github.com/weiyixue999/4K4World">代码及安装</a> · <a href="https://huggingface.co/WEIYIXUE/4K4World">权重</a></p>
-<p><strong>3. BiRefNet-V2 的四套分割权重已经打包给 ComfyUI</strong></p>
-<p><strong>进展：</strong>Comfy 官方发布了 DIS5K、Lite、COD 和 HRSOD 四种本地权重，可以按细边、高分辨率主体或低反差场景换模型。原作者目前放出的是学术基准权重，仍将成熟项目的通用抠图推荐给 V1。</p>
-<p><strong>值得试：</strong>用两张难图做对比：一张有细天线或发丝，一张是主体颜色接近背景。拿 V1、DIS5K 和 COD 输出的蒙版先分别叠到黑底、白底上，差异比在透明棋盘格上更明显。</p>
-<p><strong>入口：</strong>在支持 BiRefNet-V2 的 ComfyUI 版本里加载官方重打包文件。原项目代码为 MIT；Comfy 权重仓按 DINOv3 License 标注，生产使用看权重条款。 <a href="https://huggingface.co/Comfy-Org/BiRefNet-v2">Comfy 官方权重</a> · <a href="https://github.com/ZhengPeng7/BiRefNet-V2">原项目说明</a></p>
-<p><strong>4. SoloSpec 为 Nemotron Lightning 放出可下载的推理加速适配器</strong></p>
-<p><strong>进展：</strong>NVIDIA 把草稿和校验都放在同一套主模型里：开启 LoRA 时并行提议几个 token，关闭 LoRA 后再由原模型逐个核对。发布物是适配器和配套打分头，要和指定底模一起用。</p>
-<p><strong>值得试：</strong>用同一批提示，先测普通解码，再测 SoloSpec。让两边各跑一次长段落和一次短问答，只对比解码速度和可接受的草稿长度，别把启动时间混进去。</p>
-<p><strong>入口：</strong>OpenMDW 1.1。官方 vLLM 配方以 Linux arm64 的 GB200 为验证环境，另有 PyTorch 参考实现；没有把它当成 GGUF 或 LM Studio 的即插即用补丁。模型卡也注明论文数据使用了与下载版不同的检查点。 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec">NVIDIA 模型卡与配方</a> · <a href="https://github.com/NVlabs/SoloSpec">SoloSpec 代码</a></p>
-<p><strong>5. TranscribePsy2 有两档 GGUF，可离线转写欧洲语言</strong></p>
-<p><strong>进展：</strong>QVAC 开放 627M 和 254M 两档。大档覆盖 25 种欧洲语言，可选逐字或清稿输出；小档覆盖英、法、德等 8 种。两档都没列普通话。</p>
-<p><strong>值得试：</strong>拿一段有口头禅、自我纠正和英文专名的录音。先对比大小两档漏不漏词，再拿大档的两种输出模式对照，看看清稿有没有把关键数字和人名也顺手改了。</p>
-<p><strong>入口：</strong>发布方把权重标为 Apache 2.0；博客另写明发布面向研究和教育。官方同时提供 GGUF 和本地语音运行器，GPU 路径有 NeMo 和 TensorRT。 <a href="https://huggingface.co/blog/qvac/transcribepsy2">官方发布与数据</a> · <a href="https://huggingface.co/qvac/TranscribePsy2-0.6B-ggufs">0.6B GGUF 文件</a></p>
-<p><strong>6. EdenLive 的 5B Diffusers 版，可以给灰模预演换画面</strong></p>
-<p><strong>进展：</strong>VAST 放出 5B 双向检查点的 Diffusers 版。输入一段代理视频、一张外观参考和文字；代理视频提供运动、构图与场景结构。该包走离线推理，实时流式是另一套检查点和运行方式。</p>
-<p><strong>值得试：</strong>先在引擎里用几块灰模走个短镜头，固定同一段视频，分别换两张光照差异明显的参考图。对比遮挡和机位回来后是否仍对得上，这比单看首帧像不像更有用。</p>
-<p><strong>入口：</strong>官方模型卡有 Diffusers 示例和 CPU 卸载方式。EdenLive 自身组件是 Apache 2.0，DINOv3 组件另用其许可证。 <a href="https://huggingface.co/VAST-AI/EdenLive-5B-Diffusers">5B Diffusers 权重</a> · <a href="https://github.com/VAST-AI-Research/EdenLive">工程与其他检查点</a></p>
-<p><strong>7. BlenderCLI 能让命令连续改同一个可编辑场景</strong></p>
-<p><strong>进展：</strong>这是基于 Blender 5.4 Alpha 的独立无界面分支。一个常驻进程可以接多条 JSON 命令，累积建模、检查和保存，输出的仍是 Blender 场景。</p>
-<p><strong>值得试：</strong>让它按尺寸出三个带开口的面板变体，每次改一个参数，最后打开 .blend 检查尺寸和网格，省得把一批生成图逐个重建。</p>
-<p><strong>入口：</strong>GPL-3.0 预览版，项目放出了 Win x64、Linux 和 Apple Silicon 包；Windows 包未签名。先拿副本测试，只运行可信命令。不需要下载模型。 <a href="https://github.com/SamG-Coder/BlenderCLI">BlenderCLI 项目</a> · <a href="https://github.com/SamG-Coder/BlenderCLI/releases">各平台预览包</a></p>
-<p><strong>8. OpenAI 更新数学手稿，附有可检查的 Lean 材料</strong></p>
-<p><strong>进展：</strong>OpenAI 的公开仓库新增一批日期标为 12 月 11 日的内部模型手稿，涉及 abc 猜想、Schanuel 猜想等。作者把这批文件当作研究记录公开，所涉主张还不能当作公认结果。</p>
-<p><strong>值得试：</strong>从同一命题的手稿点到形式化目录，核对有没有对应 Lean 条目、写出的命题是不是原来那条、依赖了哪些假设。值钱的是能找到论证具体在哪一步不成立。</p>
-<p><strong>入口：</strong>公开库标 Apache 2.0，含手稿和部分可验证材料；生成这些手稿的模型没有开放。 <a href="https://github.com/openai/math">OpenAI 数学仓库</a> · <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md">Schanuel 手稿</a></p>]]></description>
 </item>
 </channel>
 </rss>
