@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-21</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-21</guid>
+<pubDate>Mon, 21 Dec 2026 02:51:23 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 这枚自制镜头靠拉扯硅胶来对焦</strong></p>
+<p>Snappiness 用透明硅胶浇了一枚镜片，再用 3D 打印机构拉紧或放松边缘，改变表面弧度。视频后段能看到它真的在相机上切换远近焦点，画面还带着一层雾。最有意思的是看对焦环带动硅胶变形，和普通镜头前后移动镜组完全是两回事。</p>
+<p><a href="https://www.youtube.com/watch?v=C0heNYbhG3s">作者制作视频</a></p>
+<p><strong>2. 游戏突然卡一帧，Stuttometer 把当时的系统事件并排摆出来</strong></p>
+<p>这个 Windows 开源工具能把帧间隔、音频断续、磁盘 I/O 和显存换页放在同一条时间轴上。平均帧率挺高却偶尔顿一下的时候，可以专看那一帧前后同时发生了什么，比靠一张 FPS 曲线猜原因有用。</p>
+<p><a href="https://github.com/xdr0p/stuttometer">项目与下载</a></p>
+<p><strong>3. 上图东馆把十二种《西厢记》插图摆到一块</strong></p>
+<p>《镌史绘风》展出五代至清中期的古籍版画，上海图书馆东馆展至 2027 年 2 月 21 日。可以先看《西厢记》：同一部戏换了刻工和版本，人物怎么站、场景从哪儿切开、文字留多少位置，都能看出两版有多不一样。</p>
+<p><a href="https://www.library.sh.cn/article/101637">上海图书馆展览介绍</a></p>
+<p><strong>4. 《ARC Raiders》加了一种玩家打不到彼此的地图条件</strong></p>
+<p>12 月更新把 Ceasefire 放进地图轮换：玩家之间不能造成伤害，ARC 敌人的威胁更高，搜刮目标还是共享的。有意思的是撤离玩法还在，只是路上碰见陌生玩家时，抢不抢同一个目标、要不要顺手一起打机器，变成了另一套问题。</p>
+<p><a href="https://arcraiders.com/news/live-update-2-9-0">官方更新说明</a></p>
+<p><strong>5. 全汉把备用电池直接塞进了 ATX 电源</strong></p>
+<p>EnerXCube 有 450W 和 550W 两款，把 115.2Wh 磷酸铁锂电池集成在电源壳里，还留了一个最高 65W 的 USB PD 口，断电时可给兼容的显示器供电。这个口子比功率数字更有意思：主机撑住了，屏幕也得亮着才好存东西关机。</p>
+<p><a href="https://www.fsp-group.com/en/news-227.html">全汉发布说明</a></p>
+<p><strong>6. 下一张图，得把挡在前面的玻璃打碎才看得见</strong></p>
+<p>Codrops 的《Breaking Glass Transitions》把网页换图做成玻璃碎裂。点开试一下，留意破裂中心、碎片飞散和下一张图出现的先后顺序；它们挤在很短的时间里，切换却还能看清谁在前谁在后。</p>
+<p><a href="https://tympanus.net/Demos/BreakingGlassTransitions/">浏览器演示</a></p>
+<p><strong>7. 重庆一座亭子的岩层纹，其实是泡沫切割留下的</strong></p>
+<p>HCCH 做的 Roof for Looking Out 用几组错开的轻质泡沫顶板做出悬浮的岩片。热丝切割本来会留下一条条平行沟纹，他们索性把刀路留着。建议从俯拍换到顶棚下面的近照，看同一排纹路怎么从地层变成阴影。</p>
+<p><a href="https://parametric-architecture.com/hcch-roof-for-looking-out-pavilion/">项目照片与制作说明</a></p>
+<p><strong>8. 纽约把城市档案做成了能翻原件的在线展</strong></p>
+<p>Remember NYC 收进百余件市档案馆和图书馆材料，按城市怎么建起来、谁成了纽约人等线索组织。可以从隧道施工的老照片进去，看工人的尺寸如何衬出圆形构件有多大；原始工程记录比一张地标宣传照有意思。</p>
+<p><a href="https://remembernyc.nyc/">纽约市档案馆在线展</a></p>
+<p><strong>9. 有人给世嘉 Mega Drive 做了一台顶盖式 DVD 扩展</strong></p>
+<p>Throaty Mumbo 先用带 USB 的第三方卡带试通画面，最后把光驱和负责处理数据的小板装进一套顶开式外壳，让视频走老主机原有的扩展口输出。成品最妙的是外形：摆在主机旁边，看着像当年真的出过这件配件。</p>
+<p><a href="https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/">制作过程与原视频</a></p>
+<p><strong>10. Hitokara 给 Apple Music 的日语歌词标假名</strong></p>
+<p>这款 App 能在汉字上标假名或罗马音，逐词高亮，歌词还可按每首歌以 0.1 秒为单位校时。Apple TV 开着时，同一 Wi-Fi 里的朋友能拿自己的设备点歌；MV 作背景是付费功能。想试就挑一首平时会卡在汉字读音上的歌。</p>
+<p><a href="https://apps.apple.com/us/app/hitokara-music-video-karaoke/id6825262422">App Store</a></p>
+<p><strong>11. 在 Windows 上把游戏和音乐拖去不同的输出设备</strong></p>
+<p>AudioFork 0.2.0 把正在播放的程序和输出设备放在同一个拖拽界面，新增全局热键和便携版。比如把语音留在耳机里、音乐送去桌面音箱，还能在同一页看各自音量，省得每次去多层设置里改。</p>
+<p><a href="https://github.com/VimukthiPramudantha/audiofork/releases">作者发布页</a></p>
+<p><strong>12. NASA 用动画画出太阳系外缘的褶皱</strong></p>
+<p>IMAP 任务的首批观测显示，日球层外缘可能有随时间变化的波纹状结构。NASA 放出 4K 解释动画，可以看它怎么把看不见的粒子观测映射回边界；片里这层轮廓是数据可视化，不是探测器拍到的一张照片。</p>
+<p><a href="https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/">NASA 科学可视化工作室</a></p>
+<p><strong>13. Fender 把 Precision Bass 缩到三根弦、一个旋钮</strong></p>
+<p>Fender 与 Loog 合作的短琴有 20.6 英寸弦长，一个拾音器和一个控制旋钮。好玩的是看他们把经典 P Bass 的轮廓留住了哪些：琴体缩了一圈，手伸得没那么远，琴桥、琴头和护板却一眼还能认出来。</p>
+<p><a href="https://www.fender.com/products/fender-x-loog-75th-p-bass-3-string-childrens-guitar">Fender 产品介绍</a></p>
+<p><strong>14. 《怒首领蜂》让十个人一起打弹幕，试玩版也能进</strong></p>
+<p>《DoDonPachi Resurrection Reignite》1.3.0 加入 Black Label 和辅助模式，并把最多十人同场的 Shmup Royale 放进 Steam 试玩版。这个系列平时是一个人背弹幕节奏，值得进试玩看它怎么把原本的单人压力分给一屋子人。</p>
+<p><a href="https://www.cave.co.jp/press-release/en/20261217_01_en.pdf">CAVE 更新公告</a></p>
+<p><strong>15. 香港 M+ 把走路、坐下和吃饭做成了可玩的设计展</strong></p>
+<p>《Design Ah!》源自 NHK 节目，用 21 站拆开十种日常动作，展至 2027 年 1 月 10 日。官网先看 plaplax 的《In the Mood for Being Food》现场照：这展不是按椅子、餐具一件件陈列，而是从人如何动手和移动来组织。</p>
+<p><a href="https://www.mplus.org.hk/en/press/mplus-presents-the-interactive-family-friendly-special-exhibition-design-ah-this-saturday/">M+ 展览介绍与现场照</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-20</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-20</guid>
 <pubDate>Sun, 20 Dec 2026 02:26:16 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 阿布扎比古根海姆开门，首批委托作品从空间本身出发</strong></p>
 <p>新馆 12 月 11 日开放，由 Frank Gehry 设计。馆方开幕资料里，同一项目既有展厅内的作品，也有声音类场地委托。可以先翻首批委托名单，挑一件看看艺术家怎样让作品在这座建筑里成立。</p>
 <p><a href="https://www.guggenheim.org/press-release/guggenheim-abu-dhabi-opening-day">馆方开幕与委托作品资料</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-14</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-14</guid>
-<pubDate>Mon, 14 Dec 2026 02:49:37 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 把便签钉在 Raycast 搜索框底下</strong></p>
-<p>Windows 版 Raycast 2.16 能在搜索结果上方放最多四个小组件。Notes 小组件能把常用便签留在眼前：临时记个地址、色值或一句待办，下次唤出搜索框就能接着看。</p>
-<p><a href="https://www.raycast.com/changelog/windows/2-16">更新说明</a></p>
-<p><strong>2. 打开浏览器，走进一座玻璃花园</strong></p>
-<p>Gloria Fan Duan 把自己的玻璃雕塑延伸成了可漫游的网页作品。走近植物时，光和声音会随距离变化；戴耳机走一段，比只看展览截图更能体会作品怎么用声音标出空间。</p>
-<p><a href="https://www.plexusprojects.org/programming/gloria-fan-duan-the-origins-of-the-glass-garden">线上展览入口</a></p>
-<p><strong>3. 给翻拍底片做一盏能校准的灯</strong></p>
-<p>Spectrilux 把四通道 RGBW 光源和无线光谱探头拆成了两个开源设备。最值得看的是作者怎么把问题往前挪了一步：先量穿过底片的光，再做颜色校正。自动走片机构仍在开发。</p>
-<p><a href="https://github.com/BOBSONIC-LAB/Spectrilux">设计资料和模拟器入口</a></p>
-<p><strong>4. 《辛普森一家：横冲直撞》重制版公布</strong></p>
-<p>Beenox 做的重制版计划在 2027 年夏天登陆 PC 和主机。预告先用一段新做的二维动画把人带回春田镇，末尾露出了重制后的游戏开场；可以拿它和当年的开场对着看。</p>
-<p><a href="https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/">预告和平台列表</a></p>
-<p><strong>5. 把 1980 年代的苹果概念机做出来</strong></p>
-<p>Snow White Happy Pi 用旧 iPad 的 9.7 英寸屏和树莓派 5，把 Frog Design 的概念草图做成可打印的桌面机。屏幕偏向一侧，下面一排黑色肋片把它和底座分开，做薄了仍保留原草图的轮廓。</p>
-<p><a href="https://github.com/wottle/snow-white-happy-pi">成品照片、模型与零件表</a></p>
-<p><strong>6. 手机投屏窗口按实际像素算账了</strong></p>
-<p>scrcpy 5.1 在高分屏上用物理像素计算窗口大小。用可随窗口伸缩的虚拟屏时，画面会按窗口实际尺寸渲染，少一次先画小再放大的模糊；原来写死窗口宽高的快捷方式可以顺手检查一下。</p>
-<p><a href="https://github.com/Genymobile/scrcpy/releases/tag/v5.1">新版说明和下载</a></p>
-<p><strong>7. 一张照片里，流星从自己的母体旁掠过</strong></p>
-<p>NASA 12 月 12 日的每日天文图重刊了一张 2017 年的照片：背景里浅浅的平行线是双子座流星，中间那道短轨迹是小行星法厄同。两分钟曝光把小行星慢慢留下的轨迹和转瞬即逝的流星收进了同一个画面。</p>
-<p><a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/">看原图和说明</a></p>
-<p><strong>8. Fender 做了副能换头梁的无线耳机</strong></p>
-<p>12 月 9 日在日本开售的 MIX，头梁和耳垫都能更换。厂商标称开降噪 52 小时、关降噪最多 100 小时，还保留了没电时可用的 3.5 mm 被动输入。</p>
-<p><a href="https://prtimes.jp/main/html/rd/p/000000772.000021878.html">Fender 日本发布资料</a></p>
-<p><strong>9. 去上海看摄影师怎么把照片编成一本书</strong></p>
-<p>12 月 17 日起，德文摄影书奖和无像摄影样书奖在上海联展，展到 2027 年 1 月 20 日。值得留意相邻两张照片如何接上、翻页在哪里故意停顿，这些都是单张作品看不出来的。</p>
-<p><a href="https://www.goethe.de/ins/sha/zh/ver.cfm?event_id=27402269">展览时间和地点</a></p>
-<p><strong>10. 《原子之心》新作把地图做成了会转的魔方</strong></p>
-<p>《The CUBE》首次展示实机玩法。巨型立方体的行列会转动，区域重新拼接，原来的路线会被打断。预告可以专门看一次转动前后两块地形怎么接上；目前公开的是演示和试玩报名。</p>
-<p><a href="https://mundfish.com/en/projects/the-cube">Mundfish 项目页</a></p>
-<p><strong>11. Godot 安卓编辑器能竖屏用了</strong></p>
-<p>12 月 10 日发布的 Godot 4.8 改善了安卓编辑器的触控，脚本能用文本选择手柄，标签可以长按拖动。项目管理器和专注模式里的主界面支持竖屏，拿手机随手改几行、看看场景时更方便。</p>
-<p><a href="https://godotengine.org/releases/4.8/">Godot 4.8 功能演示</a></p>
-<p><strong>12. 两台很薄的 VR 头显，拆起来是两回事</strong></p>
-<p>iFixit 把 Pimax Dream Air 和初代 Bigscreen Beyond 摆到一起拆。看它们怎么把风扇、显示屏和板子塞在镜片后面，再看拆到这些零件要经过几层，比光比机身重量更能看懂薄在哪里。</p>
-<p><a href="https://www.youtube.com/watch?v=p6FGqIQe8BI">iFixit 拆解视频</a></p>
-<p><strong>13. 看建筑模型，也看房子被住过以后</strong></p>
-<p>Vitra 设计博物馆的 Geoffrey Bawa 回顾展把图纸、模型、家具和 Iwan Baan 新拍的照片放在一起。网上图集也值得逛：从建筑师画的线条切到现实照片，看看树冠、阴影和日常摆设各自改变了什么。</p>
-<p><a href="https://www.design-museum.de/en/exhibitions/detailpages/geoffrey-bawa.html">展方图集</a></p>
-<p><strong>14. 一屏会动的网页粒子是怎么做的</strong></p>
-<p>Gen.new 公布了自家网站的制作笔记：主页的互动粒子用 Three.js 和自定义着色器渲染。可以先玩主页，再看他们把动态画面交给 WebGL、让正文和导航留在常规网页层的做法。</p>
-<p><a href="https://gen.new/guides/awwwards-nomination">站点制作笔记</a></p>
-<p><strong>15. 从空中看风洞，原来是一整片厂房</strong></p>
-<p>NASA 12 月 11 日整理的历史相册里，有格伦研究中心两座风洞设施的航拍，还有高中学生自己做的风洞。先看 10×10 英尺风洞那张：这个数字指测试段，照片里的整套建筑要大得多。</p>
-<p><a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/">NASA 风洞历史相册</a></p>]]></description>
 </item>
 </channel>
 </rss>
