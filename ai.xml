@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-22</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 01:53:16 GMT</pubDate>
+<description><![CDATA[<p><strong>1. FineRich：读图表小字，还能给出答案在图上的位置</strong></p>
+<p>更新：蚂蚁 inclusionAI 的视觉语言模型把识别、定位和表格解析放到一起做。论文给出 4B、8B、27B 三档；27B 原始权重标注 Apache 2.0，社区已有各档 GGUF。不同档位的授权以对应模型卡为准。</p>
+<p>怎么试：拿年报里一张跨列表格试：让模型读一个带单位的数字，同时标出它对应的单元格。答案看似正确时，坐标能帮你查出它是否读串了列。</p>
+<p>来源：<a href="https://arxiv.org/abs/2612.11339">官方论文</a> · <a href="https://github.com/inclusionAI/FineRich">评测代码</a> · <a href="https://huggingface.co/inclusionAI/finerich_27B">原始 27B 权重</a> · <a href="https://huggingface.co/bartowski/models?search=finerich">社区 GGUF 列表</a></p>
+<p><strong>2. ActionMeshV2：让现成 GLB 跟着视频里的动作走</strong></p>
+<p>更新：Meta 的研究版接受视频与现成网格或 3D 高斯；使用自己的 GLB 时，保留网格拓扑、UV 和贴图。也可以只给视频，让系统先从首帧生成资产再驱动。作者给出下载权重、命令行和低显存模式；权重限非商业研究。</p>
+<p>怎么试：拿一件已有贴图的软质道具和一段弯折视频试。重点看大幅形变时纹理会不会撑开、薄边会不会穿插，评估生成结果能不能拿来当动画草稿。</p>
+<p>来源：<a href="https://huggingface.co/facebook/ActionMeshV2">官方模型卡、权重和运行说明</a></p>
+<p><strong>3. StereoGraft：用现有视频模型做双眼立体画面</strong></p>
+<p>更新：作者公布 MIT 代码，可从文字生成双眼画面，也可给已有视频补另一只眼的视角。官方实现接 Wan 2.1 或 LTX-2.3，不用重新训练；Wan 2.1 在作者论文配置下低于 18 GiB，实测设备为 48 GB L40S。管线依赖的 Depth Anything 3 Large 权重是 CC BY-NC 4.0。</p>
+<p>怎么试：先拿短片试两个视差强度，盯着前景遮挡边缘看另一眼是否补出干净的背景。细围栏、枝叶和透明物体比空旷的慢镜头更容易暴露问题。</p>
+<p>来源：<a href="https://github.com/IsraelBenDavid/StereoGraft">作者代码、用量实测和依赖许可</a></p>
+<p><strong>4. SD.Next 加入 Kandinsky 单步超分，图像模型可以闲时卸载</strong></p>
+<p>更新：12 月 18 日版接入 Kandinsky ImageSR 2.0，可当通用超分或在脚本面板细调；同时为 Ideogram 4.6 Dev、Ming-Image Design 0.2 增加 BF16 和预量化入口。新版可按闲置时间把模型挪回 CPU 或卸载。Kandinsky 超分模型与管线用 MIT，配套 FLUX VAE 为 Apache 2.0。</p>
+<p>怎么试：把一张带小字和规则纹理的图分别低、高创造性放大。对照原图检查刻字与纹理方向，能看出哪些细节被重画了。已经装过 SD.Next 的话，先看维护者对本版更新方式的提醒。</p>
+<p>来源：<a href="https://github.com/vladmandic/sdnext/discussions/99">SD.Next 维护者发布说明</a> · <a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0">Kandinsky 权重、运行代码和许可</a></p>
+<p><strong>5. LiquidLilly1：一套能在本地插话打断的语音实验</strong></p>
+<p>更新：作者放出浏览器客户端、推理代码和两套权重，支持 Apple Silicon 与 Linux NVIDIA。INT8 在作者的 RTX 5060 Ti 上预热后约用 5.2 GiB 显存；代码为 MIT，各权重组件有自己的许可。第一版仍可能漏掉很短的问候、重复或截断词尾。</p>
+<p>怎么试：别只试轮流问答。等它说到一半时更正一个名字，听它多久停下来，下一句有没有用上更正后的名字。这比单听音质更能看出全双工做到了哪一步。</p>
+<p>来源：<a href="https://github.com/mahiatlinux/LiquidLilly-stack">作者仓库</a> · <a href="https://huggingface.co/mahiatlinux/LiquidLilly1-INT8">INT8 权重、实测和组件许可</a></p>
+<p><strong>6. GroovaScore：把编曲、演唱和混音分开打分</strong></p>
+<p>更新：inclusionAI 发布音乐审美评测器和权重，分真人／生成、人声／纯音乐四种检查点。音频模型分别给旋律、编曲、混音等维度评分；歌词在论文中另用文本模型评估。仓库提供单曲与批量运行，仅供非商业学术研究。</p>
+<p>怎么试：用同一段生成曲目导出两次，只改变人声与伴奏的相对音量，再看混音分有没有随之变化、旋律分是否稳定。这样更容易看清评分能不能区分同一首歌里的具体变化。</p>
+<p>来源：<a href="https://github.com/inclusionAI/GroovaScore">官方权重入口、评测代码与许可</a></p>
+<p><strong>7. WorldMirror 3 与 Delta3R：一套用散拍照片，一套边读视频边重建</strong></p>
+<p>更新：两篇新论文分别处理无序多视图和连续视频。WorldMirror 3 先估计相机与深度，再挑几何上接近的图像区域交互；Delta3R 每帧更新固定大小的历史状态。作者已公开论文与对照图，代码和权重仍待发布。</p>
+<p>怎么试：先看长视频样例里镜头绕一圈回到原处的段落：墙角和轨迹能否接回，比只看正面静帧更容易判断重建有没有累积漂移。内部注意力模块的显存降幅也不能直接当成全模型降幅。</p>
+<p>来源：<a href="https://github.com/Wang-pengfei/WorldMirror-3">团队项目仓库</a> · <a href="https://arxiv.org/abs/2612.30758">WorldMirror 3 论文</a> · <a href="https://arxiv.org/abs/2612.31363">Delta3R 论文</a></p>
+<p><strong>8. OpenAI 与 Etched 披露推理优化测试，优化落在具体算子上</strong></p>
+<p>更新：两家披露了让模型优化已有推理算子的实验。以 Kimi 为例，KDA 解码算子在并发 8 的一个测试里，比工程师优化的基线提高 21.25%。公开的是特定芯片和工作负载上的结果，不是可下载的通用加速包。</p>
+<p>怎么试：读这类测试时可以把预填充和解码拆开看：前者更影响长提示词的首字等待，后者更影响连续出字。判断能否迁移到自己的服务，先找相同批量、上下文长度和硬件上的端到端数据。</p>
+<p>来源：<a href="https://openai.com/index/faster-inference-with-etched/">OpenAI 与 Etched 实验说明</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-21</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-21</guid>
 <pubDate>Mon, 21 Dec 2026 01:20:07 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p><strong>进展：</strong>Sakana AI 公布 Apache 2.0 的 Rust 核心、CLI 和插件 SDK。桌面版面向 macOS，CLI 支持 macOS 和 Linux；默认的 Fugu Max v2 是托管 API，源码开放的是工具本身。</p>
 <p><strong>值得试：</strong>拿一个小项目试修一处界面文案或布局，先看它给出的差异，再对照执行后的文件。想研究编码助手怎么管理上下文，仓库允许从指令模板和插件接口看起。</p>
 <p><strong>入口：</strong><a href="https://github.com/SakanaAI/SakanaCode">官方源码和 CLI</a> · <a href="https://sakana.ai/sakana-code-release/">官方发布说明</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-15</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-15</guid>
-<pubDate>Tue, 15 Dec 2026 01:18:05 GMT</pubDate>
-<description><![CDATA[<p><strong>1. DeepSeek-V4.1-Flash-1214 上线，MIT 权重可下载</strong></p>
-<p><strong>进展：</strong>12 月 14 日，DeepSeek 的网页、App 和 API 换用 1214 版，原 API 名称和价格不变。官方模型卡称，新版可把互不依赖的工具调用并行处理，减少多轮任务中的等待。</p>
-<p><strong>值得试：</strong>可以拿同一份表格和截图，要求它核对三处差异，观察引用是否准确、多久给出完整答案。自部署可看 vLLM 的多 GPU 配方；先试效果，现成 API 更省事。</p>
-<p><strong>入口：</strong><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">官方模型卡</a> · <a href="https://api-docs.deepseek.com/updates/">API 更新</a> · <a href="https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash">vLLM 配方</a></p>
-<p><strong>2. Fish Audio 开放 Realtime1-Mini 的语音权重</strong></p>
-<p><strong>进展：</strong>这是可以边听边回的语音模型。Thinker 为 35B 总参数、3B 激活参数，另有负责生成语音的 ATD；两部分都可下载，适用 Fish Audio Community License v1.1。</p>
-<p><strong>值得试：</strong>先在官方在线入口试一次打断：助手刚开口就补一条限制，听它何时停下、下一句有没有接住新条件。在线成品和自部署栈要分开看，官方发布页列了权重与实现。</p>
-<p><strong>入口：</strong><a href="https://fish.audio/blog/fish-audio-realtime1-mini/">发布与权重入口</a> · <a href="https://fish.audio/realtime1-mini/">在线体验与接口说明</a></p>
-<p><strong>3. Grog3D 从几张不同角度的照片补出场景网格</strong></p>
-<p><strong>进展：</strong>Meta FAIR 放出推理代码、权重和在线演示。系统把多张图先估成相机和点，再生成带纹理的场景网格。仓库要求 Linux x86_64 和至少 48 GB 显存的 NVIDIA GPU；研究许可不允许商业使用，包括输出。</p>
-<p><strong>值得试：</strong>先跑官方四视角房间样例，再从输入照片没覆盖的方向看网格。窗户后面和家具背面能看出模型补了什么、哪里仍有接缝。</p>
-<p><strong>入口：</strong><a href="https://github.com/facebookresearch/grog3d">官方仓库和运行条件</a> · <a href="https://huggingface.co/spaces/facebook/grog3d">官方演示</a></p>
-<p><strong>4. ComfyUI 的 TTS Audio Suite 6.0 接入 Audio.cpp</strong></p>
-<p><strong>进展：</strong>这个第三方节点包把 Audio.cpp 作为可选的本地后端，复用已有的文字配音、字幕配音、转录和声音转换节点。节点代码是 MIT，独立引擎与模型各有条款。</p>
-<p><strong>值得试：</strong>从版本页的示例开始，用一段自己的 SRT 跑两种配音模型，听停顿、片段时长和尾句是否卡得住。Windows 可通过插件的设置界面安装后端。</p>
-<p><strong>入口：</strong><a href="https://github.com/diodiogod/TTS-Audio-Suite/releases/tag/v6.0.0">6.0 发布和示例</a> · <a href="https://github.com/diodiogod/TTS-Audio-Suite">节点包与许可证</a></p>
-<p><strong>5. Bienenelfe-Mini 放出训练各阶段权重</strong></p>
-<p><strong>进展：</strong>Aleph Alpha 发布面向英语、德语的 11.9B MoE，推理时每 token 激活约 0.65B。Apache 2.0 权重包含中间训练阶段，最终版有 FP8，也提供 BF16；官方 vLLM 路径需要自家的 inference 插件。</p>
-<p><strong>值得试：</strong>把同一道英德双语改写题交给不同训练阶段，比较语气和事实保留。它最有意思的地方是能用同一底座看训练的变化；激活参数少，不等于只要装下那 0.65B。</p>
-<p><strong>入口：</strong><a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini">模型卡与 vLLM 入口</a> · <a href="https://aleph-alpha.com/en/blog/bienenelfe-mini/">官方发布</a></p>
-<p><strong>6. Frame Attention 公开视频扩散的稀疏注意力实验</strong></p>
-<p><strong>进展：</strong>论文利用不同帧之间重复出现的注意力模式，把算力优先花在更有用的区域。作者仓库有示例和 Linux / CUDA 内核测试，展示了 Wan 2.1 1.3B 的结果；没看到可直接导入的 ComfyUI 工作流，也没查到明确的代码许可。</p>
-<p><strong>值得试：</strong>想判断它能不能省时间，先对照原版和稀疏版在相同分辨率、帧数下的耗时，再看小物件快速移动时有没有丢细节。仓库的最小示例只跑算子，不需要下载视频模型。</p>
-<p><strong>入口：</strong><a href="https://arxiv.org/abs/2612.16349">论文</a> · <a href="https://github.com/JusenD/FrameAttention">作者仓库</a></p>
-<p><strong>7. StruC 把图像转 SVG 时，先学轮廓和层次</strong></p>
-<p><strong>进展：</strong>研究团队展示了从位图生成可编辑 SVG 的方法：先预测有前后顺序的轮廓，再补局部细节、组装贝塞尔路径。项目页给了对照图和编辑示例，代码仍待批准公开。</p>
-<p><strong>值得试：</strong>看样例时可以盯住交叠的两块颜色：移动其中一层后，原来被挡住的部分还有没有合理的形状。这比只看转完后的缩略图更能判断 SVG 是否好编辑。</p>
-<p><strong>入口：</strong><a href="https://mingrui-zhao.github.io/StruC/">项目图例</a> · <a href="https://arxiv.org/abs/2612.15910">论文</a></p>
-<p><strong>8. Basil-1B 用扩散的方式生成文本</strong></p>
-<p><strong>进展：</strong>巴塞尔大学团队放出 1B 参数的 Basil 和时间自蒸馏版权重。与逐字预测不同，它能并行细化一块文本；项目提供 CUDA 推理程序。模型卡未列出明确的权重授权，别把可下载当作可商用。</p>
-<p><strong>值得试：</strong>拿一道有标准答案的短数学题，对比作者提供的保真与快速模式。记录答案、耗时和硬件，有助于看清它到底省了多少时间，又牺牲了什么。</p>
-<p><strong>入口：</strong><a href="https://huggingface.co/Rhine-AI/basil-1b">Basil-1B 模型卡</a> · <a href="https://github.com/Rhine-AI-Lab/basil">推理代码</a></p>]]></description>
 </item>
 </channel>
 </rss>
