@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-22</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 02:40:58 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 一个发夹，把手机正在播的歌戴到了头上</strong></p>
+<p>Brandy Li 给 AURA 做了一副像鸟翅的 3D 打印外壳，里头是 1.47 英寸触屏、蓝牙和运动传感器。它能显示 iPhone 的歌曲名与进度；切到电子宠物，点头和歪头会让屏里的鸟做不同反应。作者把外壳文件和演示放在同一页，值得看她怎么把电路板藏成一件饰品。</p>
+<p><a href="https://art.hackster.io/lsw031105guge-bit/building-an-interactive-smart-hair-clip-with-xiao-nrf52840-a73904">作者图解与演示</a></p>
+<p><strong>2. Windows 桌面上的文件，可以像浏览器标签一样分组</strong></p>
+<p>DesktopShepherd 把图标收进可拖动的盒子。一个盒子可以直接显示下载目录，另一个可以只展示本周改动过的大文件；盒子叠起来就变成标签页。比把文件再搬进一层文件夹省事，尤其适合临时素材很多的桌面。</p>
+<p><a href="https://github.com/radioactivetoy/DesktopShepherd">项目与操作演示</a></p>
+<p><strong>3. 到上海看书籍装帧，别只看封面</strong></p>
+<p>华东书籍设计双年展暨上海书籍设计艺术展在杨浦周家嘴路 3678 号、中国近现代新闻出版博物馆三楼，展至 2027 年 2 月 28 日。馆方页面有展厅图，也提到《江南文人画史》和《弦索遗韵》两本书的装帧分享；可以从书脊、纸张和打开后的跨页去看，有些设计单拍封面根本讲不清。</p>
+<p><a href="https://www.publishingmuseum.net/exhibition/179.html">馆方展讯与现场图</a></p>
+<p><strong>4. 《BeamNG.drive》让一条山路有好几种打滑的方式</strong></p>
+<p>0.41 加了一张 4×4 公里的 North Cascades 地图，盘山公路会遇到压实雪、软雪、泥浆和黑冰。可以用同一辆车跑一次上山计时，再换重卡跑雪地送货：同一段弯，路面和载重都会改掉刹车的节奏。新地图目前仍在开发中。</p>
+<p><a href="https://www.beamng.com/game/news/blog/beamng-drive-v0-41/">官方地图和玩法视频</a></p>
+<p><strong>5. 七段数码管不发光，数字是转出来的</strong></p>
+<p>制作者 sjm4306 想把机械数字做到约两英寸高，用普通 0.4 毫米喷嘴打印，再用一只小步进电机驱动。过程里最有意思的是卡滞：原本每条色块都沿导轨滑动，缩小后阻力太大，他改成多数色块浮动、只让空间最紧的两条保留直接驱动。</p>
+<p><a href="https://hackaday.io/project/207671-smallest-3d-printed-mechanical-seven-segment-digit">作者的原型、照片与迭代日志</a></p>
+<p><strong>6. 离一颗小行星 17 公里，看它表面的碎石</strong></p>
+<p>欧洲空间局发布赫拉探测器的新照片，拍摄距离约 17 公里，每像素约 1.7 米。值得把图放大看明暗交界：整颗天体远看是块灰石头，轮廓放开以后能看见沿边缘凸起的块状地形。页面也给了双小行星远近比例的对照。</p>
+<p><a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion">欧洲空间局原图及说明</a></p>
+<p><strong>7. 测完光，直接在 iPhone 桌面给胶卷记一格</strong></p>
+<p>Analog Buddy 把手机测光和胶卷记账放在一起。实拍时能记相机、胶卷和帧号，也有不进应用就能推进帧号的交互小组件。换机身或者隔很久才冲洗时，能少做一道事后猜测：这张到底是哪支镜头、哪卷胶片拍的。</p>
+<p><a href="https://apps.apple.com/si/app/analog-buddy-film-camera/id6760268456">App Store 功能与版本说明</a></p>
+<p><strong>8. 法国旧地图可以折成一整排「假书」</strong></p>
+<p>法国国家档案馆展出的卡西尼地图，同一套图有上色、裱布、装盒，甚至印在丝绸上的版本。网页里一排 17 个伪装成书脊的盒子尤其好看：每个盒子装折叠成小块的地图，展开才看出这东西原本是整国尺度。</p>
+<p><a href="https://www.archives-nationales.culture.gouv.fr/evenements/la-carte-de-france-de-cassini-une-encyclopedie-du-territoire">档案馆藏品原图与展览说明</a></p>
+<p><strong>9. 新 iPad mini 的胶比以前好拆，但入口仍然是屏幕</strong></p>
+<p>iFixit 拆了今年的 OLED iPad mini。看屏幕胶剥开的那一段，比看维修分数直观：胶条更容易干净取下，里面电池也有可拉的胶条；想换电池仍得先过面板这一关。适合对比同样是薄平板，哪些地方其实有空间做得更好维修。</p>
+<p><a href="https://www.youtube.com/watch?v=MDp3X5CyMkM">iFixit 原始拆解视频</a></p>
+<p><strong>10. 拿电脑键盘弹几小节，录下来还能改音符</strong></p>
+<p>Windows 上的 OpenPiano 2.1 允许用键盘、鼠标或 MIDI 键盘弹奏。想把旋律接到别的软件就导出 MIDI，想直接留声音就导出 WAV；前者能改错音和时值，后者会把当前选的音色和音量一起录进去。</p>
+<p><a href="https://www.justagwas.com/projects/openpiano/">作者下载页与演示</a></p>
+<p><strong>11. 里希特把抽象画的纹理包到了整座建筑外面</strong></p>
+<p>多哈的里希特展亭 11 月揭幕。外墙图案取自他的抽象画，室内换成横向条纹画和镜面，中央天窗下还有一座条纹塔。建筑师的实景照片适合来回看：同一套细密颜色，放在平画、曲面和立体物件上，哪一种最容易让人看错尺度？</p>
+<p><a href="https://www.selldorf.com/news/doha-pavilion-gerhard-richter-opens">建筑事务所实景图</a></p>
+<p><strong>12. 邮轮不是从船头一路造到船尾，而是先浮起一大块</strong></p>
+<p>Disney Believe 的船厂记录拍到第一段巨型分段下水。甲板、隔墙和管线先在独立船段内建，再把船段拼成完整船体。看显得像一艘没头没尾的船那一幕，和港口吊装、水面的比例一对照，就明白船厂为什么会把排期按完整分段来排。</p>
+<p><a href="https://disneyparksblog.com/dcl/meet-the-disney-believe-the-next-disney-cruise-line-ship/">船厂照片及下水记录</a></p>
+<p><strong>13. 《无人深空》把十年版本变化做成了一趟远征</strong></p>
+<p>Hello Games 公布的周年远征从 12 月 23 日接棒，到 1 月 6 日。路线会穿过不同阶段的宇宙，串进当年开发的轶事，还能带走梁龙伙伴和金色经典飞船。它像一期能自己走进去的版本回顾；官方同页还放了一张玩家画的飞船爆炸图。</p>
+<p><a href="https://www.nomanssky.com/2026/11/holiday-expeditions-2026/">官方远征安排与社区作品</a></p>
+<p><strong>14. 一本档案小志，设计成了可以拆开的几页</strong></p>
+<p>新加坡美术馆的《How We Remember》展有一本 Pixie Tan 做的可拆小志。她把同一场研讨会的四段回应拆成可以单独拿出来看的页；想看纸本怎么让读者自行决定顺序，这比把一叠记录按日程装订更有意思。展览到 2027 年 4 月 18 日。</p>
+<p><a href="https://singaporeartmuseum.sg/art-events/exhibitions/how-we-remember/">馆方作品介绍与展览页</a></p>
+<p><strong>15. 在浏览器里，从雪站走到霍格沃茨礼堂</strong></p>
+<p>Hyperbond 的 12 月网页实验用 Three.js 搭出一小段城堡路线：可以从霍格莫德站步行进礼堂，也可以骑扫帚从空中绕过去。它的看点是同一座城堡换两种视角之后，原本只负责引路的塔楼怎么变成了方向标。项目页同时给试玩入口和制作记录。</p>
+<p><a href="https://www.callmesensei.app/experiments">实验室原页，选第 004 项</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-21</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-21</guid>
 <pubDate>Mon, 21 Dec 2026 02:51:23 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 从开袋零食到雨后气味，澳大利亚科研机构做了一张百年时间轴</strong></p>
 <p>CSIRO 今年的百年页面把成果按年代摆好。可以从第一项防羊毛缩水专利翻到帮工厂解决 Twisties 零食量产，再跳去看「petrichor」这个雨后气味的名字怎么来的。几件看起来毫不相干的事，在同一条时间轴上格外好读。</p>
 <p><a href="https://www.csiro.au/en/Showcase/Centenary">CSIRO 百年时间轴</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-15</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-15</guid>
-<pubDate>Tue, 15 Dec 2026 02:49:19 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 截到一行字，Patchy 能从本机字体里找相似款</strong></p>
-<p>1.54 增加了截图找字体。框一行字，让 OCR 填入原文，工具会用已装字体逐个排出同一句，再按外形相似程度排序。最适合接手没有文字层的旧稿时，先看看手头有没有能接上的字体。</p>
-<p><a href="https://github.com/SethRobinson/Patchy/releases/tag/v1.54">1.54 更新与下载</a></p>
-<p><strong>2. 一份可以按用色和技术翻的获奖网站图鉴</strong></p>
-<p>EXHIBITA 在 12 月 14 日更新了索引，汇总 715 个来自三家设计奖项的网站，带截图、用色和技术标签。可以挑同一种版式或颜色并排看，找自己喜欢的密度，比挨个等有开场动画的网站加载更快。</p>
-<p><a href="https://awards.exhibita.design/">网站图鉴</a></p>
-<p><strong>3. 一台真能打印的乐高打印机</strong></p>
-<p>Studprint 的框架和不少运动部件都是积木，按作者的材料表计数约占 92%。最有意思的是看经典积木能撑到哪一步，以及步进电机之类的部件为什么最后还得另做支架。</p>
-<p><a href="https://github.com/AdamTuraj/Studprint">作者的成品和零件表</a></p>
-<p><strong>4. 浦东美术馆把赫斯特的波点和旋转画放到一起</strong></p>
-<p>《制造相信》12 月 16 日开幕，近百件作品里有波点、盛樱和旋转绘画。可以先看排列整齐的波点，再看靠旋转甩开的颜料：这两种画都用了明确的制作规则，最终的画面却一个很整齐，一个处处失控。</p>
-<p><a href="https://whlyj.sh.gov.cn/gqfc/20261207/391447bcafe5400eb4d59ea710880f99.html">展讯与作品介绍</a></p>
-<p><strong>5. 《Outbound》的房车旅途中，现在会遇到路人</strong></p>
-<p>12 月 14 日登陆 PS5 的 Meet the Locals 更新，在原本安静的路线上加了徒步客、旅行者等角色。对话会随天气、时间和探访过的地标变，甚至会提到给狗起的名字。开发者写了他们怎么放置这些角色，又不想把野外塞得太满。</p>
-<p><a href="https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5/">试玩片段和幕后</a></p>
-<p><strong>6. 地图上的一小块地，长成整座工厂镇</strong></p>
-<p>美国国会图书馆把芝加哥南边几张老地图排到一起。先找 1871 年的 Pullman Tract，再放大 1897 年的火险图，看卧铺车工厂、成排工人住宅和洗衣设施如何占据同一片街区。</p>
-<p><a href="https://blogs.loc.gov/maps/2026/12/a-sleeper-hit/">地图原件和馆方文章</a></p>
-<p><strong>7. 日本做了台约 430 克、带触屏和电池的 Windows 电脑</strong></p>
-<p>TENKU PICO 5 有 5.5 英寸触屏，计划 2027 年 1 月 22 日在日本发售。它的有趣之处在于不用外接显示器就能开机，更像随手拿起来看监控或调一处设置的小终端。</p>
-<p><a href="https://www.tenku.co.jp/2026/12/10359/">厂商发布资料</a></p>
-<p><strong>8. 录音软件的整套界面可以自己写 CSS</strong></p>
-<p>Suhina 的片段启动器和编曲时间线使用 CSS 主题，搭配 SVG、PNG 图形，12 月仍在更新开发版。值得看它怎么把播放按钮、轨道色和工作区都交给主题来画。想试的话，先用测试工程，别拿唯一的项目文件开 nightly。</p>
-<p><a href="https://suhina.org/">界面演示与开发版入口</a></p>
-<p><strong>9. 飞向水星的主相机，第一张看到的还是一个小圆盘</strong></p>
-<p>ESA 公布了 BepiColombo 主科学相机的首张水星照片：拍于 10 月 18 日，距离约 20 万公里。它和之前飞掠时的监控相机照片用途不同，算是主仪器正式做近距离测绘前的一张起点照。</p>
-<p><a href="https://www.esa.int/media/first-image-of-mercury-by-bepicolombo-s-science-camera">ESA 原图和拍摄信息</a></p>
-<p><strong>10. 新加坡用手稿、图画和互动装置讲四大名著</strong></p>
-<p>国家图书馆的展览从 12 月 8 日开到明年 6 月。可以把早期《红楼梦》抄本和带图评注的《水浒传》对着看：一个让人看到文本怎么被传抄，另一个已经在用插图和评注引导读法。展方网站提供展品预览。</p>
-<p><a href="https://exhibitions.nlb.gov.sg/fourclassics/about/">展品预览与展讯</a></p>
-<p><strong>11. 把语音记在照片背面</strong></p>
-<p>iOS 的 After 可以给一张照片录上 30 秒语音，再翻到照片背面播放。12 月版加入拍照模板和可缩放照片墙。散步时试一张带街声的照片，回看时会比多加一层滤镜更有记忆点；编辑在设备上运行。</p>
-<p><a href="https://apps.apple.com/il/app/after-photo-diary-film-box/id6834728078">App Store 与版本记录</a></p>
-<p><strong>12. 机器人脸上的屏幕也得解决小字怎么显示</strong></p>
-<p>LG Display 预告将在 CES 2027 展示 Real-Face Display：同一块显示面能在表情和强调文字清晰度的方式之间切换。目前是展会预告，等现场片出来，值得找同一角度的表情和文字画面对照。</p>
-<p><a href="https://www.lgdisplay.com/eng/company/media-center/latest-news?contentId=5605">LG Display 公告</a></p>
-<p><strong>13. 《God of War Laufey》预告把费伊带进了另一套神话世界</strong></p>
-<p>12 月的新剧情预告展示了费伊想回家、却进入名为 Everywhen 的世界。片子值得看的是它怎么靠陌生动植物和环境造型，把这个地方和之前的北欧场景区分开。官方公布的 PS5 发售日为 2027 年 5 月 20 日。</p>
-<p><a href="https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/">剧情预告与制作组介绍</a></p>
-<p><strong>14. 把树莓派塞进一台可以翻屏的自制相机</strong></p>
-<p>树莓派官方杂志 12 月 14 日放出 Rob Miles 的几台自制便携机。Bourbon Classic Camera 最好看的是开盖后的走线：电子板固定在底部，带卷曲的线给取景屏留出足够活动余量。还有外壳和键盘的布局图。</p>
-<p><a href="https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/">成品图和内部结构</a></p>
-<p><strong>15. 阿布扎比古根海姆开门，首批委托作品从空间本身出发</strong></p>
-<p>新馆 12 月 11 日开放，由 Frank Gehry 设计。馆方开幕资料里，同一项目既有展厅内的作品，也有声音类场地委托。可以先翻首批委托名单，挑一件看看艺术家怎样让作品在这座建筑里成立。</p>
-<p><a href="https://www.guggenheim.org/press-release/guggenheim-abu-dhabi-opening-day">馆方开幕与委托作品资料</a></p>]]></description>
 </item>
 </channel>
 </rss>
