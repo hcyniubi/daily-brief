@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-23</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 02:50:28 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 桌面 3D 打印机，也开始直接做不锈钢零件</strong></p>
+<p>SnowX 的 SnowPod 于 12 月开启众筹，使用选择性激光熔融工艺，官方标示成形空间 80×80×100mm。它值得关注的不是体积缩小本身，而是粉末盒、封闭成形和材料回收如何集成到桌面设备中。官网有成品及工作流程演示；仍处众筹阶段。</p>
+<p>入口：<a href="https://snowx.com/en-US/snowpod">SnowX</a></p>
+<p><strong>2. 用 iPhone 给电脑加一块无线控制面板</strong></p>
+<p>开源项目 TwinDesk 的 3.2 系列加入 iPhone 浏览器入口、控制面板和跨设备文件管理，包含 Windows、Mac、Linux 等客户端。手机可以通过网页参与控制、文件传输和剪贴板等操作。想试的话，可以先用局域网入口，不必先安装 iOS 原生应用。</p>
+<p>入口：<a href="https://github.com/InukaAsith/TwinDesk">项目文档</a></p>
+<p><strong>3. 敦煌的空白，变成了展厅里的光和影</strong></p>
+<p>敦煌当代美术馆 12 月 18 日开幕的新展《空白》从敦煌文献、壁画摹本、香具与当代作品出发。值得看艺术家郑靖如何将手稿的阅读路径转译为立体空间中的光影，展馆在杨浦长阳创谷。</p>
+<p>入口：<a href="https://www.dunhuangartmuseum.com/en/pages/exhibitions-upcoming.html">美术馆</a></p>
+<p><strong>4. 《地平线 6》新增一条贯穿东京和海岸的长距离街赛</strong></p>
+<p>12 月 31 日开始的新赛季将加入 The Marathon。官方称它是目前最长的街头赛路线，经过东京、大黑、嘉年华与传奇岛，另有可长期探索的岛上新内容。这比单纯每周换几辆车更值得跑一趟。</p>
+<p>入口：<a href="https://forza.net/en-CA/news/forza-horizon-6-series-9">Forza 官方公告</a></p>
+<p><strong>5. Teenage Engineering 把 CD 机做成了一台小型 DJ 设备</strong></p>
+<p>11 月发布的 EP/BC–1 让碟片保持可见，还增加变速、曲目定位、节拍同步、USB 数字输出与 Auracast。它的播放器界面设计有趣之处是保留实体媒体的触感，同时使碟片能接入现代音频器材。</p>
+<p>入口：<a href="https://teenage.engineering/products/bc-1">产品及演示</a></p>
+<p><strong>6. 把恒星的运动放大十万倍，就像一群星星在跳舞</strong></p>
+<p>NASA 12 月 22 日的每日天文图是一段由 Gaia 数据制作的动画与声音可视化。画面里的摆动既来自恒星自身运动，也来自观测者围绕太阳的位移。动画把原本极小的位移放大，能让肉眼直接分辨两种运动。</p>
+<p>入口：<a href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/">NASA 动画</a></p>
+<p><strong>7. darktable 现在能读取更多尼康与索尼的压缩 RAW</strong></p>
+<p>开源修图软件 darktable 5.8.0 于 12 月 21 日发布。对 RawSpeed 无法解码的文件新增 LibRaw 回退，支持部分尼康高效率 NEF 和索尼压缩 ARW。旧版无法读取新版保存的遮罩，升级前建议备份照片库。</p>
+<p>入口：<a href="https://www.darktable.org/2026/12/darktable-5.8.0-released/">darktable 官方更新</a></p>
+<p><strong>8. 一张像有机材料的网页背景，拆开却是几道简单算法</strong></p>
+<p>Codrops 的 12 月教程展示 Propagande 工作室如何使用 Three.js 和 TSL 构造程序化纹理。页面提供各个阶段的实时示例，看每层噪声、形状与光影如何叠成最终材质，而不只有一段成品动画。</p>
+<p>入口：<a href="https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/">教程与实时示例</a></p>
+<p><strong>9. 一双皮鞋怎样从鞋楦变成成品</strong></p>
+<p>Jack Orton 的短片《The Lift Tower》走进 Northampton 的 Tricker's 工厂，拍摄从鞋楦、缝线到质检的过程。它不是流水账式工厂参观：镜头对准手、鞋和机器的局部，把制鞋这种重复劳动拍出了节奏。</p>
+<p>入口：<a href="https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226">影片介绍与画面</a></p>
+<p><strong>10. 把照片和当时的声音封进一本手机相册</strong></p>
+<p>iOS 应用 After 的 12 月更新引入冬季模板和 30 秒语音记录。照片可按不同主题收到独立的电子盒子中，并导出带声音的 1080p 影像。对比普通相册，它尝试保留拍摄时的短暂环境声。</p>
+<p>入口：<a href="https://apps.apple.com/sg/app/after-photo-diary-film-box/id6834728078">App Store</a></p>
+<p><strong>11. 重制后的《要塞：十字军东征》可以自己设计 AI 城主</strong></p>
+<p>Definitive Edition 在今年的更新中加入更多自定义内容，包括敌方城主、地图与遭遇战条件。既能按老游戏的方式建设城堡，也能和朋友打自定义遭遇战，值得看看老式等距策略游戏怎样扩展编辑能力。</p>
+<p>入口：<a href="https://store.steampowered.com/app/3024040/">Steam 官方游戏页</a></p>
+<p><strong>12. 这台迷你 Windows PC 自带 5.5 英寸触摸屏和电池</strong></p>
+<p>TENKU PICO 5 12 月公布，计划明年 1 月 22 日上市。内置 Core i3-N300、16GB 内存、1080p 小屏和 4000mAh 电池，还保留 HDMI、2.5GbE 和 USB-A。适合想象一个随设备移动的维护终端，插到显示器上又能成为普通 PC。</p>
+<p>入口：<a href="https://www.tenku-pc.com/tenku-pico5">TENKU 官方</a></p>
+<p><strong>13. 电影《指环王》的地图、书信与字体，怎样写得像不同种族</strong></p>
+<p>12 月刊出的设计访谈详述电影书法家 Daniel Reeve 的工作。他特地学习切削羽毛笔，给角色的字形加入相应的形状、节奏和笔触。值得看地图和道具上那些很少出现在主画面的书写细节如何帮助塑造世界。</p>
+<p>入口：<a href="https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226">创作者访谈</a></p>
+<p><strong>14. 用一只铁罐拍下一年里太阳走过的弧线</strong></p>
+<p>NASA 12 月 19 日刊出一张持续曝光 354 天的针孔摄影作品。摄影者把不同方向的针孔和相纸放进同一个圆形容器，最终记录下各个季节太阳轨迹的变化。成片中的光轨像用日光一笔笔画出的地图。</p>
+<p>入口：<a href="https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/">NASA 图片与说明</a></p>
+<p><strong>15. XPPen 把 4K OLED 数位屏做成了一台 Windows 电脑</strong></p>
+<p>Magic Studio 16 本月面向海外推出，集成 Ryzen AI 7 350、32GB LPDDR5X、1TB SSD、15.6 英寸 4K OLED 与 16384 级压感笔。它还提供反向控制能力，可作为其他设备的投屏与手写输入端。值得比较独立画画和当副屏两种用法的衔接设计。</p>
+<p>入口：<a href="https://www.xp-pen.com/product/magic-studio-16.html">XPPen 产品页</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-22</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-22</guid>
 <pubDate>Tue, 22 Dec 2026 02:40:58 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 把手捏的陶器扫描打印，再和原件拼回去</strong></p>
 <p>Natalia Triantafylli 的《Under the Libra Sun》把手塑陶件与扫描打印件放到同一盏灯、同一面镜子里，螺栓和接缝故意露着。先看 Green Mirror 边上一圈重复的花饰，再放大看它们在哪些地方不完全相同。</p>
 <p><a href="https://www.thefutureperfect.com/exhibitions/under-the-libra-sun/">展览作品图</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-16</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-16</guid>
-<pubDate>Wed, 16 Dec 2026 02:33:11 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Windows 托盘里，看齐鼠标、耳机和手柄的电量</strong></p>
-<p>Battery Hub 2.1.1 增加约 30 种设备，并让部分原来只显示「已开启」或满电的设备拿到更实际的读数。值得先翻兼容清单：同一个鼠标走蓝牙和走 2.4G 接收器，能不能报电量可能不一样。</p>
-<p><a href="https://github.com/battery-hub/battery-hub/releases/tag/v2.1.1">更新说明与兼容清单</a></p>
-<p><strong>2. 把显微镜做成能自动拍长卷的机器</strong></p>
-<p>electronupdate 公布了拍芯片裸片的设备：显微镜每次只拍一小块，电动载物台走一步再拍，最后把照片拼到一起。视频里最值得看的是从整颗芯片放大到一个小角落，地图式的浏览体验是怎么从一张张照片做出来的。</p>
-<p><a href="https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/">作者视频与零件模型入口</a></p>
-<p><strong>3. 八大山人的画、印和生前肖像，在上博东馆放到一起</strong></p>
-<p>展览 12 月 19 日开幕，集结 30 家机构的 387 件或组作品。可以先看他自己的笔墨和印章，再看《个山小像》里别人怎么画他。同一个人从这两个方向看，会比只挑几张著名花鸟画有意思。</p>
-<p><a href="https://whlyj.sh.gov.cn/wbzx/20261209/8cf80f8d76764f15ac1d5c93d75c6da7.html">上海文旅展讯</a></p>
-<p><strong>4. 《幻兽帕鲁》打过的塔主，现在能拉进队伍</strong></p>
-<p>12 月 15 日的 Side by Side 更新加了招募各塔主的任务、新剧情和部分头目的极难难度。基地也能排生产队列、批量换驻扎帕鲁。如果之前是因为反复回基地点菜单才放下的，这两处改动可能比新皮肤更值得回去看看。</p>
-<p><a href="https://www.pocketpair.jp/en/game-news/palworld-side-by-side-is-out-now/">Pocketpair 更新说明</a></p>
-<p><strong>5. 运动相机换成方形传感器，给横竖构图都留一手</strong></p>
-<p>影石 12 月发布的 Ace Pro 3 使用 1/1.1 英寸方形传感器，并加入自动对焦和可更换的外接镜头组件。值得看的是 FreeFrame 的构图逻辑：拍的时候先留出上下空间，回去剪成横版和竖版时，不用拿同一个窄画面硬裁。</p>
-<p><a href="https://news.insta360.com/acepro3/">影石发布与功能示例</a></p>
-<p><strong>6. 太阳转了十二天，表面像一颗起毛的网球</strong></p>
-<p>NASA 12 月 15 日的天文图把 5 月的 12 天氢光观测合成，并反转亮度，让通常发暗的等离子体长丝更醒目。看图时可以沿着弯曲的长丝走一圈：那些像绒毛的结构里，有的贴着表面横跨很远。</p>
-<p><a href="https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/">NASA 原图与解说</a></p>
-<p><strong>7. 用旧 Game Boy 显示真车仪表</strong></p>
-<p>MegaBoy 把掌机原本用来联机的接口接到一块 Pico 转接板上，让游戏机显示转速、温度等数据。作者的项目页面适合看两样东西：四级灰度怎么装下表盘，以及一台本来只认游戏联机的机器怎么收到连续读数。</p>
-<p><a href="https://github.com/reynico/megaboy">作者仓库与演示</a></p>
-<p><strong>8. iPad 上的混音台，可以跟着硬件鼓机打拍子了</strong></p>
-<p>AUM 1.5 加入 MIDI 时钟接收，外部设备可以当节拍主控。如果桌上已经有鼓机，可以让它继续管速度，iPad 专心处理音轨和效果；转一下鼓机的速度旋钮，听延迟效果能不能跟着拍点一起变。</p>
-<p><a href="https://apps.apple.com/gb/app/aum-audio-mixer/id1055636344">App Store 更新记录</a></p>
-<p><strong>9. 纽约地铁的一天，换成流动的人和竖起的站点</strong></p>
-<p>Maps.com 在 12 月的年度回顾里选了这张五月发布的动态地图。它先用光点显示站与站之间的客流，再把到站人数变成竖起的尖峰。可以对照早晚两段，看曼哈顿的通勤洪流怎么转向。</p>
-<p><a href="https://www.maps.com/nyc-subway-ridership-map-shows-daily-commute-patterns/">原始地图与动画</a></p>
-<p><strong>10. Es Devlin 把舞台搭起来以前的草稿也摆出来了</strong></p>
-<p>伦敦设计博物馆的回顾展在展厅里重建了她的工作室，并把早期手稿、拼贴和舞台模型摆在一起。网页有展览照片：可以先放大看《Mirror Maze》的小模型，再看成品场景，找出镜面从哪一步开始改变空间感。</p>
-<p><a href="https://designmuseum.org/exhibitions-and-displays/es-devlin-other-worlds">设计博物馆展页与照片</a></p>
-<p><strong>11. 一只树莓派机箱，把断电后安全关机也做了进去</strong></p>
-<p>SunFounder 的 Pironman 5 Ultra 为树莓派 5 集成 7.4V、2000mAh 电池和 UPS 模块，还留了双 M.2 位。对拿小板跑常驻服务的人，最有意思的是掉电后还能有时间正常停服务；官方手册也列明了第二个 M.2 与外接 PCIe 口的共享关系。</p>
-<p><a href="https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_ultra/intro_pironman5_ultra.html">原厂结构与接口说明</a></p>
-<p><strong>12. 《漫威金刚狼》加了限时拆房间的挑战</strong></p>
-<p>12 月更新带来四项 Nightmare Trials，其中 Rage Room 把房间塞满可破坏物件，在限时内按破坏得分。想练战斗可以去打 Boss Rush；想看看场景物件平时能被打到什么程度，反而是这个拆房间模式更直观。</p>
-<p><a href="https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/">PlayStation 更新与截图</a></p>
-<p><strong>13. 一卷黏土切出来的动作，可以转着看</strong></p>
-<p>Sander Joon 的 Stratacutoscope 把逐片切开才看得见的黏土动画做成可转动的模型。先看两个人握手那一组：从外面看是一圈形状，转到对应切面，手从哪伸过来才突然变得好认。</p>
-<p><a href="https://memorabl.es/work/stratacutoscope">演示及作者原帖入口</a></p>
-<p><strong>14. 一场电影修复放映，把剪接课也藏在片单里</strong></p>
-<p>学院电影博物馆 12 月办的 Present Past 包含阿尔塔瓦兹德·佩莱希扬的短片，这次从 35mm 原始画面和声音底片修复。即使不去洛杉矶，节目说明也值得翻：可以按同一画面隔了多久又出现，理解他的「远距离蒙太奇」。</p>
-<p><a href="https://www.academymuseum.org/programs/series/present-past-2026">电影博物馆片单与修复说明</a></p>
-<p><strong>15. 从开袋零食到雨后气味，澳大利亚科研机构做了一张百年时间轴</strong></p>
-<p>CSIRO 今年的百年页面把成果按年代摆好。可以从第一项防羊毛缩水专利翻到帮工厂解决 Twisties 零食量产，再跳去看「petrichor」这个雨后气味的名字怎么来的。几件看起来毫不相干的事，在同一条时间轴上格外好读。</p>
-<p><a href="https://www.csiro.au/en/Showcase/Centenary">CSIRO 百年时间轴</a></p>]]></description>
 </item>
 </channel>
 </rss>
