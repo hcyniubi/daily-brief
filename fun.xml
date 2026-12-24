@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-24</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 02:09:03 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 49 克镁铝合金鼠标，用完一块电池直接换下一块</strong></p>
+<p>Angry Miao 的 Infinity .100 R2 将金属外骨骼设计继续做到了第二代。官方标称含电池 49 克、无线 8K 回报率下续航约 30 小时，磁吸电池更换后约 1.2 秒重新连接，接收器也能给备用电池充电。值得看外骨骼哪里刻意保留材料、哪里镂空，还有开放的 3D 打印握持配件。</p>
+<p>入口：<a href="https://store.angrymiao.com/products/am-infinity-mouse-100-r2?variant=68353458012384">官方设计与规格</a></p>
+<p><strong>2. 截图后从屏幕角落直接拖到另一个软件</strong></p>
+<p>12 月发布的 ScreenCut 是 Windows 11 上的 MIT 开源截图与录屏工具。截图后生成小缩略图，可以直接拖入文档、文件夹或聊天窗口；箭头、编号、裁切等在历史记录里仍然可改。它也能使用 Windows 本地 OCR，提供免安装版，目前仍是早期版本。</p>
+<p>入口：<a href="https://github.com/UnifiedOblivion/ScreenCut">项目与下载</a></p>
+<p><strong>3. 上海博物馆把八大山人的书画带回同一个展厅</strong></p>
+<p>上博东馆《大音希声》展览于 12 月 19 日开放，至 2027 年 3 月 22 日，借展包括国内外多家博物馆的收藏。值得对照他不同时期的花鸟、山水如何用极少的笔墨支撑画面重心，以及展览放在一起的仿作与真迹。12 月 24 日晚另有线上专家导赏直播。</p>
+<p>入口：<a href="https://www.shanghaimuseum.net/mu/upload/202612/50cfdc8c-1f7f-493d-9582-d60fbf4c559f.pdf">上博官方展览资料</a> · <a href="https://www.jfdaily.com/sgh/detail?id=4116842">导赏安排</a></p>
+<p><strong>4. 《异星水域 2》潜水艇加装腿以后，可以在海底走路</strong></p>
+<p>《Subnautica 2》12 月 1 日推出首次大型抢先体验更新 Tar Trek，添加 Tar Delta 区域、故事章节、新生物和 FROG 底盘。底盘把 Tadpole 舱变成带臂和腿的水下载具，探索路线不再全靠潜水和游动。旧玩家可以回去试试探索工具怎样改变地形利用方式。</p>
+<p>入口：<a href="https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-trailer">开发商预告</a> · <a href="https://store.steampowered.com/app/1962700/Subnautica_2/">Steam</a></p>
+<p><strong>5. 一条 3.5 米长的纸板鲸鱼，在音乐节上空游动</strong></p>
+<p>创作者 Uzupan 为今年的 Flows Festival 制作了约 6.5 公斤的装置，主体由手切纸板组成，关节用激光切割的木件连接，多根线牵引身体弯曲。最值得看的是两段制作影片里从模型放样到动力不足、再到最后调整机械结构的过程。</p>
+<p>入口：<a href="https://uzupan.com/projects/flying-whale/">作者制作记录</a> · <a href="https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/">Hackaday 介绍</a></p>
+<p><strong>6. 从公元前 3400 年开始，把世界地图按年份拖着看</strong></p>
+<p>12 月上线的 annovisual 把约 5400 年的历史疆界放进一张地图，可在平面地图、地球视图之间切换，拖动年份看政权疆界变化，并查看数据来源。适合比较同一地区相隔几个世纪的版图，不必为了查一次历史区划在网上翻一堆不同时期的地图；早期疆界有重建误差。</p>
+<p>入口：<a href="https://annovisual.org/">在线历史地图</a></p>
+<p><strong>7. Apple Music 专辑在手机里变成一整架唱片</strong></p>
+<p>Ripple Player 把专辑封面、书脊和背面曲目表做成可翻动的实体唱片界面，选中专辑后放到虚拟唱盘上播放。近期版本还调整了操作布局与 AirPlay，适合用来试试以「选一整张专辑」替代逐首滑动的交互；多数专辑播放需要 Apple Music 订阅。</p>
+<p>入口：<a href="https://apps.apple.com/us/app/ripple-player/id6828347986">App Store</a></p>
+<p><strong>8. 浏览器里拆开《回到未来》的 DeLorean 时间机器</strong></p>
+<p>设计师 Evil Rabbit 的交互模型于 12 月进入 Codrops 的新项目选集。模型可以旋转、打开车身、分解零部件，呈现 DeLorean DMC-12 及电影里不同版本的改造。值得看同一台车的外壳和外挂装置如何组合，以及拆解动画如何让复杂结构变得容易理解。</p>
+<p>入口：<a href="https://delorean.evilrabbit.com/">交互体验</a> · <a href="https://tympanus.net/codrops/discover/delorean-time-machine/">项目介绍</a></p>
+<p><strong>9. 这张沙发不用泡沫做坐垫，而是用金属丝支撑</strong></p>
+<p>韩国设计师 Jisu Yoon 的 Re-flat Pack Sofa 获得今年 SIT 家具设计奖，并入选 Designboom 年度读者票选设计。它把超弹性的镍钛合金杆包裹织物后手工编织，支撑结构和坐垫做在一起。收拢可形成直径约 25 厘米的束状物，属于设计作品，值得看它如何利用材料本身的恢复能力。</p>
+<p>入口：<a href="https://www.sitaward.com/winners/sit/2026/993/0/">奖项作品页与图片</a></p>
+<p><strong>10. 《Bellwright》的马匹开始进入村庄生产链</strong></p>
+<p>这款中世纪开放世界生存与聚落建设游戏 12 月更新加入骑乘、农耕重做、车辆运输和专用服务器。马不仅能骑，还涉及训练和农业、运输；作物按行种植，支持轮作。比单纯加入坐骑更有意思的是，它改变了村庄如何安排农田、道路与物流。</p>
+<p>入口：<a href="https://steamcommunity.com/app/1812450/announcements/?l=english">开发商更新说明</a></p>
+<p><strong>11. 一台只能看、不能拍照的袖珍「相机」</strong></p>
+<p>京都新工艺舍今年新增 UNOSCRA Lite，把镜头、螺旋对焦机构、镜面和观察屏装进小巧彩色外壳，光学图像就直接出现在观察窗口里。它没有传感器也不存照片，可以观察移动时的画面、景深和对焦变化，体验一下取景本身。</p>
+<p>入口：<a href="https://newcraftshop.com/en-intl/products/unoscra-lite">设计方产品页</a></p>
+<p><strong>12. 把机械表拆成金属零件，再用 CG 逐个拼回去</strong></p>
+<p>Motion Design Awards 12 月刊出《The Anatomy of an Icon》的创作者幕后文章。作者以爱彼 Royal Oak 为灵感研究真实制造，再将形体、表链和零件组合做成黑白短片。文中还展示了 Houdini 模拟和 Blender、Redshift 渲染的分工，特别值得看去掉色彩后怎样仅用金属反射和轮廓表现材质。</p>
+<p>入口：<a href="https://www.motiondesignawards.com/magazine/5/the-making-of-the-anatomy-of-an-icon">作者幕后文章</a></p>
+<p><strong>13. 一套会自己给程序代码上色的等宽字体</strong></p>
+<p>Shu Ding 与 Vercel 的 Geist Mono Highlight 是一个很有趣的彩色字体实验：在普通代码块和文本输入框中，字体本身就能承担部分语法高亮效果，不必为每个词生成额外 HTML 标签。值得看字体技术如何跨进通常由编辑器处理的交互领域。</p>
+<p>入口：<a href="https://geist-mono-highlight.vercel.app/">字体演示</a> · <a href="https://tympanus.net/codrops/discover/geist-mono-highlight/">项目介绍</a></p>
+<p><strong>14. 这个 165W 四口充电器可以切换查看温度与各口功率</strong></p>
+<p>ROVE 本月发布 POWER NEO 165W，单个 USB-C 口可输出最高 140W，两台设备可分配 100W 和 65W，屏幕可查看端口功率、充电时间和温度。官方注明持续高负载过热时会降到 70W，显示热保护状态；仍是预购产品，值得了解这类高功率小型化电源如何展示实际工作状态，等第三方持续负载测试再判断。</p>
+<p>入口：<a href="https://www.rovedashcam.com/blogs/rove-dash_cam/introducing-rove-power-neo-100w-and-neo-165w">官方发布与展示</a></p>
+<p><strong>15. 在大西洋海底找到一座沉没了约五百万年的珊瑚岛</strong></p>
+<p>Schmidt Ocean Institute 11 月公布中大西洋洋脊考察结果，发现一座古老沉没环礁，顶部位于水下约 900 米，并在约 4300 米深处记录珊瑚与海绵聚集的生态群落。官网的深海照片展示了昔日浅海留下的化石与今天深海生物形成的两种截然不同的表面质感。</p>
+<p>入口：<a href="https://schmidtocean.org/scientists-discover-sunken-prehistoric-coral-island-rich-with-sea-life-on-mid-atlantic-ridge/">考察机构原文与媒体素材</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-23</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-23</guid>
 <pubDate>Wed, 23 Dec 2026 02:50:28 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 这个 VR 展里，上一位观众留下的痕迹还没散</strong></p>
 <p>何子彦的《P for Propositions》在新加坡 Padimai 开展，展至 2027 年 3 月 17 日。虚拟空间随访客移动和相遇而变，留下的痕迹会渐渐消退，却能影响下一位看到什么；这是现场体验，网页可看介绍。</p>
 <p>入口：<a href="https://padimai.net/announcements/p-for-propositions">Padimai 展览公告</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-17</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 02:08:06 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 一段约 9 GB 的上海圣诞市集，可以拿来试头显画质</strong></p>
-<p>X RAVE 放出《上海圣诞市集节 #04》的 8K 立体 VR180 版本。短预览不用填邮箱；北京时间 12 月 31 日截止的整集领取需要确认订阅促销邮件，无须绑卡，下载后可保留。想排查卡顿，可以先在头显本地播，再从 NAS 播同一个文件。</p>
-<p><a href="https://xrave180.com/zh-cn/free">中文领取页与试看</a></p>
-<p><strong>2. 给一只心形玩具背包，做一块心形键盘电路板</strong></p>
-<p>Chaos Theory 把树莓派 4B 塞进 Polly Pocket 背包，翻盖装屏幕，下面一圈装矮轴按键。右边的小花看起来只是装饰，实际把轨迹球藏在了花心里。作者页附装配视频。</p>
-<p><a href="https://hackaday.io/project/207760-cyberdeck-in-a-polly-pocket-shell">作者项目页</a></p>
-<p><strong>3. 插上相机存储卡，Windows 桌面顶端就能拖出照片</strong></p>
-<p>FocuSD Island 3.7.0 新增外部存储插件。插卡后顶端浮条会弹出浏览入口，文件能直接拖往资源管理器或别的窗口，也能从那里安全弹出设备。只取几张素材时，省掉了先开一层文件夹。</p>
-<p><a href="https://github.com/flyl1u/fly-island/releases/tag/v3.7.0">3.7.0 发布说明</a></p>
-<p><strong>4. 同一艘《星球大战》飞船，为什么要做两种比例</strong></p>
-<p>Tested 跟拍工业光魔制作 Razor Crest 的两套实体拍摄模型。值得看的是两套模型摆在工作台上时的尺度差：同一艘船的轮廓和细节，要在不同拍摄距离下都能认出来。</p>
-<p><a href="https://www.youtube.com/watch?v=A96WBwlzP8o">Tested 与工业光魔制作视频</a></p>
-<p><strong>5. 精工把三根表针换成了三只转盘</strong></p>
-<p>Star Time「The Moment」用转速不同的三枚圆盘显示时、分、秒，同时能读最多 12 小时的累计秒数。官方有两张读表示例：先对准玻璃上的固定红线，再顺着三圈读数，比看成品照容易懂。成表预计明年 3 月发售。</p>
-<p><a href="https://www.seikowatches.com/jp-ja/products/special/startime-the-moment/">精工设计图与读表示例</a></p>
-<p><strong>6. 《污痕圣杯》新作把地图搬到漂浮群岛</strong></p>
-<p>《Tainted Grail: A King Foretold》是独立的开放世界 RPG，计划明年春季登陆 PC 和主机。预告里的浮岛和像活物的废墟是新地区 Tuathan；开发商点名贝克辛斯基和吉格尔为美术灵感，可以先看这些影响怎么落到地貌上。</p>
-<p><a href="https://www.gamespress.com/Awaken-Realms-announces-Tainted-Grail-A-King-Foretold-a-standalone-Tai">开发商公布与预告入口</a></p>
-<p><strong>7. 用同一套拼版，标图纸尺寸也能对两版 PDF</strong></p>
-<p>开源的 Open PDF Studio 提供 Windows 免安装版，近期版本可以把两版叠加的比对视图另存 PDF。改稿时可以先用透明叠图找偏移，再把结果留给下一位校对，不用在两份文件之间来回跳。</p>
-<p><a href="https://github.com/OpenAEC-Foundation/open-pdf-studio/releases">版本记录与下载</a></p>
-<p><strong>8. 一张星系照片，把合并留下的壳也拍进去了</strong></p>
-<p>NASA 公布的罗曼望远镜首批图像里，Fornax A 周围有一圈圈淡得几乎融进背景的星壳。打开可放大的版本，先找左边边界利落的小旋涡，再看中心大星系外的壳；高分辨率和大视野在这里各有用处。</p>
-<p><a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/">NASA 首批图像与放大入口</a></p>
-<p><strong>9. 西岸美术馆把野兽派和沉浸式影像放进同一场展</strong></p>
-<p>《想象现实》计划 12 月 18 日开幕，展出近 80 件蓬皮杜中心馆藏。可以先看德兰、布拉克如何用颜色改写眼前的风景，再去看当代影像装置靠空间和视角做同一件事。</p>
-<p><a href="https://wbmshanghai.com/zh-hans/exhibition/1852-event-imagine-reality">西岸美术馆展览页</a></p>
-<p><strong>10. Photoshop 和 Lightroom 多了一个生成式功能总开关</strong></p>
-<p>新版在偏好设置里加入开关，关掉后生成填充、扩图或生成式移除会停用，普通编辑不受影响，仍可打开。做只允许常规修图的项目时，这比每次进工具栏辨认按钮来得直接。</p>
-<p><a href="https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud">Adobe 官方说明</a></p>
-<p><strong>11. 把 GameCube 的配色搬到一块铝壳磁轴键盘上</strong></p>
-<p>8BitDo Retro 68HE 铝壳版本用紫色打底，再把绿色、红色和黄色分配给几组按键。值得翻官网图看它怎样把手柄上的彩色按键变成键盘上的视觉分区。商店目前标为 2027 年 2 月 25 日发货。</p>
-<p><a href="https://shop.8bitdo.com/products/8bitdo-retro-68he-gaming-keyboard-aluminum">8BitDo 产品图与发货说明</a></p>
-<p><strong>12. 广岛历史档案换了个入口：先点地图上的一张脸</strong></p>
-<p>东京大学与合作方重做了 Hiroshima Archive。地点上放的是目击者的照片、口述和历史影像；从一个人的位置点进去，再缩放回整座城市，是和按年代翻档案完全不同的读法。</p>
-<p><a href="https://hiroshima.mapping.jp/new/index_en.html">交互档案</a></p>
-<p><strong>13. 《Cairn》多了三面不同的攀岩墙，落水也是玩法</strong></p>
-<p>已上线的免费扩展 On the Trail: Deep Water 加入攀岩馆、海上岩柱和可以掉进深水的岛，同时本体更新给 Kami 山开放自由攀登。海岛那面墙最适合看同一套攀爬操作如何用落水代替传统保护。</p>
-<p><a href="https://www.thegamebakers.com/on-the-trail-deep-water-is-out-now/">开发者发布页</a></p>
-<p><strong>14. Apple Music 的歌词页，可以直接录一段跟唱视频</strong></p>
-<p>Selfie Sing 在支持的歌曲上把歌词叠进前置相机预览，仍可调原唱音量，也能加效果再录。适合看看不接电视和麦克风时，手机上的卡拉 OK 是怎么放歌词、镜头和录制按钮的。需订阅、iOS 27.3 和支持的 iPhone。</p>
-<p><a href="https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/">Apple 演示与机型条件</a></p>
-<p><strong>15. 把手捏的陶器扫描打印，再和原件拼回去</strong></p>
-<p>Natalia Triantafylli 的《Under the Libra Sun》把手塑陶件与扫描打印件放到同一盏灯、同一面镜子里，螺栓和接缝故意露着。先看 Green Mirror 边上一圈重复的花饰，再放大看它们在哪些地方不完全相同。</p>
-<p><a href="https://www.thefutureperfect.com/exhibitions/under-the-libra-sun/">展览作品图</a></p>]]></description>
 </item>
 </channel>
 </rss>
