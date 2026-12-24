@@ -7,6 +7,80 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-24</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 01:40:45 GMT</pubDate>
+<description><![CDATA[<p><strong>1. GLM-5.4 正式开放权重，循环 Transformer 旗舰模型</strong></p>
+<p>更新：智谱 23 日开放此前发布的 GLM-5.4 权重，官方有 MXFP8 及 BF16 版本，BF16 模型卡列出约 754B 参数。采用循环 Transformer 架构，让部分计算重复经过共享层；支持 SGLang、vLLM、TokenSpeed 和 Transformers。权重卡标注自定义许可，按仓库许可使用。完整模型需要服务器级多卡资源，未核实普通桌面运行方案。</p>
+<p>怎么试：使用现成 API 给模型一份实际界面截图和一段既有代码，请它完成局部修改；对照改动是否破坏原有结构，比单测一次生成网页更有参考价值。</p>
+<p>来源：<a href="https://huggingface.co/zai-org/GLM-5.4">官方权重与运行入口</a> · <a href="https://huggingface.co/collections/zai-org/glm-54">权重集合</a></p>
+<p><strong>2. SenseNova Decision 4B：4B 模型直接预测物体位置、选项与视频时间段</strong></p>
+<p>更新：商汤开放基于 Qwen3.5 的多模态决策模型，不需要逐字生成坐标，而使用任务专用预测头一次前向计算输出 JSON。支持文字、图片及视频，最长 256K 上下文；BF16 权重已公开，官方 Q8 GGUF 计划 24 日提供，预计显存略高于 6 GB，具体会随上下文变化。模型与推理代码为 Apache 2.0，也须留意上游 Qwen 及运行库许可。</p>
+<p>怎么试：输入一张软件截图，请模型从几个相近图标中选出指定功能的位置，再加入模糊截图，看置信度能否反映定位的不确定性。官方 GGUF 使用配套 C++ 推理入口，而非常规聊天模型。</p>
+<p>来源：<a href="https://huggingface.co/sensenova/SenseNova-Decision-4B">BF16 模型卡</a> · <a href="https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF">GGUF</a> · <a href="https://github.com/OpenSenseNova/SenseNova-Decision">官方代码</a></p>
+<p><strong>3. Ideogram 4.6 Layerize 把平面图拆成透明图层和可编辑文字</strong></p>
+<p>更新：Ideogram 新增 Layerize API，可以从一张合成图中分离背景和独立物件，指定阴影与物件一起提取。开启 editable_text 参数还可得到可编辑的文字内容、位置、样式和颜色；无法还原的文字仍作为图像。ComfyUI v0.50.0 已加入付费合作节点，同时新增 Seedance 2.6 Flash。这些是云端接口，不是本地权重。</p>
+<p>怎么试：把自己拥有权利的一张带渐变阴影、遮挡和文字的海报拆层，移动前景物体，检查原位置是否留有阴影或残影，以及字体是否还原准确。</p>
+<p>来源：<a href="https://developer.ideogram.ai/v2/api-reference/images/layerize/ideogram-4-6">Ideogram API 文档</a> · <a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0">ComfyUI 版本入口</a></p>
+<p><strong>4. VOVR：只用视觉数据训练的单步视频修复模型</strong></p>
+<p>更新：香港理工大学团队发布论文、推理代码与权重下载说明。模型从低清视频提取图像及运动信息来约束生成，单步完成还原，作者提供 4 倍超分的 Fast 模式和更细致的解码器模式。官方权重地址暂未能独立打开，商业许可及桌面显存未核实。</p>
+<p>怎么试：对照 VOVR-Fast 和较大的解码器修复一段带转动细纹的旧视频，观察画面在逐帧播放时是否出现纹理漂移。后者由作者标注约为前者一半的速度。</p>
+<p>来源：<a href="https://github.com/PolyU-VCLab/VOVR">推理代码、权重下载说明</a> · <a href="https://arxiv.org/abs/2612.37737">论文</a></p>
+<p><strong>5. MiniSkydive：可接自己模型的实时桌面语音助手</strong></p>
+<p>更新：南京大学团队公开 Apache 2.0 项目，把连续听看与点击执行分离，支持打断，并能在快速执行和慢速推理之间切换。提供 macOS 安装包，Windows、Linux 和 Android 为预览。支持 OpenAI 兼容的视觉模型接口、Realtime 和 Gemini Live；内置本地 SenseVoice 语音识别，各依赖模型的许可需分别查看。</p>
+<p>怎么试：在空白文档或测试页面中，让它边听边操作，操作到一半时改变指令，观察是否能及时停下来并接受新要求。连接远程模型时注意实际传出去的屏幕内容。</p>
+<p>来源：<a href="https://github.com/MiG-NJU/MiniSkydive">源码与安装包</a> · <a href="https://arxiv.org/abs/2612.35593">技术论文</a></p>
+<p><strong>6. TinyASR：几十 MB 的本地多语言语音识别</strong></p>
+<p>更新：Telegram 官方账号发布 GPL-3.0 模型包及 Rust、C、WebAssembly 推理入口，包含 INT4 量化模型和原始 FP32 检查点。单个量化语言包约 30–38 MiB 压缩下载，作者称运行时占用约 46 MB 内存，可在手机、桌面和浏览器上做流式转写、词级时间戳和断句。</p>
+<p>怎么试：在浏览器演示中测试普通话、英语及夹杂专有名词的一段自己的语音，比较实时滚动转写与录音结束后复核结果的差异。</p>
+<p>来源：<a href="https://huggingface.co/TelegramMessenger/TinyASR">官方模型卡</a> · <a href="https://github.com/dkaraush/tinyasr">推理库</a> · <a href="https://dkaraush.github.io/tinyasr/web/">Web 演示</a></p>
+<p><strong>7. 混元 Hy World 3：从图像或文字生成可拆分编辑的 3D 世界</strong></p>
+<p>更新：腾讯混元公开技术报告和网页体验，模型先生成全景与新视角，再重建高斯场景；通过编码智能体进行场景分解、对象编辑及网格资产整合，可以继续在 3D 制作流程中使用。暂未找到本代可下载权重或本地推理许可。</p>
+<p>怎么试：在官方样例中重点看从原视角转到背面后的空间连续性，以及移动一个独立物件后背景有没有被合理补齐。物件可编辑程度比单张效果图的精细度更重要。</p>
+<p>来源：<a href="https://arxiv.org/abs/2612.34622">技术报告与官方体验链接</a> · <a href="https://3d.hunyuan.tencent.com/sceneTo3D">网页体验</a></p>
+<p><strong>8. WorkX：同一段对话里按任务复杂度切换本地与云端模型</strong></p>
+<p>更新：阿里团队 22 日发布论文，提供 Apple Silicon、macOS 26 及以上的 0.1.0 应用安装包，Windows 版仍在开发。论文九组模拟多轮任务中，混合推理较纯云端降低 42.61% 云端 token 和 38.05% 预估 API 费用，平均得分从 95.53 降至 86.44。可配置自己的模型；仓库提供说明和安装包，未核实完整应用源码许可。</p>
+<p>怎么试：把同一份不含敏感信息的长文档分别交给全云模式和混合模式进行整理、引用核对和改稿，记录准确率、处理时间和模型费用，判断节省的开销是否值得。</p>
+<p>来源：<a href="https://github.com/AMAP-ML/WorkX">官方项目及安装包</a> · <a href="https://arxiv.org/abs/2612.36899">论文</a></p>]]></description>
+</item>
+<item>
+<title>AI 日报｜2026-12-23</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-23</guid>
+<pubDate>Thu, 24 Dec 2026 01:40:44 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Nemotron Labs Dory 2.0：4B 模型用循环计算换推理能力</strong></p>
+<p>更新：NVIDIA 公开 4B 权重和 BF16 GGUF，最长支持 256K 上下文，允许共享模块循环计算一到四次。官方 AIME 2025 测试从 74.8 到 94.6。提供 llama.cpp、vLLM 入口，OpenMDW 1.1 许可，主要支持英语，桌面显存尚无独立实测。</p>
+<p>怎么试：同一复杂代码推理题分别设置不同循环次数，比较耗时和正确率。这条路线的意义在于用计算量而非增加参数存储换取推理能力。</p>
+<p>来源：<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF">官方 GGUF</a></p>
+<p><strong>2. Claude Opus 5.6 与 Sonnet 5.6：空间理解与可编辑 3D 构建</strong></p>
+<p>更新：Anthropic 发布两款闭源模型，新版 3D Builds 支持可编辑构建和导出。Sonnet 成为免费用户默认模型。每百万输入／输出 token，Opus 4／20 美元，Sonnet 2／10 美元。</p>
+<p>怎么试：给一张带尺寸标注的物件参考图，要求生成可编辑的立体结构，检查导出的对象与标注尺寸是否一致。</p>
+<p>来源：<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">官方发布说明</a></p>
+<p><strong>3. ComfyUI-CustomNodePacks：浮点缩放与逐帧诊断</strong></p>
+<p>更新：12 月 22 日版 Precision Guard 的 Lanczos 缩放保留大于 1 的浮点值与高于 8 bit 的精度，MaskOps 加入逐帧内存诊断。社区代码 Apache 2.0；可选模型许可独立，例如 RMBG 2 非商业限制。</p>
+<p>怎么试：在工作流副本中对比渐变、高亮和透明边缘缩放前后是否发生量化或截断。</p>
+<p>来源：<a href="https://github.com/Code2Collapse/ComfyUI-CustomNodePacks/">节点仓库</a></p>
+<p><strong>4. LLScenes：从多视图照片构建可编辑 Blender 场景</strong></p>
+<p>更新：作者发布约 2,000 个场景数据说明，通过编码智能体组织几何、材质、灯光并渲染检查，提供需要申请访问的数据集，而非可下载生成模型。</p>
+<p>怎么试：查看项目重新打光和移动物件演示，观察独立物件、材质和灯光能否各自修改。</p>
+<p>来源：<a href="https://arxiv.org/abs/2612.34577">论文</a> · <a href="https://huggingface.co/datasets/lllab/LLScenes">数据集</a></p>
+<p><strong>5. Kimi K3.2 Flash：百万上下文与原生图像、视频</strong></p>
+<p>更新：12 月 22 日起上线 Kimi 网页、App、Work 和 Code，支持百万 token 上下文及原生图像、视频。未来数周计划开放 API 与权重，拟定每百万输入／输出 token 为 0.30／1.20 美元，权重许可与硬件要求待公布。</p>
+<p>怎么试：将同一设计需求给不同推理设置，检查实现质量与改动后布局的一致性。</p>
+<p>来源：<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Kimi 官方发布</a></p>
+<p><strong>6. Voxtral 3.1：多语言转写 API 新增实时能力</strong></p>
+<p>更新：Mistral 的四种音频 API 进入公共预览，支持粤语、两至五种候选语言、说话人参考音频，批处理最高 2 GB，官方实时延迟低于 500 ms。Mini、Small 和实时转写分别为每分钟 0.0035、0.004、0.008 美元；暂无 3.1 下载权重。</p>
+<p>怎么试：使用自己的粤语夹英语录音，检查语言切换时的人名和产品名能否保留。</p>
+<p>来源：<a href="https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family">官方发布说明</a></p>
+<p><strong>7. PITA：在像素空间直接完成多模态生成与编辑</strong></p>
+<p>更新：论文提出不依赖视觉编码器的像素空间流模型，199M、665M、2.1B 三档。展示了保留未编辑图块的能力，目前仓库有说明和图例，代码计划 Apache 2.0，权重未发布；论文使用 H200 测试。</p>
+<p>怎么试：观察局部编辑前后，周边文字、细密纹理与边界是否精确保持。</p>
+<p>来源：<a href="https://arxiv.org/abs/2612.30448">论文</a> · <a href="https://github.com/yizhangagi/PITA">项目仓库</a></p>
+<p><strong>8. Sunlight：消费级显卡上的小型稀疏模型实验</strong></p>
+<p>更新：作者使用 token 查询表探索稀疏模型，共 707.9M 参数，激活约 76.9M，在 RTX 5060 Ti 16GB 上训练。FP32 检查点约 2.8 GB（不是推理显存实测），作者标注 Apache 2.0，权重下载未独立核实。</p>
+<p>怎么试：关注其消融实验，以及与相同计算预算的稠密模型比较。目前属于早期研究。</p>
+<p>来源：<a href="https://huggingface.co/blog/arthu1/introducing-sunlight">作者博客</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-22</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-22</guid>
 <pubDate>Tue, 22 Dec 2026 01:53:16 GMT</pubDate>
@@ -190,80 +264,6 @@
 <p>进展：OpenEmbed 提供 0.8B、2B、4B 和 9B 权重，将文字、图片和扫描页映射到同一套检索向量。团队也公开了后训练数据、训练代码及缓存的教师向量。</p>
 <p>值得试：用一句描述找出参考图库里相似的画面，再试一句只在图表里有答案的问题，看看能否把正确的扫描页排到前面。这是用来找素材的模型，找出的页可以交给别的模型读。</p>
 <p>入口：从作者 2B 模型卡可下载权重，卡上标注 CC BY-NC 4.0，并给出 Transformers、Sentence Transformers 与 vLLM 示例。 <a href="https://huggingface.co/UCSC-VLAA/OpenEmbed-2B">OpenEmbed-2B 模型卡</a> · <a href="https://arxiv.org/abs/2612.02432">论文</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-17</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 01:44:16 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Comfy Tatami：一张平面纹理，拆出五张 PBR 贴图</strong></p>
-<p><strong>进展：</strong>Comfy Org 发布 Apache 2.0 权重。五个 LoRA 基于 Marigold V2，分别估算固有色、法线、高度、粗糙度和环境遮蔽。这一版没有金属度，输入以平拍或俯视的纹理为主。</p>
-<p><strong>值得试：</strong>先拿一张无明显阴影的皮革或石材图跑一遍，在 Blender 里转动灯光，看看凹槽和反光有没有粘在固有色上。还可以把无缝平铺接在前面，检验五张贴图能不能一起拼接。</p>
-<p><strong>入口：</strong>ComfyUI 0.49.0+ 原生模板「Comfy Tatami: Image to Material」；Comfy Desktop 1.3.0+ 可用 Texture Generator。 <a href="https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material">官方说明</a> · <a href="https://huggingface.co/Comfy-Org/Comfy-Tatami">权重</a></p>
-<p><strong>2. OpenOCRv2：中日英混排不用先指定语言</strong></p>
-<p><strong>进展：</strong>复旦 OpenOCR 团队发布技术报告、评测数据与查看器。检测器与两套识别器的权重可下载，模型卡标注 Apache 2.0。AR 档偏准确率，CTC 档用并行解码提速，两档都支持 229 种语言。</p>
-<p><strong>值得试：</strong>拿一张混有日文、英文和数字的小字号票据，对比两档会在哪些字符上分歧。输出还有文字区域坐标，做截图 OCR 时可以同时检查文字和位置。</p>
-<p><strong>入口：</strong>项目有 Transformers 的 CPU、CUDA 示例；仓库也链接了 Hugging Face 网页演示。 <a href="https://github.com/Topdu/OpenOCR/blob/main/docs/openocrv2.md">官方快速开始</a> · <a href="https://huggingface.co/Yesianrohn/OpenOCRv2">权重和许可</a></p>
-<p><strong>3. Gemini Live Duplex 1：说话中途还能听见你改口</strong></p>
-<p><strong>进展：</strong>Google 发布 Gemini Live 1 和全双工版。Duplex 版在持续接收声音、摄像头或共享画面的同时能发声，支持自然插话；这是托管服务，未发布本地权重。</p>
-<p><strong>值得试：</strong>共享一张页面，让模型讲某个控件。讲到一半换页并纠正它指的对象，看它能否接住新画面、顺势结束旧解释。这比单测语音打断更接近实际用法。</p>
-<p><strong>入口：</strong>两款模型可在 Google AI Studio 试用，开发入口是 Live Interactions API。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google 发布说明</a> · <a href="https://deepmind.google/models/model-cards/gemini-live-duplex-1/">Duplex 模型卡</a></p>
-<p><strong>4. SceneFields：一套模型同时出双目深度和实例分割</strong></p>
-<p><strong>进展：</strong>NVIDIA 发布共享视觉模型及配套研究。它从双目图像估计视差，同时做物体和机器人检测、分割，模型卡标注 NVIDIA Open Model License。</p>
-<p><strong>值得试：</strong>看官方的遮挡例子：当前景物体移开，深度图和物体边界能否一起更新。做空间扫描时，两张图不对齐比单张图少几个细节更麻烦。</p>
-<p><strong>入口：</strong>项目页有代码和模型。作者报告 RTX 5090 在 848×480 时联合推理中位数为 4.12 毫秒，这是网络前向，不含整个采集、建图流程。 <a href="https://research.nvidia.com/labs/lpr/scenefields/">官方项目</a> · <a href="https://huggingface.co/nvidia/scenefields">模型卡</a></p>
-<p><strong>5. 火山方舟上线 Seed 2.2 Turbo 和 Coze 2.2 Turbo</strong></p>
-<p><strong>进展：</strong>两款新模型均支持文本、图像、视频和音频输入，官方列出 1024K 上下文窗口、工具调用和结构化输出。Seed 偏通用与办公，Coze 针对企业生产任务增强；均是托管 API。</p>
-<p><strong>值得试：</strong>比较两款时，用同一份带截图的产品说明，要求输出具体控件、对应截图依据和待核实项。这样能看出差距来自读图、找证据，还是 JSON 表达。</p>
-<p><strong>入口：</strong>方舟文档列出两个可调用模型 ID，并说明 Chat、Responses 和 Messages API 的参数差异。 <a href="https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh">火山方舟公告</a> · <a href="https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh">API 参数</a></p>
-<p><strong>6. Inkling 2 Mini Base：开放聊天版训练之前的底模</strong></p>
-<p><strong>进展：</strong>Thinking Machines Lab 放出了 Inkling 2 Mini 后训练前的多模态检查点，接收文字和图片、输出文本。权重为 Apache 2.0，面向微调和对照实验。</p>
-<p><strong>值得试：</strong>把同一份图文样例分别交给 Base 和已经调好的 Mini，比较格式遵循和事实遗漏。要练特定写法，也可以先用一小组样例测 LoRA，看看底模原来的回答习惯有多强。</p>
-<p><strong>入口：</strong>官方提供 Tinker 采样与 LoRA 入口；模型卡列有本地 SGLang、vLLM 等方案，推荐 GPU 显存 32 GB 或更高。 <a href="https://thinkingmachines.ai/news/inkling-2-mini-base/">发布说明</a> · <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base">模型卡</a></p>
-<p><strong>7. HiDream API World：生成的场景可以回 Godot 改</strong></p>
-<p><strong>进展：</strong>HiDream 公开 API World 框架与基准，把文字和可选参考图交给编码助手，由它写出可编辑的 Godot 场景和行为脚本。仓库的项目代码和基准资源为 MIT；调用的模型及 SAM 3 有各自条款。</p>
-<p><strong>值得试：</strong>看同一个场景能否保留原有灯光、位置和相机轨迹，只改一个物件的行为，再重出一版。这套方法值得看的地方是场景还在，可以复拍和迭代。</p>
-<p><strong>入口：</strong>官方仓库有示例视频与安装指引；完整场景流程列出 Linux、Godot 4.3+ 和配合 SAM 3 的 CUDA 环境。 <a href="https://github.com/HiDream-ai/API-World">代码与示例</a> · <a href="https://arxiv.org/abs/2612.22396">论文</a></p>
-<p><strong>8. Optio-Audio-Jev：直接给声音分类选项打分</strong></p>
-<p><strong>进展：</strong>Idiap 公开基于 Qwen2-Audio-7B、Qwen3-Omni-30B-A3B 的两款音频判断模型，代码和作者发布的权重均标注 Apache 2.0。它们可一次前向返回各选项的概率。</p>
-<p><strong>值得试：</strong>用同一段有风声的录音试「雨声、风扇、空调」几个标签，再换顺序、加一个干扰项，比较排序有没有不合理地翻转。</p>
-<p><strong>入口：</strong>作者仓库有 Transformers 用法、模型集合及推理示例。 <a href="https://github.com/idiap/optio-audio-jev">作者仓库</a> · <a href="https://arxiv.org/abs/2612.04027">论文</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-16</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-16</guid>
-<pubDate>Wed, 16 Dec 2026 01:40:16 GMT</pubDate>
-<description><![CDATA[<p><strong>1. ComfyUI 0.49 原生加了无缝平铺节点</strong></p>
-<p><strong>进展：</strong>新增 Seamless Tiling 和对应的 VAE 节点，可以分别把横向、纵向或两轴边缘接起来。官方列出的支持范围有 Flux、Ideogram、Qwen Image、Z Image 等；同版也把 Spark 稀疏注意力支持下放至 NVIDIA 20 和 16 系列。</p>
-<p><strong>值得试：</strong>用同一个种子做石板或织物纹理，接上两个平铺节点，再拼成 3×3 检查接缝。边缘能接上之后，再看画面中有没有过分显眼、重复九次的花纹。</p>
-<p><strong>入口：</strong><a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0">官方版本说明</a> · <a href="https://github.com/Comfy-Org/ComfyUI/pull/18431">节点说明和工作流</a></p>
-<p><strong>2. Diffusers.js：浏览器直接跑图像、视频和音乐模型</strong></p>
-<p><strong>进展：</strong>Hugging Face 放出 Apache 2.0 的 JavaScript 库预览版。用 WebGPU 在本机执行，首批支持 Qwen-Image 2.1、Wan 2.1、ACE-Step 等八个系列。模型各有许可；首次运行通常要下载数 GB 权重。</p>
-<p><strong>值得试：</strong>用 Chrome 或 Edge 打开官方演示，先试 Bonsai Image 小图，等权重缓存后再跑第二张。这样能把下载等待和推理时间分开看，也能判断把一个本地功能封进网页是否合适。</p>
-<p><strong>入口：</strong><a href="https://huggingface.co/blog/diffusersjs">官方介绍与演示入口</a> · <a href="https://github.com/huggingface/diffusers.js">源码和 npm 安装说明</a></p>
-<p><strong>3. Ideogram 4.6 Dev 有了社区两步 LoRA</strong></p>
-<p><strong>进展：</strong>开发者 Linoy Tsaban 放出 DMD2 LoRA，从模型默认的 12 步结果蒸馏到 2 步。页面给了同种子对比，官方底模与这份适配器均受 Ideogram 4.6 非商业许可约束。</p>
-<p><strong>值得试：</strong>先按作者给的 Diffusers 示例跑，同一张带小字的海报分别做两步和十二步，看看字形、对齐和小装饰会丢多少。作者给的是 Diffusers 主分支示例，ComfyUI 的底模支持不能直接当成这套两步配置的验证。</p>
-<p><strong>入口：</strong><a href="https://huggingface.co/linoyts/Ideogram-4.6-dev-DMD2-2steps">社区权重、对照图和脚本</a></p>
-<p><strong>4. LIVoice-Simul-4B：讲话还没结束，译文已经出声</strong></p>
-<p><strong>进展：</strong>腾讯上线流式语音同传权重，覆盖中、英、日、韩的十个翻译方向。4B 指主理解模块，完整系统约 6.3B。模型卡标注 Apache 2.0，同时注明欧盟地区使用限制；下载需登录并接受访问条款。</p>
-<p><strong>值得试：</strong>用自己录的一句前后转折很强的中文，譬如先给两个日期、最后一句才确认哪个有效。听它多快开口，再看它有没有在信息未说完时提前猜错。官方仓库同时有离线音频和实时服务入口。</p>
-<p><strong>入口：</strong><a href="https://huggingface.co/tencent/LIVoice-Simul-4B">官方模型卡和权重</a> · <a href="https://github.com/Tencent/LIVoice-Simul">官方推理代码</a></p>
-<p><strong>5. Nemotron 3.5 Decision 8B 把选择题直接变成 JSON</strong></p>
-<p><strong>进展：</strong>NVIDIA 放出 BF16 和 NVFP4 两档权重，适用 OpenMDW 1.1。模型读入材料和候选项，用一次前向计算给出选项或分数，面向工单分类、模型路由等边界清楚的任务。官方给了 vLLM 和 SGLang 入口，NVFP4 的原生路径面向 Blackwell。</p>
-<p><strong>值得试：</strong>拿二三十条已人工归类的工单做小测，加入几条本来就拿不准的。除了准确率，再看低置信样本能否被稳定挑出来交给人或大模型。</p>
-<p><strong>入口：</strong><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16">BF16 权重和条款</a> · <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4">NVFP4 权重和部署说明</a></p>
-<p><strong>6. ArcheOne-3D：一句指令，从照片里找出物体的三维框</strong></p>
-<p><strong>进展：</strong>作者公布推理代码、模型下载入口和评测数据。模型读单张图和自然语言，返回相机坐标系下的三维位置、尺寸和朝向，也能接深度输入。代码采用 Apache 2.0，权重适用条款以模型库为准。</p>
-<p><strong>值得试：</strong>用一张有两把类似椅子的房间照，指定靠窗的那一把。对照有无深度图的输出，重点看模型选没选对、被遮住的椅腿会让尺寸偏多少。官方仓库有图像推理示例。</p>
-<p><strong>入口：</strong><a href="https://github.com/ArcheOne-AI/ArcheOne-3D">官方代码、权重链接与示例</a> · <a href="https://arxiv.org/abs/2612.19038">研究论文</a></p>
-<p><strong>7. Lyria 4 把歌曲段落和分轨打开给你改</strong></p>
-<p><strong>进展：</strong>Google 推出托管音乐模型，先做带时间标记的编排，再生成最长五分钟的 48 kHz 音频。Flow Music 可以改指定段落或替换分轨；AI Studio 和 API 也开始提供部分功能，API 目前只支持上传器乐，不接受带人声的输入。没有公开权重。</p>
-<p><strong>值得试：</strong>拿自己弹的短旋律做一段曲子，再只改第二段的鼓，听相邻段落是否真能接住、主旋律被不被带跑。这比从头听一首新生成的歌更能看出编辑价值。</p>
-<p><strong>入口：</strong><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">官方功能、入口和限制</a> · <a href="https://deepmind.google/models/model-cards/lyria-4/">模型卡</a></p>
-<p><strong>8. Sakana Code 把编码助手的核心和 CLI 开源了</strong></p>
-<p><strong>进展：</strong>Sakana AI 公布 Apache 2.0 的 Rust 核心、CLI 和插件 SDK。桌面版面向 macOS，CLI 支持 macOS 和 Linux；默认的 Fugu Max v2 是托管 API，源码开放的是工具本身。</p>
-<p><strong>值得试：</strong>拿一个小项目试修一处界面文案或布局，先看它给出的差异，再对照执行后的文件。想研究编码助手怎么管理上下文，仓库允许从指令模板和插件接口看起。</p>
-<p><strong>入口：</strong><a href="https://github.com/SakanaAI/SakanaCode">官方源码和 CLI</a> · <a href="https://sakana.ai/sakana-code-release/">官方发布说明</a></p>]]></description>
 </item>
 </channel>
 </rss>
