@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-25</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 02:14:45 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 普通摄像头也能实现捏合点击和隔空拖拽</strong></p>
+<p>AirCursor 是一个 Windows 手势鼠标项目，把摄像头画面里的拇指、食指中点映射到屏幕光标，捏合后松开就是点击，持续捏合约 650 毫秒再移动可以拖拽。项目公开了 MIT 许可的核心与 Python 演示，画面在本机处理；跟踪丢失时自动松开鼠标键。真正值得试的是手放在桌边或扶手上时，它能不能保持光标稳定。</p>
+<p>入口：<a href="https://github.com/FarzamFattahi/aircursor">项目与使用演示</a></p>
+<p><strong>2. 影石做了一张厚度仅 5.25 毫米的电子照片</strong></p>
+<p>12 月推出的 Insta360 Toast 采用 3.7 英寸六色电子墨水屏，720×480 分辨率、约 43 克，支持远程换照片。400mAh 电池的官方测试续航约 195 天，条件是每天刷新一次、每两周传一次照片。它的意义在于可以像纸质照片一样常年摆着，观看时不用唤醒任何屏幕。</p>
+<p>入口：<a href="https://onlinemanual.insta360.com/toast/en-us/specs/specs">官方规格</a></p>
+<p><strong>3. 从报刊漫画到数字插画，沿着一百年的原稿看</strong></p>
+<p>《中国漫画百年回眸巡展》正在上海刘海粟美术馆展出，至 2027 年 1 月 10 日。300 件作品和历史文献串联早期报刊、连环漫画、动画和当代跨媒介创作。看点是同一种视觉叙事怎样随着印刷技术、传播载体和社会环境变化，逐渐形成不同的线条、造型和构图语言。</p>
+<p>入口：<a href="https://whlyj.sh.gov.cn/wbzx/20261124/d15429cdb77449bf838b475de4e84061.html">展览与地址</a></p>
+<p><strong>4. 《天外世界 2》第一部剧情扩展，角色加点也终于能随时改</strong></p>
+<p>12 月 2 日上线的 Side Effects Guaranteed 从一艘废弃飞船的求救信号展开，带来新的地点、人物和围绕犯罪组织权力交接的剧情。同期免费更新允许随时重置角色能力，并可在自定义游戏中修改升级获得的技能点数。想重新试一套完全不同的角色构筑，第二次探索会方便许多。</p>
+<p>入口：<a href="https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2">开发者介绍</a></p>
+<p><strong>5. 用 3D 打印和 15 个舵机做一只会走路的机器鸭</strong></p>
+<p>XGO-Duck 的制作者在 12 月公开了 Arduino Uno Q 版本的完整制作项目。Linux 端运行动作策略，STM32 负责传感器与舵机通信，网页用于配置和校准。比看一段机器人走路的视频更有意思的是，资料把机械结构、装配和强化学习仿真连接了起来，可以跟着读懂它怎样学会保持平衡。</p>
+<p>入口：<a href="https://makezine.com/projects/cyber-duck-build-the-xgo-duck-robot-a-diy-microduck/">制作者教程与资料</a></p>
+<p><strong>6. 网页里的纸张从十几个滚筒之间穿过，还能随鼠标变形</strong></p>
+<p>Clipo 团队在 12 月 23 日公开首页制作过程：在 Blender 中用 Geometry Nodes 设计纸片和丝带的几何逻辑，再把参数写成 JSON，在 Three.js 中实时重建，而非导出一整段预制动画。文章还能看到滚筒位置的在线编辑器以及多个场景共用一个画布的性能取舍。</p>
+<p>入口：<a href="https://tympanus.net/codrops/2026/12/23/clipo/">制作过程与现场演示</a></p>
+<p><strong>7. 折叠屏的转轴为什么需要一排不同比例的齿轮</strong></p>
+<p>iFixit 今年 10 月拆解了 iPhone Duo，展示弹簧、转轴齿轮与两块可电控脱胶的电池。尤其值得看他们根据拆解、专利及 CT 扫描建立的三维转轴模型：不同关节的转动如何改变屏幕弯曲形状，以及应力会在什么位置集中。</p>
+<p>入口：<a href="https://www.ifixit.com/News/119895/iphone-duo-teardown">拆解照片及分析</a></p>
+<p><strong>8. 把新发现的近五万颗小行星放回太阳系</strong></p>
+<p>鲁宾天文台公布了截至 12 月 8 日的小行星和彗星发现可视化，近五万个新发现的小行星被标在太阳系空间里。视频可以观察它们如何分布在不同区域，还有适合天文馆半球投影的版本。平时只看到小行星带的一圈示意图，这次可以欣赏观测数据的实际密度和分布。</p>
+<p>入口：<a href="https://rubinobservatory.org/gallery/collections/news-videos/noirlab2631a">天文台可视化视频</a></p>
+<p><strong>9. 把手机里那些只用过一次的截图集中清出来</strong></p>
+<p>Tidium 12 月更新了截图分类，可把验证码、订单、付款、聊天、地图等分别归组，并按体积整理大视频。照片分析按开发者说明在设备本地完成，删除前可确认；免费版有分析时间范围及每日删除数量限制。对于混在几万张照片里的临时截图，这种按内容检索比只看相册时间线省事。</p>
+<p>入口：<a href="https://apps.apple.com/sg/app/tidium-photo-file-organiser/id6788663430">App Store 版本记录</a></p>
+<p><strong>10. 近千块退役交通标牌，在海滩拼成一幅《神奈川冲浪里》</strong></p>
+<p>意大利艺术家 Maurizio Sergiusti 的 Urban Pixel: The Last Wave 用真实旧路牌保留原有的色彩、反光层、锈蚀和刮痕，作为巨幅图像的组成像素。作品在今年获得 designboom 读者艺术奖。值得看航拍和近景的反差：远看是海浪，低头则是城市里一块块废弃物的物质历史。</p>
+<p>入口：<a href="https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/">作品照片</a></p>
+<p><strong>11. 把多个游戏平台的库、存档和截图收进一个客户端</strong></p>
+<p>efxlve Launcher 在 12 月 21 日发布新版，能汇集 Steam、Epic、GOG、EA 等平台游戏，近期还扩展了 Rockstar 支持。与普通聚合启动器不同，它还提供独立存档备份和分卷安装文件归档工具，能把大游戏拆成适合 FAT32 或光盘容量的备份卷；原商店的所有权和验证机制仍需保留。</p>
+<p>入口：<a href="https://github.com/efxlve/efxlve_launcher/releases">开源项目与版本记录</a></p>
+<p><strong>12. 让一个动作技能同时决定战斗和地图探索</strong></p>
+<p>《Queen’s Domain》的两人开发团队在 12 月分享了关卡设计。游戏从一把可在空中冲刺的剑开始，之后玩家会逐渐发现它与不同能力组合起来能到达意外的地点。这篇访谈尤其值得看他们如何把移动、战斗和隐藏路线揉进几十小时的探索体验，减少单纯依靠任务提示引导的设计。</p>
+<p>入口：<a href="https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/">关卡设计访谈</a></p>
+<p><strong>13. 录网页动效不用再担心显卡卡顿时掉帧</strong></p>
+<p>14islands 的 ScrollCapture 为 Mac 制作，12 月开放使用。它把滚动过程按帧生成视频，还可保存指针动作、点击与时间线，支持有复杂 WebGL 场景的网站。录制作品集页面或者展示交互动画时，可以把滚动节奏调好再导出；免费版视频带水印。</p>
+<p>入口：<a href="https://tympanus.net/codrops/discover/scrollcapture/">工具演示</a></p>
+<p><strong>14. 这盏蘑菇形状的灯，有一部分真的是长出来的</strong></p>
+<p>设计师 Justin Wan 的 GOURDO 把菌丝体与丝瓜络纤维结合，让菌丝在纤维中形成支撑结构，再利用丝瓜络较疏松的外层过滤灯光。项目于今年公开，并获 12 月 designboom 读者设计奖。灯罩上那些大小不一的孔洞本身就是材料结构，比塑料模仿自然纹理更值得近看。</p>
+<p>入口：<a href="https://www.designboom.com/design/mushroom-lamp-mycelium-luffa-composite-biomaterial-lighting-design-gourdo/">材料与成品照片</a></p>
+<p><strong>15. 《无限大》把上海与杭州的城市景观拼成一座开放世界</strong></p>
+<p>12 月新公开的单人玩法预告里，Ananta（《无限大》）展示了受东方明珠、外滩、武康路、西湖和龙井等景观启发的崇霄市，以及不同角色的城市任务。值得关注的是现代城市给移动和任务系统提供了怎样的路线设计。PS5 版计划 2027 年 1 月 15 日推出。</p>
+<p>入口：<a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed">官方玩法预告</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-24</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-24</guid>
 <pubDate>Thu, 24 Dec 2026 02:09:03 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 香港电影资料馆把胶片库和修片设备搬进了展厅</strong></p>
 <p>25 周年《寻宝故事》展把海外征集现场和胶片库通道做成实景，还展出修复人员用过的设备，配入口述访谈。与经典片段相比，更值得留意的是一卷胶片从被找回到能够重新放映，中间要过哪些工序。展至 2027 年 5 月 9 日。</p>
 <p>入口：<a href="https://www.filmarchive.gov.hk/en/web/hkfa/2026/25a-fa-exhib/pe-event-2026-25a-fa-exhib.html">香港电影资料馆展览页</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-18</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 02:43:28 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 快充满的时候，这个 USB-C 转接头会自己拔掉</strong></p>
-<p>日本 AREA 的 MANTAN DETACHABLE PRO 支持最高 140 W USB PD，新增电压、电流和功率显示。设备接近充满时，转接头会把插头从接口里顶出来。发布页最值得看的是那段动作演示：为了解决一个软件也能处理的问题，它真的做了一套机械结构。</p>
-<p>入口：<a href="https://www.value-press.com/pressrelease/384638">AREA 发布公告</a></p>
-<p><strong>2. 在网页上选中一句话，字底下会冒火</strong></p>
-<p>HyperSelect 用 WebGL 替换普通的纯色选区，主页可直接试火焰、冰和电弧。用鼠标划过两行，再滚动页面，特效还会贴着选中的字走，复制仍沿用浏览器原来的选区。</p>
-<p>入口：<a href="https://alixsep.github.io/hyperselect/">作者演示</a></p>
-<p><strong>3. 浦东美术馆有一场可以躺着听的展</strong></p>
-<p>迪米特里·德·佩罗的《声音剧场》今天在浦东美术馆开幕，展至 2027 年 2 月 14 日。展览用光影、装置和游走的声音代替固定舞台；同一段声音，站着听和把身体贴近地面，感受会不一样。</p>
-<p>入口：<a href="https://whlyj.sh.gov.cn/gqfc/20261029/0ba333265e524e66a1784116e517f1ec.html">浦东美术馆展览介绍</a></p>
-<p><strong>4. Inkscape 能把多张 SVG 放进同一个窗口了</strong></p>
-<p>12 月放出的 1.5 Alpha 把不同文档做成标签页，还加了选区统一换色和沿路径直接放文字。拿一套图标副本试一下换色：同一颜色散在几个对象上时，这个入口比逐个进填充面板省事。</p>
-<p>入口：<a href="https://lists.inkscape.org/hyperkitty/list/inkscape-docs%40lists.inkscape.org/thread/U6VE6DIE7EMIGPUWMST6PYZW6COZJXMS/">Inkscape 开发团队说明</a></p>
-<p><strong>5. 把小方块斜过来，里面的水跟着晃</strong></p>
-<p>创客的 ELEMENT 方块用加速度计判断重力方向，让虚拟水随倾斜和摇晃起浪，还加了水声和火焰噼啪声。视频里尤其值得看的是猛转手腕后突然停住，画面和声音怎么一起让人觉得里面真有东西。</p>
-<p>入口：<a href="https://www.instructables.com/ELEMENT-the-Interactive-Universe-Cube/">作者制作记录</a></p>
-<p><strong>6. 《地平线 6》预告冲绳扩展，路面还能奏出旋律</strong></p>
-<p>Xbox 公布《Racers Paradise》将于 2027 年 1 月 21 日推出，加入冲绳新地图、新赛道和落后即淘汰的比赛。比车型名单有意思的是预告里的旋律公路：车沿着路开，路面本身会发出一段曲调。</p>
-<p>入口：<a href="https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/">Xbox 官方预告</a></p>
-<p><strong>7. 同一个地点，可以听到原声和一首用它改编的曲子</strong></p>
-<p>Cities and Memory 更新了全球声音地图，靠近的录音点会聚在一起，放大地图再分开，也能按作者或项目筛选。随手挑一个地点，先听现场录音，再听创作者怎样拿同一段环境声做成另一首作品。</p>
-<p>入口：<a href="https://citiesandmemory.com/sound-map/">声音地图</a></p>
-<p><strong>8. 大上把手机投屏器做成了一块 6.13 英寸彩墨屏</strong></p>
-<p>DASUNG Link2C 可以映出手机画面，也能从墨水屏端反控，设备本身还能读 EPUB 和 TXT。它值得看的是两种用法怎么衔接：平时拿它当手机的第二块屏，出门只看书时，可以不一直开着投屏。海外入口是众筹项目。</p>
-<p>入口：<a href="https://www.indiegogo.com/en/projects/dasung/worlds-first-613-inch-color-e-ink-wireless-secondary-monitor-for-phones/updates">DASUNG 众筹项目页</a></p>
-<p><strong>9. 同一台苹果家居屏，上半截靠胶，下半截靠螺丝</strong></p>
-<p>iFixit 拆开 HomeView 时，屏幕和上部扬声器都遇到难松开的胶；到底座，电源板反倒拆几颗螺丝就能取出。把拆解图上下对照着看，同一件产品的可维修性差在哪儿，一眼就能看出来。</p>
-<p>入口：<a href="https://www.ifixit.com/News/120317/homeview-teardown-a-surprising-step-backward">iFixit 原始拆解</a></p>
-<p><strong>10. 把椰枣核磨碎，做成像水磨石的砖</strong></p>
-<p>Datecrete 在 2026 首尔设计奖获特别奖，工作室拿废弃椰枣核做不含水泥和树脂的材料，用在砖、器物和建筑表面。近照能看到颗粒怎么留在基底里，比光看材料理念更有意思。</p>
-<p>入口：<a href="https://datecrete.com/">Datecrete 工作室</a></p>
-<p><strong>11. NASA 把太阳系做成了 32:9 的超宽画面</strong></p>
-<p>这段为展厅宽屏制作的可视化从地球附近一路扫到外行星，并用 NASA/JPL 的星历数据画出轨道。网页可下超宽版视频和静帧，想在宽屏上完整看一遍，选 3840×1080 的原始 MP4。</p>
-<p>入口：<a href="https://science.nasa.gov/svs/solar-system-eic-display/">NASA 可视化工作室</a></p>
-<p><strong>12. Safari 的标签页可以排到浏览器侧边</strong></p>
-<p>苹果 27.3 给 Mac、iPad 和 iPhone Duo 的 Safari 加了竖排标签，还能对没有深色主题的网页启用自适应深色模式。开十来篇长标题文章时，试试侧栏：标题不用挤成几个字，正文上方也不会再被标签横着占满。</p>
-<p>入口：<a href="https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/">苹果更新说明</a></p>
-<p><strong>13. Mac 静音，触控板却能开口说话</strong></p>
-<p>nospeaker 用 Force Touch 触控板里负责模拟点击的触觉马达振动玻璃，让它发出能听到的声音。先听作者录的演示，比装来当播放器更有意思：它把本来只给手指的反馈变成了空气里的声音。</p>
-<p>入口：<a href="https://github.com/os6/nospeaker">作者代码与演示</a></p>
-<p><strong>14. 《燕云十六声》的江南，第一站从水上进杭州</strong></p>
-<p>官方公布江南扩展将于 12 月 25 日开放首站杭州，并请叶锦添参与视觉设计。预告里可以留意河道旁的码头、桥和屋顶：同一条街，从船上和屋顶经过会是两条路线。</p>
-<p>入口：<a href="https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/">PlayStation 官方预览</a></p>
-<p><strong>15. 这个 VR 展里，上一位观众留下的痕迹还没散</strong></p>
-<p>何子彦的《P for Propositions》在新加坡 Padimai 开展，展至 2027 年 3 月 17 日。虚拟空间随访客移动和相遇而变，留下的痕迹会渐渐消退，却能影响下一位看到什么；这是现场体验，网页可看介绍。</p>
-<p>入口：<a href="https://padimai.net/announcements/p-for-propositions">Padimai 展览公告</a></p>]]></description>
 </item>
 </channel>
 </rss>
