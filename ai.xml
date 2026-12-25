@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-25</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 01:15:24 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 混元 Hy4.1 flash 开放权重，220B 总参数、约 12B 激活</strong></p>
+<p>更新：腾讯 24 日放出 Hy4.1 flash 及 INT4 版本，原生输入文字和图片，输出文字，最长 1M 上下文。它把部分语言规律放进 Engram 嵌入表，并采用混合稀疏注意力、MoE 与内置推测解码器，重点提升日常办公、网页开发和电脑操作。官方支持 vLLM、SGLang 和 Transformers，权重使用 Tencent Hy License；仍是服务器级模型，激活参数少不意味着只需载入 12B 权重。</p>
+<p>怎么试：通过现成推理服务，让它依据网页截图和现有代码实现一个带状态切换的交互组件，重点对照交互正确性、截图还原度与实际输入输出成本。</p>
+<p>来源：<a href="https://huggingface.co/tencent/Hy4.1-flash">官方模型卡</a> · <a href="https://huggingface.co/tencent/Hy4.1-flash-INT4">INT4 权重与部署</a></p>
+<p><strong>2. Neutrino-2：26.4B 推理模型压缩到 4.8 GB 下载体积</strong></p>
+<p>更新：Fermion Research 将 Inkling-2-Mini 转为自有低比特格式，发布 Neutrino-2。作者在九项基准上报告平均得分从原版 88.01% 降至 86.97%；GPQA-Diamond 单项则从 85.61% 降至 78.79%。NVIDIA 版权重约 4.80 GB，模型卡称 8 GB 显存配合压缩 KV 缓存可跑 32K 上下文，16 GB 可跑 131K；支持 Windows、Linux、Apple Silicon。模型许可为 Fermion Community License 1.1，小型商业组织需注册且有营收、融资上限；CLI 与 Collider 为 Apache 2.0，缓存核心暂为编译后的闭源二进制。</p>
+<p>怎么试：安装官方 fermion-research 运行时，启动本地 OpenAI 兼容服务，用相同的一段代码重构任务，对比高精度原模型和这个超低比特版本在长上下文中的稳定性。它采用自己的权重格式，不是普通 GGUF。</p>
+<p>来源：<a href="https://huggingface.co/FermionResearch/Neutrino-2">权重、限制及实测</a> · <a href="https://www.fermionresearch.com/research/neutrino-2">发布说明</a></p>
+<p><strong>3. iris-360：从普通照片或描述生成 3K 球面全景</strong></p>
+<p>更新：Speridlabs 开放 9B 的 iris-360 权重，基于 FLUX.2 klein 9B 微调，输出 3200 × 1600 等距柱状全景图，支持文字或最多四张参考照片。Dev 50 步，Fast 8 步；作者报告 INT8 版本可在 16 GB 显卡运行（该档最多三张参考图），默认加载压缩权重。代码和权重采用 Iris 360 DEV Noncommercial Open Weights License，并受底模许可约束；收费或客户项目需先获许可。Pro 编辑与修复功能仅在厂商平台开放。</p>
+<p>怎么试：用同一房间两到三张不同方向的照片，生成可在 VR 查看器中转头观看的全景。检查全景左右接缝、天花板和地面的拉伸、家具空间位置，比只看一张普通透视图更能看出模型的空间一致性。</p>
+<p>来源：<a href="https://huggingface.co/speridlabs/iris-360">模型卡与权重</a> · <a href="https://github.com/speridlabs/iris-360">本地推理入口</a></p>
+<p><strong>4. MOSS-Image Acceleration Suite 2.2：17 次前向计算加速本地出图</strong></p>
+<p>更新：社区作者发布 MOSS-Image 的新 ComfyUI 工作流，包含 17 次 DiT 前向计算配合 Guide LoRA，以及不用额外权重的 17、20、24 次等档。作者在 RTX 5080、INT8、约 1–1.4 MP 条件下，测得纯采样节点 17 次约 2.9 秒、24 次约 4.0 秒，原 50 步约 16.4 秒；时间不包含文本编码和 VAE。工具页面标注 Apache 2.0，底模亦为 Apache 2.0，另加 LoRA 须遵守各自许可。是社区加速方案，非模型官方速度保证。</p>
+<p>怎么试：直接导入发布页的 Canvas JSON，在相同提示词、种子和分辨率下，比较 17 次加 Guide LoRA、24 次无 LoRA 及原版 50 步。重点看细小几何纹理与材质是否被抹平，再决定哪档适合批量出草稿。</p>
+<p>来源：<a href="https://huggingface.co/kefallrain/comfyui-moss-accel">社区工作流与测速</a> · <a href="https://github.com/lepetitprince716-prog/comfyui-moss-accel">节点代码</a> · <a href="https://github.com/Comfy-Org/docs/blob/main/tutorials/image/moss-image/moss-image.mdx">ComfyUI 原生模型教程</a></p>
+<p><strong>5. Meta CoWTracker2：指定视频中任意像素，沿时间双向追踪</strong></p>
+<p>更新：Meta 开放 CoWTracker2 权重及代码，用于定位视频中多个选定点在各帧的亚像素轨迹，并处理遮挡。可以从视频中间某一帧向前和向后追踪。权重为约 3.9 GB 的 FP32 safetensors；官方模型卡给出 100 帧视频约 20 GB GPU 显存用量，需 CUDA，具体还受输入影响。FAIR Noncommercial Research License，仅适用于该许可允许的研究用途。</p>
+<p>怎么试：在自己的短视频上选择一个运动物体的几个边缘点，特意包含遮挡后重新出现的片段，观察轨迹是否回到物体原本的位置。输出可为稳定贴图、运动分析或实验性视频遮罩跟踪提供参考。</p>
+<p>来源：<a href="https://huggingface.co/facebook/cowtracker2">模型权重及显存说明</a> · <a href="https://github.com/facebookresearch/cowtracker2">推理代码</a></p>
+<p><strong>6. Memor：把多视角照片编码成可反复检索的空间记忆</strong></p>
+<p>更新：Meta 与卡内基梅隆大学发布 Memor 研究代码及模型，论文的 6B 主干可以把连续或离散视角编码为共享的场景记忆，不同解码器分别用于三维几何、相机姿态、点追踪、新视角及语言定位。官方提供 Python 推理、PLY 点云和 COLMAP 导出工具，支持多种设备后端及 8-bit 量化配置。权重需在 Hugging Face 按要求申请访问，模型和当前代码采用 FAIR 非商业研究许可；代码计划 2027 年一季度改为 MIT，权重仍受研究许可约束。消费卡的实际显存尚待核对。</p>
+<p>怎么试：先看项目的交互重建示例，把同一场景的照片分不同批次加入，再观察批次之间的相机定位和点云是否错位。对室内小场景可先降低照片数量，使用官方 geometry 或 COLMAP 导出，而不是把点云直接当成已经完成拓扑的模型。</p>
+<p>来源：<a href="https://facebookresearch.github.io/memor/">项目演示</a> · <a href="https://github.com/facebookresearch/memor">代码及导出工具</a> · <a href="https://huggingface.co/facebook/memor">权重入口</a></p>
+<p><strong>7. 网易有道 Confucius4-T3PO：可以边听边译的本地中英模型</strong></p>
+<p>更新：新论文介绍基于 Qwen2.5-14B-Instruct 的流式同传模型。每次收到新词会决定继续等待还是输出已确定的译文，已提交片段不会回改。论文中英文到中文的高质量档平均约 4.50 个源词一段，低延迟档约 2.82 个词，质量有所下降。已有官方 Apache 2.0 权重和 GGUF（Q5_K_M 10.5 GB、Q6_K 12.1 GB 为下载体积），可用 Transformers 或 llama.cpp；语音输入需另外连接流式 ASR，模型本身是文本到文本。</p>
+<p>怎么试：用英文访谈的实时转写，接入官方流式翻译程序并切换延迟档，看译文在长句、倒装和专业术语时需要等多久才能确定。中文到英文也可用同一套流程。</p>
+<p>来源：<a href="https://github.com/netease-youdao/Confucius4-T3PO">代码和流式协议</a> · <a href="https://huggingface.co/netease-youdao/Confucius4-T3PO-GGUF">GGUF 权重</a> · <a href="https://arxiv.org/abs/2612.36232">论文</a></p>
+<p><strong>8. WebsiteBench：AI 能否靠浏览器探索还原完整网站？</strong></p>
+<p>更新：新基准提供 70 个全栈网站、约 4.7 万个测试，覆盖页面响应、视觉、交互流程及重启后数据保存。八个前沿模型整体通过率为 7.3%–26.1%；榜首 Claude Opus 5.5 在单独页面响应测项通过 71.2%，在多步交互流程中只有 21.8%。论文发现，智能体往往没有探索完状态变化就开始实现。代码、任务定义及验证器为 Apache 2.0，第三方参考内容限非商业研究。</p>
+<p>怎么试：从项目看测试案例和公开榜单。让编码助手修改自己的网页时，除了给目标截图，还准备一段操作录屏或明确列出点击、筛选、关闭、刷新后的状态；分别检查截图相似度和真实交互结果，能更快定位问题发生在理解需求还是实现阶段。</p>
+<p>来源：<a href="https://website-bench.com/">项目与榜单</a> · <a href="https://github.com/TIGER-AI-Lab/WebsiteBench">测试代码</a> · <a href="https://arxiv.org/abs/2612.39766">论文</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-24</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-24</guid>
 <pubDate>Thu, 24 Dec 2026 01:40:45 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p>进展：Google 18 日发布 Gemini Helium，主打高频、多步骤任务的速度和成本，面向 Gemini API、AI Studio、Antigravity 及 Gemini 应用逐步开放。</p>
 <p>值得试：拿几十张不同布局的截图，要求输出相同字段。对比整批耗时、漏字段和重跑次数，比单测首字出来多快更接近实际使用。</p>
 <p>入口：Google 提供 AI Studio 和 API 入口；没有开放权重。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">官方来源</a> · <a href="https://deepmind.google/models/model-cards/gemini-helium/">模型或文档</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-18</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 01:45:20 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 混元图像 3.5 正式版：同一套素材可以一起出透明底</strong></p>
-<p>进展：腾讯混元发布 Hy Image 3.5 正式版。支持组图生成、带透明通道的输出，以及用点选位置指向局部编辑。</p>
-<p>值得试：用同一张参考图出四个物件，再只改其中一个的配色。把 PNG 放到深色和浅色背景上，接缝、半透明边和投影最容易看出是不是能直接交付。</p>
-<p>入口：腾讯云 TokenHub 的模型页面提供调用入口；未见可下载权重。 <a href="https://cloud.tencent.com/tokenhub/hy-image-v3.5">腾讯云模型页</a> · <a href="https://hunyuan.tencent.com/blog">腾讯混元发布列表</a></p>
-<p><strong>2. dflow_2b 1.1：独立生图模型换用 Apache 2.0 权重许可</strong></p>
-<p>进展：作者更新了 2B 文生图模型。1.1 模型卡将权重及推理包列为 Apache 2.0，ComfyUI 自定义节点为 GPL-3.0，Gemma 文本编码器和解码器遵循各自条款。</p>
-<p>值得试：模型既吃普通描述，也支持 JSON 布局。同一份海报构图，分别用两种输入出图，看看哪种更能稳住标题和主体的位置。</p>
-<p>入口：作者提供 ComfyUI 自定义节点和示例工作流。模型卡的 Python 路径给出约 9 GB 空闲显存、支持 BF16 的 NVIDIA GPU，或至少 16 GB 内存的 Apple Silicon；这两项是作者给出的运行条件。 <a href="https://huggingface.co/data-archetype/dflow_2b">模型卡及下载</a> · <a href="https://huggingface.co/data-archetype/dflow_2b/commits/main">1.1 提交记录</a></p>
-<p><strong>3. Mistral 5 Nano 和 Flash 开放预览权重</strong></p>
-<p>进展：Mistral 和 NVIDIA 合作训练两款 MoE：Nano 总参数 95.2B、每 token 激活 6.7B；Flash 为 422.1B、激活 24.1B。两款文档均标注 100 万 token 上下文。</p>
-<p>值得试：用同一个小项目让两款模型各做一次跨文件修改，直接比改动是否命中需求、有没有破坏原交互。Nano 每步激活的参数虽少，部署仍要考虑完整专家权重的存放。</p>
-<p>入口：发布页链接官方权重及 API。使用 Mistral Ecosystem Open-Weight 5 许可，由 MIT 修改而来，商业部署先看实际条款。 <a href="https://mistral.ai/news/mistral-5/">Mistral 发布说明</a> · <a href="https://docs.mistral.ai/models/mistral-5-nano">Nano 文档</a> · <a href="https://docs.mistral.ai/models/mistral-5-flash">Flash 文档</a></p>
-<p><strong>4. Muse Video 2：拿现有片段改画面，也能改声音</strong></p>
-<p>进展：Meta 同时推出 Muse Video 2 和 Muse Image 2。视频模型可用图像、视频或音频作参考，官方展示单次生成最长 30 秒，并展示对已有片段的镜头运动、外观和声音进行编辑。</p>
-<p>值得试：找一段带对白的移动镜头，只让模型换一个道具。看人物口型、运镜和对白有没有被一起改掉，比从零生成更能测出它是否适合返工。</p>
-<p>入口：Meta 提供 Muse 与开发者 API 入口，未公布下载权重；产品页上有原片和编辑结果可对照。 <a href="https://research.meta.ai/blog/muse-video2-and-image2">Meta 发布页与样片</a></p>
-<p><strong>5. Visual Finisher：从旧图里挑一张，接回 ComfyUI 做后期</strong></p>
-<p>进展：社区扩展 v3.21 能把既有输出读入图库，作者标注最多 2 万张。可以选中一张旧图接回已有后处理流程，并在面板比较处理前后。</p>
-<p>值得试：找一张构图满意但细节发虚的旧图，沿用现有放大流程只重做这张。图库能直接接回工作流，才是它比普通图片浏览器省事的地方。</p>
-<p>入口：从作者 GitHub Releases 下载安装，属于社区扩展，标准版 AGPL-3.0。 <a href="https://github.com/flynbird-cyber/Visual-Finisher">项目与安装说明</a></p>
-<p><strong>6. Seed3D 3.0：同一件模型，可以只细化其中一个零件</strong></p>
-<p>进展：字节 Seed 公布 Seed3D 3.0，可输入 1 至 6 张参考图，选择五档几何细节，支持 4K 或 8K PBR 贴图，并可只细化选定部件的几何。</p>
-<p>值得试：先用同一张正视图配两套背视图，比较背部几何是否真的跟着参考变化。看部件细化样片时，重点留意拆回去后边缘能不能对上。</p>
-<p>入口：官方发布页有多视角、拆件和细化对照。BytePlus API 在官方说明中仍列为计划上线，未见开放权重。 <a href="https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control">ByteDance Seed 发布页</a></p>
-<p><strong>7. NVIDIA Kumo TLP：给几行已标注的样例，让模型判断剩下的行</strong></p>
-<p>进展：NVIDIA 发布 Kumo TLP 的说明和权重。它先用表格模型读样本行，再让 Nemotron 3 Nano 结合列名、说明和样本，为待判断行输出各类别概率。</p>
-<p>值得试：拿一份匿名化的工单表预测是否需要返工。先只给列名，再加每列的业务含义，对比同一批验证行，看看文字背景有没有带来实际增益。</p>
-<p>入口：官方有模型卡和 Python 示例。表格权重用 OpenMDW 1.1，语言模型及 tokenizer 用 NVIDIA Nemotron Open Model License。 <a href="https://docs.nvidia.com/sdgm/structured-data-models/models/tlp">NVIDIA 文档</a> · <a href="https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor">模型卡</a></p>
-<p><strong>8. OpenEmbed：按画面描述找图片，也能找扫描文档页</strong></p>
-<p>进展：OpenEmbed 提供 0.8B、2B、4B 和 9B 权重，将文字、图片和扫描页映射到同一套检索向量。团队也公开了后训练数据、训练代码及缓存的教师向量。</p>
-<p>值得试：用一句描述找出参考图库里相似的画面，再试一句只在图表里有答案的问题，看看能否把正确的扫描页排到前面。这是用来找素材的模型，找出的页可以交给别的模型读。</p>
-<p>入口：从作者 2B 模型卡可下载权重，卡上标注 CC BY-NC 4.0，并给出 Transformers、Sentence Transformers 与 vLLM 示例。 <a href="https://huggingface.co/UCSC-VLAA/OpenEmbed-2B">OpenEmbed-2B 模型卡</a> · <a href="https://arxiv.org/abs/2612.02432">论文</a></p>]]></description>
 </item>
 </channel>
 </rss>
