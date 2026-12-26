@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-26</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 01:50:13 GMT</pubDate>
+<description><![CDATA[<p><strong>1. PixRenderer：把灰模、线稿或深度视频实时渲染成成片</strong></p>
+<p>更新：新论文与代码于 24–25 日公开。这个基于 Wan2.2-TI2V-5B 的生成式渲染模型在推理阶段去掉 VAE，直接把网络特征解码成像素，每 12 帧进行四步生成。作者对照相同 5B 模型的 3D VAE 方案，报告流式速度提升至 2.1 倍、峰值显存下降 46%。官方提供 Python 和 ComfyUI 入口，流式版要求 24GB CUDA 显存、离线版 32GB；下载约 10GB 权重加 11GB 文本编码器。代码及权重 Apache 2.0。论文双卡 25.65 FPS 的引擎尚未随本次发布。</p>
+<p>怎么试：用一段没有材质的游戏引擎灰模视频作为参考，再指定最终画风和首帧图像，调节结构遵从强度。重点看物体轮廓、人物比例及转身后背面是否保持一致。</p>
+<p>来源：<a href="https://github.com/Enderfga/PixRenderer">官方代码、ComfyUI及运行要求</a> · <a href="https://huggingface.co/Enderfga/PixRenderer">作者权重入口</a></p>
+<p><strong>2. 灵犀 Ling-3.3-flash：560B 多模态模型开放 MIT 权重</strong></p>
+<p>更新：蚂蚁 inclusionAI 发布 Ling-3.3-flash，560B 总参数、25B 激活，支持图片、视频和文本输入，最大 1M 上下文。模型卡报告 Artificial Analysis Intelligence Index v5.1.1 得分 41，上一代同规模为 30。FP8 权重和辅助推测解码模型 DSpark 已开放，MIT 许可。SGLang 官方部署指南给出 4×GB300 及 8×H200/B200 等配置，属于服务器级模型。</p>
+<p>怎么试：通过托管推理或自建服务器，把长视频截图与文本设计需求一起交给模型，观察它是否能跨不同画面找出设计变更并给出可执行的修改方案。</p>
+<p>来源：<a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">模型卡与部署</a> · <a href="https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark">DSpark 权重</a></p>
+<p><strong>3. LLaVA-OneVision-2.5：让小型视觉语言模型连续看每秒 30 帧</strong></p>
+<p>更新：12 月下旬论文和 4B、9B Instruct 权重公开，采用视频编码思路，只为具有实际变化的画面增加视觉信息，支持同一套权重处理离线图片、视频和流式画面。论文在指定基准上报告视觉 token 减少 2.3–24.1 倍；允许模型持续读画面的推理机制使 1 FPS 输入下的峰值帧延迟由 25.2 秒降至 187 毫秒。4B 版本含视觉编码器实际约 5.25B 参数，BF16 权重约 9.9GB。Apache 2.0，提供 Transformers 与 onevision-streaming/vLLM 入口；具体本地速度和显存随视频分辨率、长度而变。</p>
+<p>怎么试：录一段软件操作或者游戏菜单的快速切换，测试模型能否及时指出某个瞬间的状态变化。要同时记录帧延迟和回答正确率，而不只是测试一张截图。</p>
+<p>来源：<a href="https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5">官方项目</a> · <a href="https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct">4B 权重</a></p>
+<p><strong>4. ZONOS3-Small：一套模型同时做语音合成、转写和音频理解</strong></p>
+<p>更新：Zyphra 发布 Apache 2.0 权重的 61B MoE 音频语言模型，每次激活约 3.9B 参数，输入输出覆盖文字、语音和一般音频，模型卡列出超过 100 种语音语言及 195 种翻译语言。支持自然语言指定说话节奏、情绪及输出格式；可用 SGLang、Transformers 和厂商托管接口，原生优化引擎针对 NVIDIA Hopper。61B 总权重仍然较大，厂商建议低功耗本地设备使用 ZONOS3-Mini。</p>
+<p>怎么试：用自录的同一段中英混说语音，分别要求逐字转写、翻译和描述声音环境；再用纯文字要求两种不同语速的旁白，观察停顿位置与吐字是否受控。</p>
+<p>来源：<a href="https://huggingface.co/Zyphra/ZONOS3-Small">权重与推理说明</a> · <a href="https://www.zyphra.com/our-work/zonos3-small">厂商演示</a></p>
+<p><strong>5. Jina Embeddings v5.1 Omni：跨图片、视频、音频和文字的本地搜索模型</strong></p>
+<p>更新：Jina 开放 Nano、Small 两档及多个任务专用权重，能够把四种媒介映射至同一向量空间。Small 完整模型约 2B 参数，有检索、分类、聚类和文本匹配等不同适配版本；官方提供 GGUF、MLX 等导出版本。许可 CC BY-NC 4.0，商业使用需要另行授权。GGUF 多模态端到端推理尚未充分测试，图像和音频需要分别加载对应投影器，建议先试 Transformers 原版。</p>
+<p>怎么试：拿几十张图片、少量短视频及录音建一个本地检索库，尝试用文字搜索素材或用图片找相似视频。对已有 v5-text 检索索引要选择保持对齐的 retrieval 版本，别混用聚类或文本匹配版本。</p>
+<p>来源：<a href="https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small">原始权重</a> · <a href="https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-retrieval-GGUF">GGUF 使用限制</a></p>
+<p><strong>6. ComfyUI 接入 Quiver Arrow 2.5，可一次扩充同风格 SVG 图标</strong></p>
+<p>更新：ComfyUI 0.50.0 发布说明确认新增 Arrow 2.5、Telos 和 Icon Set 合作节点。Arrow 接收描述、参考图及现成 SVG，输出可以继续编辑的矢量图；Telos 更侧重复杂图形结构。Quiver 官方网页也提供图标集合编辑工作区。属于付费云端 Partner Nodes/API，没有可下载的本地模型权重。</p>
+<p>怎么试：输入几枚同系列的原创线性图标，让它补充多个新功能图标，检查最终 SVG 的线宽、圆角、负空间、锚点数量和 16–24px 小尺寸辨识度。用原 SVG 修改比单纯生成一张带透明背景的位图更有价值。</p>
+<p>来源：<a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0">ComfyUI 版本记录</a> · <a href="https://docs.quiver.ai/developers/models/arrow-2-5">官方模型说明</a></p>
+<p><strong>7. From Parts to Sim：生成 3D 物件时把活动关节和物理属性也做出来</strong></p>
+<p>更新：新研究把细分几何部件、刚性连接组、活动关节以及运动范围等编码为一段自回归序列。例如抽屉把手和面板是不同网格，但可以作为一个刚性连接组沿同一轴线运动。作者报告 PartNet-Mobility 测试中，匹配关节的类型准确率 92%，平均轴向误差 3.4°。项目页已有样例和仿真视频，代码按钮暂无可用下载，权重、许可及实际本地配置还未核实。</p>
+<p>怎么试：先看项目中柜门、椅子脚轮和折叠眼镜的运动示例，比较生成的模型是否既能保持几何外形，又能将不同零部件按合理的运动关系分组。对需要交互的道具，比单纯生成静态外壳更加实用。</p>
+<p>来源：<a href="https://yinoqifu00.github.io/parts-to-sim/">项目演示</a> · <a href="https://arxiv.org/abs/2612.39800">论文</a></p>
+<p><strong>8. 3DGameAgentBench：测 Coding Agent 改完新需求后有没有弄坏旧功能</strong></p>
+<p>更新：24 日论文提出多轮编程测试，包含 65 个浏览器 3D 游戏、529 次用户请求、25 种 Agent 配置，并对 1525 个构建版本重放测试。研究发现，在把仍然有效的早期要求一起纳入验收后，原先排名前两位的配置调换了名次。项目提供论文和可玩游戏入口；它是评测方法，不是生成模型，未核实全套代码与数据许可。</p>
+<p>怎么试：试用项目页的游戏竞技场，并借用其验收逻辑：一次让编程助手修改游戏的移动、UI 和规则，每轮保留之前仍有效的检查，同时移除已被明确撤销的旧要求，记录哪个版本首次出现退化。</p>
+<p>来源：<a href="https://huggingface.co/papers/2612.41291">论文与项目入口</a> · <a href="https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/">可玩竞技场</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-25</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-25</guid>
 <pubDate>Fri, 25 Dec 2026 01:15:24 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p>实质进展：Cohere 近期开放 Transcribe 2 与 450M 参数的 Nano 版，均为 Apache 2.0；提供逐词时间戳，API 支持逐字稿和清理口头语两种模式。官方列有本地推理及听写应用入口，支持情况随应用版本变化。</p>
 <p>值得试：同一段带口头语、停顿和专名的录音，分别出原样转写与清理稿。保留时间戳的逐字稿方便回剪，清理稿适合直接整理成笔记。</p>
 <p>入口：<a href="https://cohere.com/blog/transcribe-2">Cohere 模型说明</a> · <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano">官方 Nano 权重</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-19</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 01:37:27 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Dust：生成 3D 模型时，把可改的建模代码也留下</strong></p>
-<p>进展：Sandflow 放出 Dust 2B、4B、9B。模型根据图片或文字输出 Sand3D 程序，作者的 ComfyUI 节点可以执行它并生成 GLB。</p>
-<p>值得试：用一张茶壶或台灯照片生成模型，再改代码里的一个尺寸。比起看首张渲染像不像，更值得看改了一个零件会不会牵连其它部分。</p>
-<p>入口：官网下载链接指向 2B/4B/9B 开放权重，许可为 CC BY-NC 4.0；ComfyUI 入口是作者维护的扩展，不是核心节点。 <a href="https://sandflow.ai/press/dust-9b/">官方来源</a> · <a href="https://huggingface.co/Sandflow/dust-research-v1-comfyui">模型或文档</a></p>
-<p><strong>2. RH-H3 Infinite：MiniMax H3 衍生视频模型给出单张 5090 实测</strong></p>
-<p>进展：RunningHub 放出本地生成带声音视频的 NVFP4 权重。作者记录单张 RTX 5090 在 768×1344 的 Cinema 模式下生成 5 秒约用 27.3 秒，峰值约 20.12 GiB；接近实时的同尺寸结果来自八卡配置。</p>
-<p>值得试：拿一个有持续环境音的短镜头试续写，专门听片段接点有没有断声，再看主角姿态有没有跳。</p>
-<p>入口：官方权重卡链接运行时和实测；代码 Apache 2.0，H3 衍生权重仍遵循 MiniMax H3 Community License。 <a href="https://huggingface.co/RunningHub-Official/RH-H3-Infinite-Weights">官方来源</a></p>
-<p><strong>3. Phonon 缩到约 12 MB，英语语音合成还能流式播放</strong></p>
-<p>进展：Gradium 发布三档小型英文 TTS，模型卡标注 Q8 权重约 11.5、14.6、22.1 MB，最小版带九个内置声音。</p>
-<p>值得试：用一段同时有缩写、数字和停顿的英文通知，从按下播放到第一句测一遍。短提示音更看重首字延迟和数字读法，没必要先比整篇朗读。</p>
-<p>入口：三档新权重均为 CC BY-NC 4.0，下载需按模型页访问要求操作；作者提供浏览器演示和本地入口，运行时另用 MIT 或 Apache 2.0。 <a href="https://gradium.ai/blog/phonon-gets-smaller-dec-2026">官方来源</a> · <a href="https://huggingface.co/gradium/phonon-13.3m-en">模型或文档</a></p>
-<p><strong>4. Relic-Y2K：让一款 20B 模型停在 1999 年底</strong></p>
-<p>进展：General Reasoning 放出 Relic-Y2K-20B-Chat，训练资料以 1999 年 12 月 31 日为时间截点，面向带历史时间边界的问答和预测实验。</p>
-<p>值得试：不要只问它知不知道某个流行梗。找一个 1999 年时已有信号、后来却走偏的技术预测，看它能不能把当时已知的证据和自己的推测分开。</p>
-<p>入口：Apache 2.0 权重和官方运行示例已放出，也可从作者发布页进入 ChatY2K。时间截点不等于每条回答都没有后来信息。 <a href="https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat">官方来源</a> · <a href="https://www.gr.inc/releases/relic">模型或文档</a></p>
-<p><strong>5. Qwen4 的 Pi 编程适配器：三个推理档共用一套 LoRA</strong></p>
-<p>进展：Hugging Face 给 Qwen4-35B-A3B 发布 Pi 适配器，覆盖 low、high、xhigh 三档。作者在两套代码评测中统计两边都解出的题，同档输出 token 分别少约 9–11% 和 19–33%。</p>
-<p>值得试：挑同一处有现成单元测试的代码改动，用同一推理档比较原模型和适配版。记下测试通过率、工具调用和总耗时，输出更短不一定等于总耗时更短。</p>
-<p>入口：官方模型卡提供适配器和合并 GGUF 链接，后者可用 llama.cpp；结果来自 Pi 环境，换别的编程工具需要重测。 <a href="https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted">官方来源</a> · <a href="https://huggingface.co/blog/qwen4-harness-adapters">模型或文档</a></p>
-<p><strong>6. Molmo 3 的 vLLM 插件，可以把遮罩当成独立输出取回</strong></p>
-<p>进展：Ai2 公布适配细节，基于 vLLM-Omni 把 Molmo 3 的点定位和分割头接入服务。客户端可从多模态输出取回位置和遮罩，不必从文字回答解析坐标。</p>
-<p>值得试：拿一张堆着相似物件的照片，指明「左边第三个杯子的把手」，看接口返回的是整个杯子还是把手本身。适合判断能否把结果接进后续抠图流程。</p>
-<p>入口：Ai2 提供官方插件入口和 Molmo 3 的 Apache 2.0 权重卡；具体数据使用条款见模型页。 <a href="https://huggingface.co/blog/allenai/molmo3-vllm">官方来源</a> · <a href="https://huggingface.co/allenai/Molmo3-4B">模型或文档</a></p>
-<p><strong>7. Seedance 2.6 的技术文档已上线，可核对长片段和编辑限制</strong></p>
-<p>进展：BytePlus 已发布 Dreamina-Seedance 2.6 系列文档，列出带音频的视频生成、首尾帧、编辑和续写等能力；文档标注单次生成最长 30 秒，也列出真人脸参考等限制。</p>
-<p>值得试：有权限时，先试同段四到十秒素材，只换环境、保留镜头运动。先摸清允许上传什么、能保住什么，再决定值不值得拿三十秒一把出。</p>
-<p>入口：官方 ModelArk 文档可读；账号能否调用以控制台权限为准，未见可下载权重。 <a href="https://docs.byteplus.com/en/docs/modelark/seedance-2-6">官方来源</a></p>
-<p><strong>8. Gemini Helium 面向批量任务，已开始推送</strong></p>
-<p>进展：Google 18 日发布 Gemini Helium，主打高频、多步骤任务的速度和成本，面向 Gemini API、AI Studio、Antigravity 及 Gemini 应用逐步开放。</p>
-<p>值得试：拿几十张不同布局的截图，要求输出相同字段。对比整批耗时、漏字段和重跑次数，比单测首字出来多快更接近实际使用。</p>
-<p>入口：Google 提供 AI Studio 和 API 入口；没有开放权重。 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">官方来源</a> · <a href="https://deepmind.google/models/model-cards/gemini-helium/">模型或文档</a></p>]]></description>
 </item>
 </channel>
 </rss>
