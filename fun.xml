@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-26</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:12 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 显卡的六路供电电流可以分开监测了</strong></p>
+<p>超频三本月推出 RP200 GPU OCP Box，插在兼容的 12V-2×6 显卡供电连接处，支持最高 600W，独立监测六路 12V 电流，并对不均衡电流发出声光警报。盒子尺寸约 67×37×25 毫米。与只能看显卡总功率的监控软件相比，这类硬件能直接反映不同触点上的电流分布；仍需关注实际测试和接头安装空间，报警功能不能保证杜绝接头过热。</p>
+<p>入口：<a href="https://www.cpspccooler.com/guides-and-articles/rp200-gpu-ocp-box/">厂商设计说明</a></p>
+<p><strong>2. Obsidian 给手机端的 Markdown 编辑器装上了方向键</strong></p>
+<p>12 月 22 日公开的 Obsidian Mobile 1.16.2 采用原生菜单与工具栏，新增 Markdown Gamepad：可以在键盘区域移动光标、选择文字、移动及缩进整行、插入代码块和表格；还内置扫描、绘画工具，能快速把手稿插进笔记。对长篇 Markdown 文档而言，手机上修结构比以前容易得多。</p>
+<p>入口：<a href="https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/">官方更新与演示</a></p>
+<p><strong>3. 去上博看五千年珠宝工艺如何被做成微型雕塑</strong></p>
+<p>《环宇璀璨》在上海博物馆东馆展至 2027 年 5 月 5 日，汇聚纽约大都会艺术博物馆 192 件/组展品和二十余件中国古代珠宝。可以对照古埃及宽领项圈、汉代带扣、辽代玛瑙璎珞与明代镶宝首饰，观察贵重材料如何随时代和佩戴位置变换构造，尤其是细小镶嵌、连接及表面装饰。</p>
+<p>入口：<a href="https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/E00004253">展览与展品介绍</a></p>
+<p><strong>4. 经典 GameCube 手柄的八边形摇杆槽回来了</strong></p>
+<p>八位堂 12 月发售的 GC Bluetooth Gamepad 保留了 GameCube 不对称 ABXY 和八边形摇杆限位槽，升级为 TMR 摇杆、霍尔线性扳机，增加 ZL 键。Switch 支持蓝牙，Windows 使用 2.4G 接收器或 USB 线。八边形槽提供明确的八方向触感，跟现在常见的圆形摇杆槽相比很有辨识度。</p>
+<p>入口：<a href="https://www.8bitdo.com/gc-bluetooth-gamepad/">官方规格与外观</a></p>
+<p><strong>5. 太空探测器回望地球，用红外照片拍出了冷热纹理</strong></p>
+<p>欧罗巴快船探测器在 12 月借地球引力改变航线时，用热成像仪扫描了地球。NASA 公布的合成图像分辨率约 25 公里每像素，能看到比海洋更冷的高空云层。两个波段看到的东西不同，长波段甚至会因大气遮挡而看不到大陆轮廓。这原本是为未来探测木卫二表面温度进行的练习。</p>
+<p>入口：<a href="https://www.jpl.nasa.gov/images/pia26821-nasas-europa-clipper-captures-earth-in-infrared-during-flyby/">NASA 原始图像</a></p>
+<p><strong>6. WLED 的 LED 点阵时钟可以显示模拟表盘了</strong></p>
+<p>开源灯光固件 WLED 16.1.0 在 12 月 25 日发布，为二维 LED 矩阵加入模拟指针时钟，同时加入可配置摩尔斯码效果和新的节日灯效。已有 ESP32 灯带或点阵项目可以看新效果的参数控制；本次版本还包含重要安全修复，项目建议现有用户更新。</p>
+<p>入口：<a href="https://github.com/wled/WLED/releases/tag/v16.1.0">固件与发布说明</a></p>
+<p><strong>7. 25 年文物数字化档案，被做成可以飞进去的知识星云</strong></p>
+<p>Factum Foundation 与 Jorge Cano 把机构历年报告、文章和作品记录建立成关系网络，包含 1.8 万余个实体和 3 万条关系。12 月上线的 Cartography of the Archive 可按关系逐项浏览、俯瞰完整网络，或者直接在三维星云中游走。适合探索文化遗产数字化项目怎样通过共同的摄影设备、修复工艺、地点或艺术家串联起来。</p>
+<p>入口：<a href="https://factumfoundation.xyz/">互动档案</a></p>
+<p><strong>8. 《金刚狼》更新增加了失败就重开的剧情模式</strong></p>
+<p>Insomniac 本月更新《Marvel’s Wolverine》，加入 Nightmare Trials 与永久死亡挑战模式，死亡会重置故事进度，同时扩充战斗动作、改善完美闪避动画和镜头设置。值得体验的是同样一套战斗系统在高风险挑战下，对走位、节奏和动作选择提出了怎样的不同要求。</p>
+<p>入口：<a href="https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/">开发者更新介绍</a></p>
+<p><strong>9. 一部在网页里实时播放的短片，背后有三十套粒子系统</strong></p>
+<p>The Spark 创作者 Ethan Chiu 公开了 12 月的制作记录。短片在风暴、墨画、香港霓虹街道、曼谷水道等场景间连续过渡，雨滴、水花、花瓣和泡沫都由实时粒子产生。文章将复杂效果拆开单独演示，讲如何用 WebGPU 在 GPU 上模拟、在转场前预热下一场景。</p>
+<p>入口：<a href="https://tympanus.net/codrops/2026/12/22/the-spark/">作者技术拆解与短片入口</a></p>
+<p><strong>10. 微软 PowerToys 可以从托盘菜单直接执行常用命令</strong></p>
+<p>12 月公开的 PowerToys 0.103 为 Command Palette 新增托盘快捷菜单，可固定页面与操作；性能监视器重新设计，CPU、GPU、内存、磁盘和网络都有实时历史曲线。Workspaces 也提供命令行，可通过快捷键或脚本启动保存好的整组软件窗口配置。</p>
+<p>入口：<a href="https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551">官方更新</a></p>
+<p><strong>11. 把拆掉的砖墙与雕花柱子变成悬在空中的刺绣</strong></p>
+<p>印度艺术家 Sumakshi Singh 在 12 月迈阿密巴塞尔艺术展展出 Soft Monuments。作品先在可溶性织物上刺绣，再去掉底布，将门、墙、楼梯和柱子的线条悬挂起来。现场照片中，原本厚重的建筑轮廓变得透光，连砖块之间的灰缝也由线表现。</p>
+<p>入口：<a href="https://www.193gallery.com/art-fairs/96-art-basel-miami-beach-2026-miamiusa/">画廊现场照片</a></p>
+<p><strong>12. 640GB 相机存储卡的读速可以到 1.8GB/s</strong></p>
+<p>Lexar 近期推出 DIAMOND CFexpress 4.0 Type A，标称最高读取 1800MB/s、写入 1650MB/s，容量 640GB，采用 pSLC 技术并通过 VPG800、VPG400 视频性能等级认证。它的重点是长时间高码率录制时的最低持续写入速度与耐久性，而不光是瞬间峰值；需要兼容相机及读卡器才可发挥速度。</p>
+<p>入口：<a href="https://americas.lexar.com/product/lexar-professional-diamond-cfexpress-4-0-type-a-card/">官方规格</a></p>
+<p><strong>13. 十位创作者互相做圣诞礼物，有人做了一台自动送茶包的机器</strong></p>
+<p>Kids Invent Stuff 组织的年度创客交换礼物项目在 12 月发布新一期，Ruth Amos 根据一名九岁孩子的构想制作茶包投送装置，送给擅长滚珠机械的 Ivan Miranda；后者又给另一位创作者做了滚珠计时器。这组视频的趣味在于每个人要用自己的技术给下一个人设计礼物，还有实际收到成品时的反应。</p>
+<p>入口：<a href="https://makezine.com/article/maker-news/youtube-secret-santa-makers-keep-on-giving/">项目合集与创作者视频</a></p>
+<p><strong>14. 《Marathon》增加不必与其他玩家交战的探索模式</strong></p>
+<p>12 月 8 日推出的 Symbiosis 更新带来全新的 Expedition 模式，可独自或组队挑战环境和 PvE 内容，不必面对 PvP 对手。地图 Perimeter 也受到真菌生态改变，增加地下空间和被水淹没的区域。对喜欢搜集资源和探索但不总想进行竞技的玩家，这是一次明显的玩法变化。</p>
+<p>入口：<a href="https://blog.playstation.com/2026/11/10/marathon-symbiosis-update-launches-december-8-adding-new-pve-and-pvp-modes-weapons-and-more/">开发者更新介绍</a></p>
+<p><strong>15. 一眼看到硬盘空间被哪些缓存和大文件吃掉</strong></p>
+<p>MIT 开源工具 dfdu 12 月发布 0.6.4，既有终端交互界面也有 Windows、macOS 和 Linux 图形界面，能显示目录树、面积图、最大文件和重复项目，并识别开发工具缓存、构建产物及旧安装包。可在扫描时开始浏览，提供只读模式；清理前值得先查看它对文件用途和删除建议的判断。</p>
+<p>入口：<a href="https://github.com/jordond/dfdu">项目与下载</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-25</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-25</guid>
 <pubDate>Fri, 25 Dec 2026 02:14:45 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 把同一片恒星育儿室里的光分成几层看</strong></p>
 <p>钱德拉发布了一组冬日主题合成图。猎户座 A 那张可以对着色标看：粉紫小点是 X 射线观测下的年轻恒星，大片像冰帘的结构来自红外数据；把它们合起来，才看清星在哪些气体和尘埃里长出来。</p>
 <p>入口：<a href="https://chandra.si.edu/photo/2026/winter/">钱德拉图像与波段说明</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-19</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-19</guid>
-<pubDate>Sat, 19 Dec 2026 02:50:05 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 450 个机械像素，只用九个电磁铁翻动</strong></p>
-<p>FlipTrack 的 50×9 显示板背后有一辆小滑车。马达把九个电磁铁拉过整面板，滑车每到一列就翻对应像素。看演示时留意滑车经过后图案仍会留在原位：写完一屏，像素自己保持，不必一直通电顶着。</p>
-<p>入口：<a href="https://github.com/griffotron/FlipTrack">作者仓库与演示</a></p>
-<p><strong>2. 同一组连拍，可以同时放大每张的同一个位置</strong></p>
-<p>Radiant Flow 的 Survey 视图把候选照片放在一块，联动 100% 放大镜，还能叠加对焦峰值。挑一组人像连拍时，把几张的眼睛对在一个位置看，省掉来回打开、放大、再找眼睛的动作。Mac 和 Windows 都有。</p>
-<p>入口：<a href="https://radiantimaginglabs.com/en/blog/meet-radiant-flow">开发者介绍</a></p>
-<p><strong>3. 这家设计工作室的网站，点「关于」要飞过去</strong></p>
-<p>Emotion Agency 把首页、办公室和山上的树做成同一片 3D 场景，菜单切换靠镜头飞行；项目页另做成一圈玻璃屏。幕后文章更好看的是他们解决卡顿的过程：提前编译了素材，第一次转场却还在编译，因为预热时用的渲染目标和正式转场不同。</p>
-<p>入口：<a href="https://tympanus.net/codrops/2026/12/18/emotion-agency/">制作团队拆解</a></p>
-<p><strong>4. 《仁王 3》第二个 DLC 把终盘做成逐层挑战</strong></p>
-<p>《Bloody Insurrection》已登陆 PS5 和 Steam。除了新章节，还加了 Battlefield of Carnage，每层先清场再打最后的对手。已经通关、想给成型配装找个用武之地的人，可以先看这部分；第二个 DLC 的剧情要在本篇通关后才能开始。</p>
-<p>入口：<a href="https://koei-tecmo-europe-pressroom.prezly.com/a-bloody-insurrection-awaits-in-nioh-3s-second-dlc-now-available">光荣特库摩发布说明</a></p>
-<p><strong>5. 先打印一片，再用手把它折成凳子</strong></p>
-<p>Oberdörfer 与 Krebs 用颗粒挤出把凳子平着打印，再沿预留的薄弱带热弯。内层打得更热、发泡后发粉且哑光，外层密实又亮。看成品边缘，折线和材料分层都被留下来了。</p>
-<p>入口：<a href="https://colorfabb.com/blog/post/Hand-bent-stool-after-3D-Printing-with-LW-PLA">材料方与设计师访谈</a></p>
-<p><strong>6. 外滩源能并排看法国御窑的瓷器和设计手稿</strong></p>
-<p>塞弗尔展在上海外滩源壹号展至 2027 年 2 月 28 日，展品含 150 余件瓷艺和 36 件原始图绘手稿，还有王后乳品坊的高柄奶壶与糖钵。比起只看金边，值得多花一会儿看纸上的线怎么变成器物真正的曲面。</p>
-<p>入口：<a href="https://www1.meet-in-shanghai.net/cn/news/french-national-treasures-arrive-in-shanghai-the-s%C3%A8vres-court-porcelain-art-exhibition-will-open-to-the-public-starting-tomorrow-502837/">上海市文旅推广网</a></p>
-<p><strong>7. Prism 下载器能自己拆包，也能把整个文件夹传给手机</strong></p>
-<p>Prism 1.4 系列加入下载完成后自动解压的选项，以及测试中的局域网 Prism Send。试传一组照片或素材时，可以整个文件夹发送，收件端还能设接受确认或 PIN，不用先手动做一个压缩包。</p>
-<p>入口：<a href="https://github.com/FortoGraphy/prism-download-manager/releases/">项目发布说明</a></p>
-<p><strong>8. 把一块大陆拖向北极，看它在地图上凭空变胖</strong></p>
-<p>The Mercator Horror Show 可以选国家，也可以自己画一个多边形；把它南北拖动，页面实时显示墨卡托投影上的面积变化。先画一个跨过赤道的矩形，再原封不动拖北，比只看两张地图更容易看懂变形是怎么来的。</p>
-<p>入口：<a href="https://themuseumofmaps.com/maps/mercator-horror-show.html">互动地图</a></p>
-<p><strong>9. 同一片星云，换个波段，最亮的大星几乎消失</strong></p>
-<p>韦布 12 月图片拍的是小麦哲伦云里的恒星形成区。中红外画面里，原本在可见光和近红外很抢眼的恒星不再显眼，尘埃后面的年轻星团反而亮了起来。官网有波段切换视频，值得拿两版对照着看。</p>
-<p>入口：<a href="https://esawebb.org/images/potm2612a/">ESA／Webb 原图及视频</a></p>
-<p><strong>10. 这部 1998 年的点击冒险，重做了手柄操作</strong></p>
-<p>《Sanitarium Enhanced》保留了原来那套俯视场景和心理恐怖故事，新增完整手柄支持、操作改进及未公开的附加材料。可以从商店展示先看老场景的美术和新操作如何接起来，重制的看点更多在手感。</p>
-<p>入口：<a href="https://store.steampowered.com/app/4980620/Sanitarium_Enhanced/">开发者 Steam 页面</a></p>
-<p><strong>11. 找不到小索尼的替换硬盘，他干脆自己画了一块</strong></p>
-<p>dosdude1 为第二代 Sony VAIO P 做了兼容机内接口的 IDE SSD，公布板卡设计，还把从原板分析到装回机器的过程拍了下来。值得看他怎么在原来的狭窄位置里做出能装回去的替代件，而不是另切一个口塞通用盘。</p>
-<p>入口：<a href="https://www.youtube.com/watch?v=3Y8-3f8afsM">作者制作视频</a></p>
-<p><strong>12. ContentCam 一次拍出横竖两版，iPhone Pro 新增 ProRes</strong></p>
-<p>这款相机应用能在一次录制中输出横竖两个版本，12 月的 iOS 3.2 又给 Pro 机型加了 ProRes。拍一段需要同时发横屏和竖屏的演示时，先用两个构图框看手和道具会不会被竖版切掉，再决定要不要开占空间的格式。</p>
-<p>入口：<a href="https://contentcam.app/changelog/">开发者版本记录</a></p>
-<p><strong>13. 巴黎这棵银色圣诞树，是把一堆日用品堆出来的</strong></p>
-<p>Harry Nuriev 在巴黎海军府庭院，把原本各不相干的日常物件叠成树的轮廓，再用统一的银色把它们连成一体。照片里先看整体，再放大辨认零件，同一个形状在远近两处看起来像两件作品。</p>
-<p>入口：<a href="https://www.hotel-de-la-marine.paris/en/agenda/transformism-harry-nuriev-s-christmas-tree">展方照片与介绍</a></p>
-<p><strong>14. 树莓派上的自奏合成器，现在打开网页就能听</strong></p>
-<p>AMBIENTWS 本来是一台用 Pico 2 做的小乐器，作者把它搬到 Web Audio。打开演示让它自己跑，再只改一个声音参数，适合听同一套生成规则怎么从稀疏音符变成持续的氛围。</p>
-<p>入口：<a href="https://plantssystem.github.io/AMBIENTWS/AMBIENTWS.html">作者网页演示</a></p>
-<p><strong>15. 香港电影资料馆把胶片库和修片设备搬进了展厅</strong></p>
-<p>25 周年《寻宝故事》展把海外征集现场和胶片库通道做成实景，还展出修复人员用过的设备，配入口述访谈。与经典片段相比，更值得留意的是一卷胶片从被找回到能够重新放映，中间要过哪些工序。展至 2027 年 5 月 9 日。</p>
-<p>入口：<a href="https://www.filmarchive.gov.hk/en/web/hkfa/2026/25a-fa-exhib/pe-event-2026-25a-fa-exhib.html">香港电影资料馆展览页</a></p>]]></description>
 </item>
 </channel>
 </rss>
