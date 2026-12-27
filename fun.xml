@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-27</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 02:15:22 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 一本合起来像笔记本、展开却是两块屏幕的便携显示器</strong></p>
+<p>优派今年 6 月发售的 VG1457 把两块 14 英寸、1920×1200 的 IPS 屏幕连接在一起，整机约 1.18 千克。除了扩展桌面，支持双信号源分别显示，还能在面对面分享模式下自动旋转上屏。USB-C 支持最高 65W 双向供电。两块屏的色域仅标称 45% NTSC，更适合文档、代码和参考资料。</p>
+<p>入口：<a href="https://www.viewsonic.com/us/products/monitors/portable-monitors/vg1457.html">外观和规格</a></p>
+<p><strong>2. Windows 剪贴板里到底存了什么？</strong></p>
+<p>Clipt 今年 8 月更新了界面及剪贴板历史分组。它能检查一次复制操作同时写入的多个数据格式，包括原始字节、HTML、RTF、图片和文件路径。遇到跨软件复制后格式丢失、透明图变黑或者文件路径异常，打开它就能看到源程序实际提交了哪些数据。</p>
+<p>入口：<a href="https://github.com/john-cornell/clipt">项目及版本记录</a></p>
+<p><strong>3. 一张损坏的存储卡，成了摄影展的起点</strong></p>
+<p>黄静瑶在旧存储卡里发现了被切割、染色、撕裂的城市照片，随后把画面拆成几何单元，用透明亚克力等材料重新拼装。上海 Fotografiska 的《落差》展至 2027 年 1 月 10 日，可以直接对比原始数字故障和艺术家重新组织后的图像，观察平面的错位怎样变成立体结构。</p>
+<p>入口：<a href="https://shanghai.fotografiska.com/zh/exhibitions/huang-jingyao">展览作品及场馆信息</a></p>
+<p><strong>4. 《小小梦魇》前两作的创作者做了双人恐怖冒险</strong></p>
+<p>Tarsier Studios 的《REANIMAL》正式版于今年 2 月发行，两位主角在一座扭曲的岛屿上寻找失踪同伴，需要共同探索、乘船和解谜。Steam 另有免费序章，支持本地、在线合作及远程同乐，也有简体中文，可以先感受合作时的镜头调度和场景尺度。</p>
+<p>入口：<a href="https://store.steampowered.com/app/2129530/REANIMAL/">正式版；免费序章见商店</a></p>
+<p><strong>5. 屏幕不靠像素阵列，而靠旋转的圆筒画图</strong></p>
+<p>创作者 Ancient 在 7 月公开了 Scanwheel，一台掌上机械电视。一个开孔的滚筒旋转，五个观察窗口共用同一套扫描机构，各自由 LED 调制亮度，形成彩色或黑白的小画面。项目公开了打印文件、固件和电脑端视频转换代码，演示里可以直观看见机械扫描与视觉暂留如何组成画面。</p>
+<p>入口：<a href="https://github.com/AncientJames/Scanwheel/">制作资料及演示入口</a></p>
+<p><strong>6. 光速从旅行者一号飞回地球究竟有多慢</strong></p>
+<p>NASA 的太阳系 3D 浏览器 Eyes 在 11 月新增旅行者一号一光日距离的交互演示。可以从地球和探测器两个视角看无线电信号传输，也可以把模拟速度提高至光速的千倍或万倍。相比简单在地图上看距离，逐段观察信号传播更能体会深空通信的时间尺度。</p>
+<p>入口：<a href="https://science.nasa.gov/blogs/eyes/2026/12/01/nasas-eyes-software-november-release-notes/">交互入口与更新说明</a></p>
+<p><strong>7. 拿手机对准规格表，英制数字直接换算成公制</strong></p>
+<p>iConverter 的 10 月更新加入 Scan & Convert，可从相机或已有照片读取尺寸、容量、温度等数字并进行单位换算。还支持压力、扭矩、功率、数据容量、色值及 QR 码等工具，简体中文界面，大部分功能按开发者说明可离线运行。看进口工具手册、包装或国外食谱时尤其省事。</p>
+<p>入口：<a href="https://apps.apple.com/us/app/iconverter-multi-tool-suite/id6763890132">App Store 功能及更新</a></p>
+<p><strong>8. 一个网站的每个页面，都是同一个 3D 世界里的地点</strong></p>
+<p>Emotion Agency 在 12 月公开了网站完整制作记录。团队将首页、项目展示和其他页面做成连续的 WebGL 场景，切换时相机飞往下一个位置；多个视频屏幕使用同一张纹理图集，减少重复上传素材产生的负担。文章带原型和技术拆解，值得看设计如何落实到连续空间叙事。</p>
+<p>入口：<a href="https://tympanus.net/codrops/2026/12/18/emotion-agency/">设计与开发实录</a></p>
+<p><strong>9. 一只摆钟的齿轮，居然是牛奶盒剪出来的</strong></p>
+<p>Niklas Roy 今年制作的 Carton Clock 以废弃饮料纸盒做齿轮和钟体，用软件算出传动比与齿形，再用打印夹具辅助加工。盒内的铝膜形成金属质感，塑料涂层则减少接触面的摩擦。成品有真实运转的时、分、秒针，但作者也记录了走快的问题；看完整制作过程会发现廉价材料其实能组成相当复杂的机械。</p>
+<p>入口：<a href="https://www.niklasroy.com/carton-clock/">作者制作全过程</a></p>
+<p><strong>10. 压缩图像前，先把损失的细节放大看</strong></p>
+<p>ConvertYard 的作者 10 月发布了在浏览器里构建图像压缩预览器的技术教程，采用 libvips 的 WebAssembly 版本和后台线程处理文件，左右画面同步缩放、移动。可用同一输入比较 JPEG、AVIF 等编码的画质和文件大小，尤其适合判断纹理、渐变与界面素材压缩后哪里开始出现色块。</p>
+<p>入口：<a href="https://tympanus.net/codrops/2026/10/17/image-compression-previewer/">教程与演示</a></p>
+<p><strong>11. 一面木墙从建模到数控切割，最后像拼装零件一样立起来</strong></p>
+<p>UCL Bartlett 12 月毕业展的 Wall Making 项目，以 OSB 定向刨花板制造重复的箱式墙体模块，研究开口、形状变化及连接件怎样在标准化生产体系中处理。团队完成了全尺寸直墙样机，在线展有设计细节和实体成果，可以沿着几何拆分、数控加工和装配的顺序看。</p>
+<p>入口：<a href="https://fifteen2026.bartlettarchucl.com/design-for-manufacture-march/wall-making-repetition-and-variation">毕业项目图文</a></p>
+<p><strong>12. 8 英寸掌机翻一下屏幕，就成了带键盘的小电脑</strong></p>
+<p>宏碁 9 月展示的 Project DualPlay Mini 是一台有翻转旋转机构的概念掌机，既能用实体摇杆操作游戏，也能转换成带背光键盘的微型笔记本，支持外接显示器。背面还以摩斯码刻入品牌五十周年纪念文字。目前仍是概念机，关注点在它如何把两套输入方式放进同一个机身。</p>
+<p>入口：<a href="https://news.acer.com/acer-expands-gaming-handheld-portfolio-with-predator-atlas-7">官方概念设计图</a></p>
+<p><strong>13. 《PAYDAY》把多人合作搬进 VR</strong></p>
+<p>Fast Travel Games 于 11 月推出 PAYDAY: Aces High，支持 Quest、SteamVR 和 Steam Frame，可由最多四人合作。玩家实际上需要通过手势、空间位置和沟通完成动作，合作的临场感是这次 VR 版本的看点。12 月公布 PS VR2 版计划于 2027 年初推出，同时将给现有平台带来另一个免费关卡。</p>
+<p>入口：<a href="https://www.fasttravelgames.com/games/payday-aceshigh">开发者游戏介绍</a></p>
+<p><strong>14. 一副 AR 眼镜拆开后究竟能不能修</strong></p>
+<p>iFixit 12 月 14 日发布 Snap Specs 的拆解视频。独立运算的 AR 眼镜要把显示、摄像、供电及计算硬件塞进镜框，零件集成度远超普通眼镜。可以从视频观察狭窄的镜腿里如何安排这些组件，以及拆卸过程中哪些连接最容易成为维修难点。</p>
+<p>入口：<a href="https://www.ifixit.com/News/121377/we-took-apart-snaps-ar-glasses-heres-what-broke">拆解视频</a></p>
+<p><strong>15. 服装生产线剩下的废纸卷，长出了像年轮一样的纹理</strong></p>
+<p>三宅一生与 Ensamble Studio 今年在米兰及东京展出 The Paper Log: Shell and Core。原材料是服装压褶时用于保护布料的纸，压成高约 80 厘米、直径 40 厘米的卷筒；一组作品把纸剥开、塑形并硬化，另一组则用浸蜡、胶和捆扎做成桌椅原型。官网的切面和制作照片特别值得看，同一废料展开与压实后的质感差别很大。</p>
+<p>入口：<a href="https://us.isseymiyake.com/blogs/isseymiyake-ss27/18491">材料与工艺照片</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-26</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-26</guid>
 <pubDate>Sat, 26 Dec 2026 02:40:12 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 香港 M+ 把走路、坐下和吃饭做成了可玩的设计展</strong></p>
 <p>《Design Ah!》源自 NHK 节目，用 21 站拆开十种日常动作，展至 2027 年 1 月 10 日。官网先看 plaplax 的《In the Mood for Being Food》现场照：这展不是按椅子、餐具一件件陈列，而是从人如何动手和移动来组织。</p>
 <p><a href="https://www.mplus.org.hk/en/press/mplus-presents-the-interactive-family-friendly-special-exhibition-design-ah-this-saturday/">M+ 展览介绍与现场照</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-20</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-20</guid>
-<pubDate>Sun, 20 Dec 2026 02:26:16 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 把游戏做成迷你唱片，拿起来就是存档</strong></p>
-<p>Skiva 是一台树莓派 5 游戏机：把内置 NFC 的 3D 打印唱片放上转盘就开玩，拿开会存档。两只动物形状的牌分别对应两个玩家的进度。最妙的是家长不必打开设置页，孩子也不用再找存档点。</p>
-<p>入口：<a href="https://simedw.com/2026/12/10/skiva-retro-console/">作者制作记录</a></p>
-<p><strong>2. ShareX 截完图，可以直接接着画像素动画</strong></p>
-<p>ShareX 22.5.0 加了独立像素编辑器，有图层、动画时间轴和精灵图导入导出。从截图历史里打开一张小图，就能做几帧状态变化；想找回画面上的文字，也可在新版 OCR 窗口里直接点选识别区域。</p>
-<p>入口：<a href="https://getsharex.com/changelog.html">ShareX 更新日志</a></p>
-<p><strong>3. 在奉贤，看叙利亚文物和敦煌材料放在一起</strong></p>
-<p>奉贤博物馆 12 月 23 日起展出来自叙利亚九家博物馆及敦煌研究院的 196 件展品，设有单独的丝绸之路展区。值得沿着这一单元看，古代西亚的器物和中国材料是在什么地方接上的。到明年 3 月 23 日，官方公告为免费、免预约。</p>
-<p>入口：<a href="https://english.shanghai.gov.cn/en-Events/20261215/5924b82e1acc403999192f8fe6284652.html">上海文旅展讯</a></p>
-<p><strong>4. 《GT7》把经典 Autumn Ring 扩成了近 9 公里的赛道</strong></p>
-<p>《GT7》Spec IV 第二部分带回的是经典 Autumn Ring，同一片场地铺出 10 种布局，最长的 GP 版有 8.723 公里。想看改版差在哪，先跑老布局那个标志性的环形弯，再换 GP 版看山坡和长距离段落怎么接。</p>
-<p>入口：<a href="https://www.gran-turismo.com/us/news/00_1944258.html">Gran Turismo 官方更新</a></p>
-<p><strong>5. 柯达把一张彩墨照片装进了幻灯片框</strong></p>
-<p>SlideTag 看着像一张老 Kodachrome 幻灯片，里面是六色电子纸和查找配件的功能。它最有意思的地方就是保留了相框的比例和边缘：挑一张轮廓清楚的照片，缩到钥匙扣上也还认得出来。</p>
-<p>入口：<a href="https://www.kodak.com/en/consumer/product/accessories/slidetag-keychain-photo-display-and-tracker/">柯达产品页</a></p>
-<p><strong>6. 有个作品集网站，作者给自己做了台合成器</strong></p>
-<p>Orchestrated 的作者在网页上叠了一台调音工具，边滚动边听和弦，再给不同段落存预设。文章还展示了他怎样预烘焙 WebGL 场景的光照，把本来要在访客设备上算的效果变成一张纹理。</p>
-<p>入口：<a href="https://tympanus.net/codrops/2026/12/15/orchestrated/">作者制作笔记</a></p>
-<p><strong>7. 60 多位艺术家，在火柴盒大小的空间里做作品</strong></p>
-<p>芝加哥 Joy Machine 的 General Strike 2 把小小的火柴盒变成绘画、雕塑和微缩场景。线上图集值得从正面一直翻到侧面：有些作者把盒盖当画布，有些则把抽屉打开之后的空间也算进构图。</p>
-<p>入口：<a href="https://joymachine.art/collections/general-strike-2">Joy Machine 作品图集</a></p>
-<p><strong>8. 把罗曼望远镜的首批深空图放到最大</strong></p>
-<p>NASA 的 Abell 3128 大图适合放大慢慢找：有伸出触须的水母星系，也有被前景质量扭成弧线的远方星系。官方页面把几处细节单独裁出来，先认形，再回整图找位置，比直接看缩略图有意思。</p>
-<p>入口：<a href="https://science.nasa.gov/asset/roman/abell-3128/">NASA 图像档案</a></p>
-<p><strong>9. 给掌上 Linux 电脑加一排排实体按键</strong></p>
-<p>TypixDeck Pro 上了众筹，3.2 英寸触屏底下挤了 61 键背光键盘，还留了 USB-A、USB-C 和 Micro-HDMI。最值得看的是作者的原型记录：这么窄的机器如何同时顾到拇指打字、外设走线和主板更换。</p>
-<p>入口：<a href="https://hackaday.io/project/206588-typixdeck/log/253168-typixdeck-is-now-live-on-kickstarter">TypixNode 项目日志</a></p>
-<p><strong>10. 同一台徕卡，做成黑色相机和一件未来出土文物</strong></p>
-<p>徕卡 12 月发布固定 43 mm 的 Q3 43 Monochrom，并和 Daniel Arsham 做了特别版。可以对照官网两套图：标准版把红标拿掉、用灰白刻字；特别版沿用艺术家 Future Relics 的思路，把同样的工业轮廓往文物方向推。</p>
-<p>入口：<a href="https://leica-camera.com/en-US/press/leica-q3-43-monochrom-and-leica-q3-43-monochrom-daniel-arsham-special-edition">徕卡发布资料</a></p>
-<p><strong>11. Mac 自动整理文件，但每一次移动都能单独撤销</strong></p>
-<p>Sortbook 给指定文件夹套规则，把每次操作留在日志里。不妨先拿临时截图目录试：让它整理一轮，再挑一张撤销，看例外有没有留下，比把整个下载目录交出去更能看清它的设计。</p>
-<p>入口：<a href="https://hardboundstudio.com/apps/sortbook/">Hardbound Studio</a></p>
-<p><strong>12. 《Warframe》这次把剧情带出原始星系</strong></p>
-<p>12 月的 Tau 更新新增电影式任务，故事从熟悉的原始星系走进 Tau，落点之一是 Fornax。老玩家可以直接翻官方补丁页的玩法目录；想无剧透回坑的话，到新任务的标题就停。</p>
-<p>入口：<a href="https://www.warframe.com/en/patch-notes/pc/45-0-0">Digital Extremes 更新说明</a></p>
-<p><strong>13. MoMA 把维基百科的编辑历史和一张番茄照片挂进同一场展</strong></p>
-<p>Full Disclosure 选了 30 件信息设计作品。挑两件对着看：History Flow 把网页改动变成一层层彩色轨迹，The Poverty Line 则拿一张食物照片表达一条经济统计线。同样是数据，一个靠变化，一个靠尺度。</p>
-<p>入口：<a href="https://press.moma.org/exhibition/fulldisclosure/">MoMA 展览资料</a></p>
-<p><strong>14. 1822 年的中国蓝色星图，和欧洲天球图放到了一起</strong></p>
-<p>伦敦 Warburg Institute 的 Night Maps 展讲人怎么把天空变成图表。页面上可以先看 1660 年彩色天图，再留意展品里那张 1822 年中国蓝色星图和一件尼泊尔小地球仪：同样在画天地，三件东西给人的空间感完全不同。</p>
-<p>入口：<a href="https://warburg.sas.ac.uk/news-events/events/night-maps">Warburg Institute 展览图录入口</a></p>
-<p><strong>15. 把同一片恒星育儿室里的光分成几层看</strong></p>
-<p>钱德拉发布了一组冬日主题合成图。猎户座 A 那张可以对着色标看：粉紫小点是 X 射线观测下的年轻恒星，大片像冰帘的结构来自红外数据；把它们合起来，才看清星在哪些气体和尘埃里长出来。</p>
-<p>入口：<a href="https://chandra.si.edu/photo/2026/winter/">钱德拉图像与波段说明</a></p>]]></description>
 </item>
 </channel>
 </rss>
