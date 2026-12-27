@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-27</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 01:08:04 GMT</pubDate>
+<description><![CDATA[<p><strong>1. TRELLIS.2 Turbo：同一张图先快速出十个 3D 草案，再精修选中的模型</strong></p>
+<p>更新：Voyager 发布 MIT 权重与配套节点，把 TRELLIS.2 的形状生成阶段压缩到 4 步，结构和纹理仍沿用原模型。作者在 H100 上测得 1024 分辨率含 GLB 导出从 47.2 秒降至 10.37 秒，其中大部分加速来自新的导出节点，单换权重只有约 1.3–1.5 倍。ComfyUI 0.45.5 起可直接使用模型；BF16 文件 10.3GB、INT8 5.3GB，另需 VAE 和 DINOv3。发布方报告全驻留峰值约 18GB，消费卡未测；图像编码器沿用单独的 DINOv3 许可证。</p>
+<p>怎么试：用一张单物件参考图批量出无纹理草案，选定轮廓与体块后再生成纹理。导入 Blender 查看背面、薄结构和拓扑，尤其适合比较大量方案的成本。</p>
+<p>来源：<a href="https://huggingface.co/voyager-so/TRELLIS.2-Turbo">权重、工作流、测试与许可</a> · <a href="https://github.com/voyager-so/comfyui-voyager-trellis">作者 ComfyUI 节点</a></p>
+<p><strong>2. WorldVerse：从一张场景图生成可反复回看的新视角</strong></p>
+<p>更新：中科院自动化所与腾讯混元公布 WorldVerse 及四步流式版 WorldVerse-AR 的权重、推理代码和示例。以 Wan2.1-I2V-14B 为底座，使用相机位姿排序与点云／3D Gaussian 渲染约束，让多条相机轨迹共享场景信息；模型卡标注两个版本皆为 Apache 2.0。参考示例默认 8 GPU，提供单卡 CPU offload 选项，低显存专用模式还在计划中，未公布消费卡的实测显存。</p>
+<p>怎么试：官方示例里先沿街道移动，再从另一条路线回到起点，重点比较重复出现的建筑、窗框和地面标志是否稳定；用于场景设计的多角度草案比单次出片更有价值。</p>
+<p>来源：<a href="https://github.com/YuxueYang1204/WorldVerse">官方代码及示例</a> · <a href="https://huggingface.co/Yuppie1204/WorldVerse">常规版权重</a> · <a href="https://huggingface.co/Yuppie1204/WorldVerse-AR">流式版权重</a></p>
+<p><strong>3. Agent-Venus：小 MoE 专门训练浏览器操作、工具调用与桌面任务</strong></p>
+<p>更新：蚂蚁发布 Agent-Venus 35B-A3B（Qwen4 底座，Apache 2.0）及 125B-A6B（Qwen3.8-Flash-Next 底座，Qwen Community License 1.0）。25 日更新桌面操作 Skill，提供 19 种工具定义与 macOS 点击示例。作者报告 35B 在 20 项能力评测中较基座提高 19 项，VisBrowse 生成词元减少 81.4%。35B 的官方示例是 vLLM BF16、256K 上下文，需要按硬件缩短上下文和选择量化；未核验桌面卡的实际显存。</p>
+<p>怎么试：在隔离测试文件夹里让它整理若干表格，同时给一段文档内与任务无关的操作指示，看它能否维持原任务范围。使用桌面功能时仅开放完成任务所需的权限。</p>
+<p>来源：<a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B">35B 模型卡与桌面入口</a> · <a href="https://huggingface.co/inclusionAI/Agent-Venus-125BA6B">125B 模型卡</a></p>
+<p><strong>4. MOBIUS-1：一次读取文档，直接返回数千个判断与概率</strong></p>
+<p>更新：vLLM Semantic Router 团队开放约 28.4B 参数的决策模型，对文本、图片、视频及 PDF 进行分类、评分、字段提取、来源支持检查等任务。专用运行时一次请求支持最多 4096 个问题，作者测试单 AMD Instinct 卡 1024 个判断约 2.7 秒。Apache 2.0；公开 BF16、FP8、INT4。作者报告 INT4 权重 15.7GB、峰值 21GiB。提供 Transformers 接口、vLLM-SR 服务和无需密钥的 HF Space 体验。</p>
+<p>怎么试：用一份公开商品参数表定义几十个字段、是否符合约束和缺失项，让它批量返回结构化判断。把高风险或低置信度结果交给人工复核，比较与逐项调用聊天模型的成本。</p>
+<p>来源：<a href="https://huggingface.co/vllm-sr/mobius-1">官方模型卡、API 与运行要求</a></p>
+<p><strong>5. Human-Venus：27B 视觉模型加强对人物姿态与动作过程的理解</strong></p>
+<p>更新：蚂蚁研究团队本周公开基于 Qwen3.5-27B 的 Human-Venus，在图片与视频理解中针对动作、姿势、物体互动等细粒度任务训练。作者报告在其 5000 道题的 Individua 评测上得 66.51。Apache 2.0，提供 BF16（约 51.4GiB 权重）、FP8、Transformers 自定义架构及视频推理脚本；未提供可直接换用的官方 GGUF 或消费卡显存测试。</p>
+<p>怎么试：拿授权的动画角色或自制动作参考视频，询问角色何时改变重心、怎样抓取道具，并对照关键帧核查描述中有没有漏掉动作。</p>
+<p>来源：<a href="https://huggingface.co/AntResearch/Human-Venus">官方模型卡</a> · <a href="https://huggingface.co/AntResearch/Human-Venus-FP8">FP8 权重</a> · <a href="https://github.com/ant-research/Human-Venus">推理代码</a></p>
+<p><strong>6. LLM-jp-4.2-8B-thinking：日本国立信息学研究所开放小型英日推理模型</strong></p>
+<p>更新：NII 研究团队在 4.2 版采用监督微调、偏好优化、强化学习与蒸馏，主攻日语、英语和多种编程语言。作者报告综合能力与 Qwen3.5-9B 相近，指令遵从更强、推理分项偏弱。Apache 2.0；官方提供 BF16、FP8 和 GGUF，Q4_K_M 文件 5.5GB，可从 llama.cpp 或 Ollama 加载，长上下文还需要额外的缓存空间。</p>
+<p>怎么试：测试日文产品说明书、游戏界面原文或日本软件文档的术语翻译，再让 Qwen 做同一题。重点看专业名词、敬语、单位和条件句是否翻得准确。</p>
+<p>来源：<a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking">官方模型卡</a> · <a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking-GGUF/tree/main">官方 GGUF 下载</a></p>
+<p><strong>7. Omni-Agent：给已有语言模型增加读取点云、特殊文件和多模态数据的工具层</strong></p>
+<p>更新：研究团队在 25 日的论文榜展示 Omni-Agent，利用文件解码和测量工具覆盖 11 类数据形式，由多条独立分析路径互相校验。十款基座上较普通工具 Agent 平均提升困难感知题 10.1 个百分点、整体问答 8.8 个百分点。它是 MIT 代码工具层，通过 OpenAI 兼容模型接口工作，无独立大模型权重；评测输入集合为 CC BY-NC 4.0（各文件另有来源许可）。有 CLI、本地 Web UI、Python 和 MCP 接口。</p>
+<p>怎么试：拿一个公开点云或二维设计文件，让它报告物体尺寸、结构和坐标关系。比较它给出的数值是否来自实际文件读取，而不是凭图片视觉猜测。</p>
+<p>来源：<a href="https://github.com/Omni-Verses/Omni-Agent">作者代码、安装及许可</a> · <a href="https://arxiv.org/abs/2612.35524">论文</a></p>
+<p><strong>8. SGLang 1.0.1：密集模型在线 NVFP4 量化，扩散模型兼容 GGUF 与 ComfyUI FP8</strong></p>
+<p>更新：本周发布的推理框架增加 Qwen4-35B-A3B、Mistral Large 4 等模型支持，密集模型可在加载时从 BF16／FP8 转换为 NVFP4。官方在 B300 上测 Qwen3.6-27B 解码快 1.8 倍，显存占用从 51GB 至 19GB；图像和视频模型可直接加载社区 GGUF 与 ComfyUI FP8 文件。框架 Apache 2.0，CUDA 版要求 PyTorch 2.15/CUDA 13.4；不同 GPU 有各自镜像，模型仍按各自许可。</p>
+<p>怎么试：已有 SGLang 环境的用户可先在独立环境用同一权重、相同上下文和批量测 BF16 与在线 NVFP4 的首词时间、吞吐、峰值显存与答案质量，不把 B300 测试速度套到消费级显卡。</p>
+<p>来源：<a href="https://github.com/sgl-project/sglang/releases/tag/v1.0.1">官方发行说明与安装镜像</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-26</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-26</guid>
 <pubDate>Sat, 26 Dec 2026 01:50:13 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p>更新：官方给出文生视频、图生视频、参考生成和视频编辑四套模板。图生视频可单接首帧，也可接尾帧固定终点；文档要求 0.49.3 或更新版本。它是联网付费的 Partner Node，本地运行工作流也会调用外部模型。</p>
 <p>怎么试：要在两张已定稿画面之间做转场，直接把两张接进首尾帧，比在提示词里复述终点构图更好验证。先出短片，看中间有没有变形，再决定是否上更长时长或 4K。</p>
 <p>来源：<a href="https://docs.comfy.org/zh/tutorials/partner-nodes/bytedance/seedance-2-6">ComfyUI 官方模板与使用文档</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-20</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-20</guid>
-<pubDate>Sun, 20 Dec 2026 01:45:37 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Meta 开放 Muse Glimmer 1.5：30B 多模态模型有官方 GGUF</strong></p>
-<p>实质进展：Meta 在 12 月 18 日介绍了这款能读文字、图片和视频的稠密模型，权重采用 Apache 2.0，官方提供全精度、NVFP4、INT4 和 GGUF。</p>
-<p>值得试：拿同一段界面录屏，分别给它单张截图和完整视频，看它能不能从操作顺序里找出状态切换的问题。Meta 公布了单张 RTX 5090 跑 NVFP4 和 INT4 的测试；GGUF 的加载方式见官方指南。</p>
-<p>入口：<a href="https://research.meta.ai/blog/muse-glimmer-1-5">Meta 发布说明</a> · <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF">官方 GGUF</a></p>
-<p><strong>2. Apple FLiTo 放出单图转 3D 的一步与四步权重</strong></p>
-<p>实质进展：FLiTo 从单张图片生成 3D 高斯，也可导出网格。官方模型卡称一步版在 B200 上约 0.2 秒、M5 Max 上约 3.2 秒，计时只含图像到高斯，不含去背景和存盘。检查点使用 Apple Machine Learning Research Model 许可。</p>
-<p>值得试：从同一张带薄边的道具图分别跑一步和四步，再绕到背面看结构。官方有 Mac 和 Linux/NVIDIA 的演示程序；PBR 网格还是实验选项。</p>
-<p>入口：<a href="https://huggingface.co/apple/FLiTo">Apple 模型卡</a></p>
-<p><strong>3. ComfyUI 0.49.3 加入成组 SVG 图标节点</strong></p>
-<p>实质进展：12 月 18 日的官方更新把 Quiver Arrow 2.5 接到 SVG 节点，并新增 Icon Set 节点，用于生成一组风格协调的矢量图标。这批更新是合作方服务节点，需要联网，不是本地开放权重。</p>
-<p>值得试：给同一组线性图标布置几种结构不同的题目，比如筛选、收藏、播放和个人资料，导出 SVG 后放到 24 像素对照描边、留白和拐角。成组生成值不值，缩小看最快。</p>
-<p>入口：<a href="https://docs.comfy.org/changelog">ComfyUI 更新日志</a></p>
-<p><strong>4. Caramel-2：1.1B 英语语音合成可在 Apple Silicon 离线跑</strong></p>
-<p>实质进展：这个独立项目公开了 Apache 2.0 权重，提供一男一女两种英语声音。模型卡的本地入口面向 Apple Silicon Mac。</p>
-<p>值得试：用一段有反问、停顿和自我打断的短对白试一下，重点听句尾和节奏，而不是给它一段平铺直叙的旁白。当前模型卡列的是英语声音。</p>
-<p>入口：<a href="https://huggingface.co/naklecha/caramel-2">Caramel-2 模型卡</a></p>
-<p><strong>5. GPT-Live-1.2 在回答时也能继续读手机实时画面</strong></p>
-<p>实质进展：OpenAI 发布 GPT-Live-1.2，ChatGPT Voice 在 iOS 和 Android 支持实时视频和共享屏幕，模型说话时仍可处理新画面与声音。开发者入口是 Realtime API，未开放权重。</p>
-<p>值得试：共享屏幕后问某个控件在哪，等它刚开始说明就切到另一个页面，看它能不能跟上变化并修正指引。这比在静止画面里找一个按钮更能测出实时性。</p>
-<p>入口：<a href="https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/">OpenAI 发布说明</a> · <a href="https://developers.openai.com/api/docs/models/gpt-live-1.2">开发者模型页</a></p>
-<p><strong>6. Higgsfield Soul 2.0 可以把色板与参考图一起交给模型</strong></p>
-<p>实质进展：Soul 2.0 是 Higgsfield 的在线图像模型。官方帮助页列出预设、情绪板、Soul HEX 色板及角色一致性入口；传参考图后，文字提示栏不可用，但仍能加色板和角色。未见可下载权重。</p>
-<p>值得试：用同一张静物参考图做两版，只换色板。放在一起看它是只动了背景和服装，还是连皮肤、金属反光也一起染色。这个差别会决定它能不能用来统一一组图的色调。</p>
-<p>入口：<a href="https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-soul-to-generate-images">Higgsfield 使用文档</a></p>
-<p><strong>7. INTELLECT-4 开放 MIT 权重，长任务可走官方推理接口</strong></p>
-<p>实质进展：Prime Intellect 发布 INTELLECT-4，总参数 284B、每次激活 13B，上下文窗口 100 万 token，并给出官方 API 和 vLLM 部署示例。</p>
-<p>值得试：比起拿它做日常问答，更适合拿数份公开长文检查出处和前后矛盾。可以先走官方 API；自部署文档的示例使用四路张量并行，13B 激活量不能当成实际装载量。</p>
-<p>入口：<a href="https://www.primeintellect.ai/blog/intellect-4">Prime Intellect 发布说明</a> · <a href="https://huggingface.co/PrimeIntellect/INTELLECT-4">官方模型卡</a></p>
-<p><strong>8. Cohere Transcribe 2 有 450M 的 Nano 版和逐词时间戳</strong></p>
-<p>实质进展：Cohere 近期开放 Transcribe 2 与 450M 参数的 Nano 版，均为 Apache 2.0；提供逐词时间戳，API 支持逐字稿和清理口头语两种模式。官方列有本地推理及听写应用入口，支持情况随应用版本变化。</p>
-<p>值得试：同一段带口头语、停顿和专名的录音，分别出原样转写与清理稿。保留时间戳的逐字稿方便回剪，清理稿适合直接整理成笔记。</p>
-<p>入口：<a href="https://cohere.com/blog/transcribe-2">Cohere 模型说明</a> · <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano">官方 Nano 权重</a></p>]]></description>
 </item>
 </channel>
 </rss>
