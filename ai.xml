@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-28</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 01:54:23 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Comfy Tatami：一张平面材质照片直接生成五种 PBR 贴图</strong></p>
+<p>更新：ComfyUI 官方发布 Tatami，并在 0.50.0 加入图生材质和文生材质模板。它是在 Qwen-Image-Edit-2509 / Marigold V2 上训练的五个 LoRA，分别输出基础色、法线、高度、粗糙度和环境遮蔽。Apache 2.0；官方 Unreal Engine 5 联动演示中 RTX 4080 16GB 可以生成 512×512，更高尺寸开始占用系统内存。模型不输出金属度，物理高度仍需人工设定。</p>
+<p>怎么试：拍一张平视、光照均匀的木纹或皮革样本，用图生材质模板生成贴图后在 Blender 或 UE5 的球体上重新打光。检查原图中的阴影是否被误认为凹凸，并测试平铺接缝。</p>
+<p>来源：<a href="https://huggingface.co/Comfy-Org/Comfy-Tatami">权重和模板</a> · <a href="https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material">官方介绍</a> · <a href="https://blog.comfy.org/p/build-highly-detailed-worlds-with">UE5 联动与实测</a></p>
+<p><strong>2. Apple FLiTo：一步从图片生成 3D Gaussian，再导出网格</strong></p>
+<p>更新：苹果公开了 FLiTo 的研究权重及演示，利用蒸馏把原模型 25 步采样压缩至 1 或 4 步。官方以 50 个物体测试，518×518 输入到 3D Gaussian 的完整生成与解码，在 B200/H100 上约 0.2 秒，在 M5 Max 上约 3.2 秒。1 步生成器文件约 4.1GB，还需 tokenizer 与图像编码器；官方入口为 macOS 和 Linux NVIDIA，未给出消费显卡峰值显存。Apple AMLR 研究模型许可，默认抠图模型 BRIA RMBG-2.0 另有非商业限制。</p>
+<p>怎么试：从自己的单物件草图快速出三维预览，与常规多步生成结果比较轮廓与背面；随后再判断网格能否继续重拓扑，而非直接用于生产。</p>
+<p>来源：<a href="https://huggingface.co/apple/FLiTo">模型卡与运行示例</a> · <a href="https://huggingface.co/papers/2612.29504">论文</a></p>
+<p><strong>3. EverWorld Omni 1.0：首尾帧和额外参考图可以共同约束带声音的视频</strong></p>
+<p>更新：EverWorld 的 MiniMax-H3 衍生模型近日更新 6 步 Turbo 及 ComfyUI 权重。可在统一 33B 主干中执行文生、图生、首尾帧和多图参考视频，生成同步立体声音频。官方发布 INT8 ConvRot、FP8 与 BF16，Turbo INT8 模型文件约 31.70 GiB、默认完整 ComfyUI 安装约 49.5 GiB 磁盘空间，可用显存取决于卸载设置。沿用 MiniMax H3 Community License，适用地区有限制。</p>
+<p>怎么试：给定一张道具或角色的起始画面和另一张姿势参考图，通过 Ref2VA 加首帧 guide 做一段五秒的演示。比较 Turbo 与 50 步 Base 正常运动过程中的身份、材质和道具一致性。</p>
+<p>来源：<a href="https://huggingface.co/EverWorld/EverWorld-Omni-1.0-ComfyUI">发布方 ComfyUI 权重及工作流</a> · <a href="https://huggingface.co/EverWorld/EverWorld-Omni-1.0-Turbo">Turbo 模型卡</a></p>
+<p><strong>4. Nemotron-Labs Cascade 3：30B-A3B 编程模型已有新的社区量化</strong></p>
+<p>更新：英伟达公开 Cascade 3，以约 30B 参数、每词元激活约 3B 的混合专家架构面向编程、终端与 3D 创建任务。发布方称训练环境及任务接近百万，提供原始 BF16、OpenMDW 1.1 许可和 vLLM 示例。社区 netprojects 25—27 日更新量化和测试，推荐 LayerFit-Q4_K_XL 文件 22.8GB；作者估计含 64K 上下文的内存需求约 24GB，这不是实测峰值。</p>
+<p>怎么试：下载社区 GGUF 用兼容版本的 llama.cpp 本地运行，在同一小型代码仓库测试修改多个文件、运行测试和修复错误。特别比较保留思考时的多轮工具调用是否有效。</p>
+<p>来源：<a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B">NVIDIA 原始模型卡</a> · <a href="https://huggingface.co/netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF">社区 GGUF 与量化比较</a></p>
+<p><strong>5. NeuTTS Mini 1：约 80MB 的本地语音合成，支持中文并返回逐词时间</strong></p>
+<p>更新：Neuphonic 22 日推出的小型语音模型约 37M 参数，支持中文、日语、英语等九种语言，24kHz 单声道，提供流式音频和逐词时间信息。官方在 43 台 Android 设备上以短英文句测试，首段实际发声延迟中位数 47ms，峰值内存中位数 206MB；测试解码器与正式版有差异。无需 GPU，Python、Swift、Android、C 接口均有，下载需接受 NeuTTS Open License 1.1，语音编码器 Apache 2.0。</p>
+<p>怎么试：使用内置声音给一段中文产品讲解配音，观察数字、英文字母和停顿的读法，并用时间戳同步高亮字幕。若做个性化语音，仅使用本人或明确授权的录音。</p>
+<p>来源：<a href="https://huggingface.co/neuphonic/neutts-mini-1">模型卡、许可与示例</a></p>
+<p><strong>6. Loyal 6GB：27B 模型用三值权重降低本地部署成本</strong></p>
+<p>更新：LoyalAI 公开基于 Qwen3.8-27B 训练的早期三值 checkpoint，大部分权重为 −1、0 或 +1，GGUF 文件 6.16GB；保留 262K 最大上下文、思考和工具调用功能，Apache 2.0。采用旋转后的权重表示，需官方指定提交和补丁构建 llama.cpp，不能直接假设普通 GGUF 加载器兼容。上下文缓存、运行时等另占内存，完整长上下文不等于 6GB 显存就能运行。</p>
+<p>怎么试：从模型卡的短上下文配置开始，和常规 4bit 的较小模型比中英文指令、连续工具调用与长文提取，观察极端压缩对答案一致性及生成速度的影响。</p>
+<p>来源：<a href="https://huggingface.co/LoyalAI/loyal-6gb">模型与运行时补丁</a></p>
+<p><strong>7. ETA-RL-27B：语言模型通过 MCP 接入模拟机器人</strong></p>
+<p>更新：OpenMOSS 与上海创智学院发布 ETA-RL-27B，基于 Qwen3.8-27B 用可验证强化学习训练具身任务，通过多视角 RGB/RGB-D、机器人状态和 Clean MCP 接口进行操作决策。BF16 权重、Apache 2.0，提供配套 DSpine 推测解码模型；作者公布 438 个模拟任务、2190 次有效测试，总成功率 79.27%。真实机器人与量化版尚不能直接沿用这一成绩，未给消费卡运行需求。</p>
+<p>怎么试：先在项目模拟器中看日常物品移动或厨房任务，比较只给目标描述与增加物体状态观察后的成功率；实际部署机械设备前需独立安全约束。</p>
+<p>来源：<a href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B">27B 模型卡及模拟环境入口</a> · <a href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B-DSpine">配套草稿模型</a></p>
+<p><strong>8. Mistral 5 Nano Preview：95B 多模态模型提供社区低比特 GGUF</strong></p>
+<p>更新：Mistral 与 NVIDIA 联合预训练的 NemoChonk Nano Preview 开放 95.2B 总参数、6.7B 激活的视觉语言 MoE，最大上下文 1M；官方提供 vLLM 示例，ggml-org 等社区已有 GGUF 转换，其中 Q2_K 对不同专家矩阵采取不同位宽。官方使用 Mistral 5 Ecosystem Open-Weight License，允许一般商业用途，但模型服务业务及年收入超 10 亿美元的机构需另行协议；未核验桌面 GPU 实际速度或完整上下文显存。</p>
+<p>怎么试：选短上下文做图表理解、多语言文档和代码修改测试，比较低位宽模型的视觉细节及结构化输出质量，而不是只看激活参数数量。</p>
+<p>来源：<a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">官方模型卡和许可</a> · <a href="https://huggingface.co/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF">社区 GGUF</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-27</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-27</guid>
 <pubDate>Sun, 27 Dec 2026 01:08:04 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p>更新：两家披露了让模型优化已有推理算子的实验。以 Kimi 为例，KDA 解码算子在并发 8 的一个测试里，比工程师优化的基线提高 21.25%。公开的是特定芯片和工作负载上的结果，不是可下载的通用加速包。</p>
 <p>怎么试：读这类测试时可以把预填充和解码拆开看：前者更影响长提示词的首字等待，后者更影响连续出字。判断能否迁移到自己的服务，先找相同批量、上下文长度和硬件上的端到端数据。</p>
 <p>来源：<a href="https://openai.com/index/faster-inference-with-etched/">OpenAI 与 Etched 实验说明</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-21</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-21</guid>
-<pubDate>Mon, 21 Dec 2026 01:20:07 GMT</pubDate>
-<description><![CDATA[<p><strong>1. TaoMate-RefVSR：拿细节参考图把视频放大到 2K</strong></p>
-<p>更新：团队公开超分适配器及配套上采样器，两步把低清视频放大到 2K，可接最多四张参考图。模型卡提供浏览器演示和作者仓库的 ComfyUI 工作流，后者需要 MiniMax H3 Ref2VA 底模。作者在 Linux 单卡上测一段 121 帧的 480p→2K 视频，峰值约 19.2 GiB 显存、50.2 GiB 主机内存；Windows 支持仍是实验性的。</p>
-<p>怎么试：适合补回产品视频里糊掉的图案或材质。先拿一小段带刻字或织纹的视频，对比加不加参考图时细节是否稳定，尤其看转动后字有没有变。权重受 MiniMax H3 社区许可约束，本次发布注明仅供研究和演示，不可商用。</p>
-<p>来源：<a href="https://huggingface.co/TaoLiveAIGC/TaoMate-RefVSR">模型卡、工作流与实测</a></p>
-<p><strong>2. 混元 PolyGen 3.0：可指定低模面数，也能接现成高模</strong></p>
-<p>更新：腾讯云开放 PolyGen 3.0 的图片转低模、高模转低模接口，可选三角面或四边面，目标面数最高 6 万。已有云端接口，未见可下载的 3.0 权重。</p>
-<p>怎么试：拿同一个带薄片、镂空或硬边的模型在两档面数下对比。进 Blender 看外轮廓、孔洞和转折处的布线，比只看面数更容易判断这一步能省多少手工重拓扑。</p>
-<p>来源：<a href="https://cloud.tencent.com/document/product/1823/141534">腾讯云高模接口</a> · <a href="https://cloud.tencent.com/document/product/1823/141535">图片接口</a></p>
-<p><strong>3. Matilda Quokka 1：40B 图文推理模型有官方 GGUF</strong></p>
-<p>更新：Maincode 放出 Apache 2.0 权重，支持图文输入、文字输出。官方 GGUF 由语言主文件和单独的视觉投影文件组成；文档给的是带 Quokka 架构补丁的 llama.cpp，也提供 CPU 容器。</p>
-<p>怎么试：想比较本地模型看截图的水平，挑一张有小字和图层列表的界面，让它逐项定位并转录。先用短上下文测图文，视觉文件和上下文缓存都占空间，别拿主权重文件大小当显存需求。</p>
-<p>来源：<a href="https://huggingface.co/Maincode/Matilda-Quokka-1-40B">主模型卡</a> · <a href="https://huggingface.co/Maincode/Matilda-Quokka-1-40B-GGUF">官方 GGUF 与推理说明</a></p>
-<p><strong>4. WorldSeek-Embedding-Mini：图片和文字可以共用一套本地索引</strong></p>
-<p>更新：约 4.39 亿参数，同一个模型接收图片、文字或两者组合，输出 768 维向量。作者提供 vLLM、llama.cpp 和 ONNX 包，覆盖桌面 CPU、DirectML 及指定的高通 Android NPU。权重标为 Apache 2.0，作者另注明使用还受上游 Gemma 使用政策约束。</p>
-<p>怎么试：给素材库做离线语义检索，可以先用一小批图测「深色骨质、银边、蓝色微光」这样的组合词，看前 10 张能否同时命中材质和颜色。作者的跨域测试里，小模型与大模型差距仍明显。</p>
-<p>来源：<a href="https://huggingface.co/WorldSeek-AI/WorldSeek-Embedding-Mini">模型卡及各端下载</a></p>
-<p><strong>5. Tela 0.5.25：给 MiniMax H3 接上深度、姿态和边缘约束</strong></p>
-<p>更新：这个第三方 CUDA 推理引擎更新后可挂 H3 Fun ControlNet-Union v2，支持深度图、人体姿态和 Canny 边缘；同版修复了显存流式调度的问题。引擎源码采用 BUSL 1.1，权重另外下载并按各自许可使用。</p>
-<p>怎么试：已经在跑 H3 的话，可以用同一输入和种子对比开关深度约束，挑遮挡变化较大的几帧看前后层次有没有串。发布里的显存修复不等于所有设置都能在 16GB 跑。</p>
-<p>来源：<a href="https://github.com/sfumato-ai/tela/releases/tag/v0.5.25">版本发布说明</a> · <a href="https://github.com/sfumato-ai/tela">引擎许可与使用说明</a></p>
-<p><strong>6. SANA-Video 2.5：同步立体声音画，放出 4 步和 8 步推理档</strong></p>
-<p>更新：NVIDIA 等团队提供基础权重、少步蒸馏权重和推理代码，输出 1344×768、5–15 秒的视频及立体声。官方有在线演示；少步权重和音频 VAE 受 MiniMax H3 社区许可约束。</p>
-<p>怎么试：可以用同一个动作测试 4 步和 8 步，比如物体落在木桌上，逐帧看接触时刻与声响对没对齐。论文的少步速度是在 GB200 上测的，先看演示比按这个数字估桌面卡快慢更靠谱。</p>
-<p>来源：<a href="https://nvlabs.github.io/Sana/docs/sana_video25/">官方文档、权重和演示</a></p>
-<p><strong>7. 混元 ASR 3.0 的字幕接口支持中英混说与方言</strong></p>
-<p>更新：腾讯云媒体处理可以用 Hy ASR 3.0 跑异步字幕，支持混说、热词和说话人区分，文档列出粤语、东北话、四川话等方言。可从腾讯云控制台发起，不是下载权重离线转写。</p>
-<p>怎么试：用一段带产品名、人名和英文缩写的会议录音，分别跑有无热词表两遍，看看专有名词少错了多少，再看它有没有把普通词误改成热词。</p>
-<p>来源：<a href="https://cloud.tencent.com.cn/document/product/862/135605">腾讯云接入文档</a></p>
-<p><strong>8. Seedance 2.6 有了 ComfyUI 官方模板，首尾帧可以一起接</strong></p>
-<p>更新：官方给出文生视频、图生视频、参考生成和视频编辑四套模板。图生视频可单接首帧，也可接尾帧固定终点；文档要求 0.49.3 或更新版本。它是联网付费的 Partner Node，本地运行工作流也会调用外部模型。</p>
-<p>怎么试：要在两张已定稿画面之间做转场，直接把两张接进首尾帧，比在提示词里复述终点构图更好验证。先出短片，看中间有没有变形，再决定是否上更长时长或 4K。</p>
-<p>来源：<a href="https://docs.comfy.org/zh/tutorials/partner-nodes/bytedance/seedance-2-6">ComfyUI 官方模板与使用文档</a></p>]]></description>
 </item>
 </channel>
 </rss>
