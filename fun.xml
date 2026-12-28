@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-28</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 02:22:02 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 赛车游戏的数据曲线，直接浮在三维赛道上</strong></p>
+<p>《Assetto Corsa》原版的遥测插件 Telemetrick 1.74 于 11 月末加入交互式三维查看器，12 月 5 日更新稳定版安装包。它能把速度、油门、转向等曲线叠在模拟赛车的行驶路径上，按距离对照两圈的记录，还能统计滑行和全油门的比例。内置 acViewer 不依赖另装 MoTeC；现行安装要求 Content Manager 和 CSP 0.2.9 或以上，下载需登录 OverTake。</p>
+<p>入口：<a href="https://www.overtake.gg/downloads/assetto-corsa-telemetrick.73265/updates">更新与下载</a></p>
+<p><strong>2. 把电脑桌面直接放在手机浏览器里操作</strong></p>
+<p>开源远程桌面 Glass 可在 Windows、macOS 或 Linux 上运行主机端，通过手机、平板或任何兼容浏览器访问画面。12 月 26 日的 0.27.3 加入触控网络中断时的输入通道自动恢复。作者展示低延迟方案，实际延迟取决于设备和网络；跨网访问时要使用自身受信任的连接，不暴露控制端口。Windows 本期安装包尚未代码签名。</p>
+<p>入口：<a href="https://github.com/Ntarasiuk/glass">项目说明及版本</a></p>
+<p><strong>3. 上海人民广场馆的一整座美洲古代文明大展</strong></p>
+<p>上博《世界树之巅》于今年 7 月开展，将延续至 2027 年 11 月 14 日，汇集 1129 组、近 3000 件文物。一、二楼以中美洲宇宙观为主线，三楼展示安第斯文明金银工艺。特别适合对照不同文明的兽形雕塑、象形文字、黄金器与纹样，不用出国就能集中看到大量实物。</p>
+<p>入口：<a href="https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/E00004238">馆方展览详情</a></p>
+<p><strong>4. 《流放之路 2》结束两年抢先体验，正式开放免费游玩</strong></p>
+<p>12 月 11 日，Grinding Gear Games 发布 Path of Exile 2 1.0，六章主线完整开放，并新增两个职业、挑战赛季及大量独特装备和辅助技能石。值得重新看看武器机制、技能组合与装备词缀如何相互作用；之前的抢先体验角色仍可访问，开发者建议新建角色体验正式版内容。</p>
+<p>入口：<a href="https://pathofexile2.com/en/community/post/93">官方正式版 FAQ</a></p>
+<p><strong>5. 悬空处不打印支撑，先拿夹具把已经打印的零件翻过来</strong></p>
+<p>Elevator Labs 的 12 月制作实验采用两阶段 FDM 打印：先把模型的一部分打印出来，翻转后用专用夹具精确固定，再继续打印剩余结构。配套 Blender 插件能协助生成夹具，最终无需把两个部分粘接。演示值得研究的是打印方向改变后，原本下垂的曲面如何获得更干净的表面；实际操作需要可靠的定位和喷头避让。</p>
+<p>入口：<a href="https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/">制作视频与介绍</a></p>
+<p><strong>6. 云南瀑布上空，一整晚的流星汇聚到同一个方向</strong></p>
+<p>NASA 12 月 27 日的天文每日一图采用摄影师 Luo Hongyang 于 14—15 日拍摄的多张曝光，合成记录超过百颗双子座流星，前景为云南 Mangyu 瀑布。原图左下还有猎户座，天空中的轨迹延长后几乎汇聚于双子座辐射点。页面可以在原图与标注图之间切换观察。</p>
+<p>入口：<a href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/">高清原图和标注</a></p>
+<p><strong>7. iPhone 上的一个文件管理器，能处理 RAW、压缩包和 CAD 图</strong></p>
+<p>FileBox 今年推出后持续加入工具，12 月更新包括超长网页截图自动分段、后台 Wi-Fi 传输和图像角度标注。它可访问 Files 中授权的目录，批量改名、解压 7z/RAR、查看多种 RAW 格式和离线 DWG/DXF。对手机上处理杂格式文件很方便；部分能力需内购。</p>
+<p>入口：<a href="https://apps.apple.com/us/app/filebox-file-manager-vault/id6765818194">App Store 功能及更新</a></p>
+<p><strong>8. 网页里的一朵云，可以钻进去看它的截面</strong></p>
+<p>Cloud Lab 是 12 月公开的实时 WebGL 2 体积云渲染器。浏览器中的调参面板可以改变云团密度、侵蚀、太阳角度、光束和风向，并保持云团随机种子不变。检查面板会把复杂成像过程分为几何、密度和光照等阶段，也能让相机进入云内部。渲染引擎公开在 GitHub，可以查看算法和静态网站接入方法。</p>
+<p>入口：<a href="https://tympanus.net/codrops/discover/cloud-lab/">交互工作室与代码入口</a></p>
+<p><strong>9. 手机摄像头自己从机身伸出来，还能转动云台</strong></p>
+<p>荣耀 8 月正式发布 Robot Phone，把电动机械云台直接整合进机身，主摄采用 2 亿像素、1/1.28 英寸传感器，能自动追踪拍摄对象并转动镜头。值得看它与普通手机光学防抖的区别：镜头组件不仅能补偿小幅抖动，还能改变实际朝向，代价是更复杂的机身机械结构。</p>
+<p>入口：<a href="https://www.honor.com/global/news/honor-robot-phone-launch/">官方构造与演示</a></p>
+<p><strong>10. 自行车的碳纤维车架，是先编织纤维管再包到蜡模上的</strong></p>
+<p>TIME Bicycles 6 月公开斯洛伐克工厂参观视频：多种纤维编成中空管，套在内侧的蜡模上，再进行树脂传递模塑。蜡模熔出后可以回收，车架部件最终对齐、粘接、涂装和质检。视频有详细章节，从编织到成品三十多分钟，尤其值得看何时决定纤维方向与厚度。</p>
+<p>入口：<a href="https://global.timebicycles.com/blogs/journal/time-factory-tour-only-one-brand-makes-bicycles-like-this">工厂视频和时间轴</a></p>
+<p><strong>11. 城市建造游戏取消了固定地块格子，让建筑跟着道路长</strong></p>
+<p>Citystate Metropolis 于 12 月 10 日在 Steam 抢先体验。可以自行定义建筑占地、退界距离、层数、色彩与停车位，用非网格分区和曲线路网组织街区，建筑则由程序生成。已包含预算、经济和交通模拟，铁路和地铁仍在正式版规划中。相比现成建筑模块，值得尝试不同城市形态对房价、交通和产业布局的影响。</p>
+<p>入口：<a href="https://store.steampowered.com/app/2828020/Citystate_Metropolis/">官方玩法与现阶段功能</a></p>
+<p><strong>12. 墨西哥街头手绘招牌，被完整搬进了食品包装设计</strong></p>
+<p>设计工作室 Wedge 12 月分享了 Ojalá 冷冻食品项目，邀请瓦哈卡的第三代招牌画师 Giovanni Bautista 手画商品名、食物和原料插图。画师把不同版本扫描交给团队，团队在包装上测试字形、比例和构图，再反馈给画师。看原稿和最终盒装的对照尤其有意思，不规则的笔画和阴影如何在统一系统中保留下来。</p>
+<p>入口：<a href="https://www.wedge.work/projects/ojala">工作室完整案例</a></p>
+<p><strong>13. 这个 USB 示波器可以在 16bit 精密测量和 500MHz 高速测量之间切换</strong></p>
+<p>Pico Technology 今年推出 PicoScope 5000E 系列，主打四通道真实 16bit 采样，最高 200MHz 带宽与 2.5GS/s 采样率；Plus 高速档切换为 8bit 后最高 500MHz、5GS/s，并有 2GS 捕获存储。厂商标称底噪低于 22 微伏 RMS。它不带传统的大屏幕控制面板，而把波形分析放在 Windows、macOS 或 Linux 电脑上，兼顾微小信号和高速信号的观测。</p>
+<p>入口：<a href="https://www.picotech.com/library/news/product-news/picoscope-5000e-series-worlds-first-4-channel-16-bit-oscilloscope">厂商规格及设计</a></p>
+<p><strong>14. 把 PDF 的左右对页并成一张 A3，仍保持原大小</strong></p>
+<p>开源 PDF 工具 Open PDF Studio 24 日发布 v2026.52.7，新增面对页打印模式：两张 A4 纵页可以无缝合成一张横向 A3，封面也可单列。它还提供形状标注、测量、文档编辑等功能，新版改善了其他编辑器写入的旋转标注兼容性。适合检查册页的跨页效果，作者已测试另存 PDF，实体打印尚待验证。</p>
+<p>入口：<a href="https://github.com/OpenAEC-Foundation/open-pdf-studio/releases">稳定版及下载</a></p>
+<p><strong>15. 距今约一万五千年的小泥偶，还能找到小孩子的指纹</strong></p>
+<p>11 月发表在 PLOS ONE 的研究分析了纳图夫文化三处遗址的泥塑残件，其中包括人形、鸟类和瞪羚。研究者测量泥土表面残存指纹的脊线间距，推测从儿童到成年人都参与过制作。一件泥塑上甚至保留重叠的不同年龄指纹。论文可直接看实物显微照片和指纹测量图，感受古人如何以微小的细节表达动物与人物。</p>
+<p>入口：<a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0360388">开放论文与原始图像</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-27</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-27</guid>
 <pubDate>Sun, 27 Dec 2026 02:15:22 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 在浏览器里，从雪站走到霍格沃茨礼堂</strong></p>
 <p>Hyperbond 的 12 月网页实验用 Three.js 搭出一小段城堡路线：可以从霍格莫德站步行进礼堂，也可以骑扫帚从空中绕过去。它的看点是同一座城堡换两种视角之后，原本只负责引路的塔楼怎么变成了方向标。项目页同时给试玩入口和制作记录。</p>
 <p><a href="https://www.callmesensei.app/experiments">实验室原页，选第 004 项</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-21</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-21</guid>
-<pubDate>Mon, 21 Dec 2026 02:51:23 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 这枚自制镜头靠拉扯硅胶来对焦</strong></p>
-<p>Snappiness 用透明硅胶浇了一枚镜片，再用 3D 打印机构拉紧或放松边缘，改变表面弧度。视频后段能看到它真的在相机上切换远近焦点，画面还带着一层雾。最有意思的是看对焦环带动硅胶变形，和普通镜头前后移动镜组完全是两回事。</p>
-<p><a href="https://www.youtube.com/watch?v=C0heNYbhG3s">作者制作视频</a></p>
-<p><strong>2. 游戏突然卡一帧，Stuttometer 把当时的系统事件并排摆出来</strong></p>
-<p>这个 Windows 开源工具能把帧间隔、音频断续、磁盘 I/O 和显存换页放在同一条时间轴上。平均帧率挺高却偶尔顿一下的时候，可以专看那一帧前后同时发生了什么，比靠一张 FPS 曲线猜原因有用。</p>
-<p><a href="https://github.com/xdr0p/stuttometer">项目与下载</a></p>
-<p><strong>3. 上图东馆把十二种《西厢记》插图摆到一块</strong></p>
-<p>《镌史绘风》展出五代至清中期的古籍版画，上海图书馆东馆展至 2027 年 2 月 21 日。可以先看《西厢记》：同一部戏换了刻工和版本，人物怎么站、场景从哪儿切开、文字留多少位置，都能看出两版有多不一样。</p>
-<p><a href="https://www.library.sh.cn/article/101637">上海图书馆展览介绍</a></p>
-<p><strong>4. 《ARC Raiders》加了一种玩家打不到彼此的地图条件</strong></p>
-<p>12 月更新把 Ceasefire 放进地图轮换：玩家之间不能造成伤害，ARC 敌人的威胁更高，搜刮目标还是共享的。有意思的是撤离玩法还在，只是路上碰见陌生玩家时，抢不抢同一个目标、要不要顺手一起打机器，变成了另一套问题。</p>
-<p><a href="https://arcraiders.com/news/live-update-2-9-0">官方更新说明</a></p>
-<p><strong>5. 全汉把备用电池直接塞进了 ATX 电源</strong></p>
-<p>EnerXCube 有 450W 和 550W 两款，把 115.2Wh 磷酸铁锂电池集成在电源壳里，还留了一个最高 65W 的 USB PD 口，断电时可给兼容的显示器供电。这个口子比功率数字更有意思：主机撑住了，屏幕也得亮着才好存东西关机。</p>
-<p><a href="https://www.fsp-group.com/en/news-227.html">全汉发布说明</a></p>
-<p><strong>6. 下一张图，得把挡在前面的玻璃打碎才看得见</strong></p>
-<p>Codrops 的《Breaking Glass Transitions》把网页换图做成玻璃碎裂。点开试一下，留意破裂中心、碎片飞散和下一张图出现的先后顺序；它们挤在很短的时间里，切换却还能看清谁在前谁在后。</p>
-<p><a href="https://tympanus.net/Demos/BreakingGlassTransitions/">浏览器演示</a></p>
-<p><strong>7. 重庆一座亭子的岩层纹，其实是泡沫切割留下的</strong></p>
-<p>HCCH 做的 Roof for Looking Out 用几组错开的轻质泡沫顶板做出悬浮的岩片。热丝切割本来会留下一条条平行沟纹，他们索性把刀路留着。建议从俯拍换到顶棚下面的近照，看同一排纹路怎么从地层变成阴影。</p>
-<p><a href="https://parametric-architecture.com/hcch-roof-for-looking-out-pavilion/">项目照片与制作说明</a></p>
-<p><strong>8. 纽约把城市档案做成了能翻原件的在线展</strong></p>
-<p>Remember NYC 收进百余件市档案馆和图书馆材料，按城市怎么建起来、谁成了纽约人等线索组织。可以从隧道施工的老照片进去，看工人的尺寸如何衬出圆形构件有多大；原始工程记录比一张地标宣传照有意思。</p>
-<p><a href="https://remembernyc.nyc/">纽约市档案馆在线展</a></p>
-<p><strong>9. 有人给世嘉 Mega Drive 做了一台顶盖式 DVD 扩展</strong></p>
-<p>Throaty Mumbo 先用带 USB 的第三方卡带试通画面，最后把光驱和负责处理数据的小板装进一套顶开式外壳，让视频走老主机原有的扩展口输出。成品最妙的是外形：摆在主机旁边，看着像当年真的出过这件配件。</p>
-<p><a href="https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/">制作过程与原视频</a></p>
-<p><strong>10. Hitokara 给 Apple Music 的日语歌词标假名</strong></p>
-<p>这款 App 能在汉字上标假名或罗马音，逐词高亮，歌词还可按每首歌以 0.1 秒为单位校时。Apple TV 开着时，同一 Wi-Fi 里的朋友能拿自己的设备点歌；MV 作背景是付费功能。想试就挑一首平时会卡在汉字读音上的歌。</p>
-<p><a href="https://apps.apple.com/us/app/hitokara-music-video-karaoke/id6825262422">App Store</a></p>
-<p><strong>11. 在 Windows 上把游戏和音乐拖去不同的输出设备</strong></p>
-<p>AudioFork 0.2.0 把正在播放的程序和输出设备放在同一个拖拽界面，新增全局热键和便携版。比如把语音留在耳机里、音乐送去桌面音箱，还能在同一页看各自音量，省得每次去多层设置里改。</p>
-<p><a href="https://github.com/VimukthiPramudantha/audiofork/releases">作者发布页</a></p>
-<p><strong>12. NASA 用动画画出太阳系外缘的褶皱</strong></p>
-<p>IMAP 任务的首批观测显示，日球层外缘可能有随时间变化的波纹状结构。NASA 放出 4K 解释动画，可以看它怎么把看不见的粒子观测映射回边界；片里这层轮廓是数据可视化，不是探测器拍到的一张照片。</p>
-<p><a href="https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/">NASA 科学可视化工作室</a></p>
-<p><strong>13. Fender 把 Precision Bass 缩到三根弦、一个旋钮</strong></p>
-<p>Fender 与 Loog 合作的短琴有 20.6 英寸弦长，一个拾音器和一个控制旋钮。好玩的是看他们把经典 P Bass 的轮廓留住了哪些：琴体缩了一圈，手伸得没那么远，琴桥、琴头和护板却一眼还能认出来。</p>
-<p><a href="https://www.fender.com/products/fender-x-loog-75th-p-bass-3-string-childrens-guitar">Fender 产品介绍</a></p>
-<p><strong>14. 《怒首领蜂》让十个人一起打弹幕，试玩版也能进</strong></p>
-<p>《DoDonPachi Resurrection Reignite》1.3.0 加入 Black Label 和辅助模式，并把最多十人同场的 Shmup Royale 放进 Steam 试玩版。这个系列平时是一个人背弹幕节奏，值得进试玩看它怎么把原本的单人压力分给一屋子人。</p>
-<p><a href="https://www.cave.co.jp/press-release/en/20261217_01_en.pdf">CAVE 更新公告</a></p>
-<p><strong>15. 香港 M+ 把走路、坐下和吃饭做成了可玩的设计展</strong></p>
-<p>《Design Ah!》源自 NHK 节目，用 21 站拆开十种日常动作，展至 2027 年 1 月 10 日。官网先看 plaplax 的《In the Mood for Being Food》现场照：这展不是按椅子、餐具一件件陈列，而是从人如何动手和移动来组织。</p>
-<p><a href="https://www.mplus.org.hk/en/press/mplus-presents-the-interactive-family-friendly-special-exhibition-design-ah-this-saturday/">M+ 展览介绍与现场照</a></p>]]></description>
 </item>
 </channel>
 </rss>
