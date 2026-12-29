@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-29</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 02:16:45 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 把 Arduino 开发板装进一台带键盘和摄像头的袖珍 Linux 电脑</strong></p>
+<p>M5Stack 12 月公开 Cardputer x Arduino UNO Q，把运行 Linux 的四核 Cortex-A53 与实时控制 MCU 放进同一台手持设备。套装有 2GB 内存、16GB eMMC、1.9 英寸屏、46 键键盘和 800 万像素摄像头。既能编写应用，又能接传感器和外设做便携测试终端。目前开放候补登记，计划 2027 年第一季度预售、第二季度发货。</p>
+<p>入口：<a href="https://m5stack.com/cardputerunoq">产品与开发资料</a></p>
+<p><strong>2. Windows 上的 HDR 图片查看器，能把亮度读数和色域直接画出来</strong></p>
+<p>HDRImageViewer 12 月 19 日发布 2.0，用 Rust 重写，HEIC、AVIF 可直接把图像数据上传 GPU，Apple 与 ISO gain map 也在 GPU 上重建。能比较 SDR、HDR 显示方式，查看像素亮度、色域，批量导出不同 HDR 格式。适合分辨照片高光信息究竟是文件里就有，还是显示映射的结果。2.x 便携版需要 Windows 11 24H2 及相应 Windows App Runtime，安装包未签名。</p>
+<p>入口：<a href="https://github.com/linyusenzz/HDRImageViewer/releases">版本与下载</a></p>
+<p><strong>3. 上海展览：从穿孔卡片到早期 iMac，看看计算机怎样改变设计</strong></p>
+<p>西岸美术馆与蓬皮杜中心合作的《计算万千世界》梳理 75 年的数字创作史，展品包括 Archigram 1964 年的计算机城市方案、Manfred Mohr 1990 年的算法版画、1997—1998 年的早期 iMac，以及由数字制造技术产生的家具。把硬件、图像与建筑放进同一条历史脉络很有意思。展厅 3，龙腾大道 2600 号，展至 2027 年 2 月 14 日。</p>
+<p>入口：<a href="https://wbmshanghai.com/zh-hans/exhibition/1615-event-computer-worlds">馆方展览详情</a> · <a href="https://wbmshanghai.com/zh-hans/article/1830-article-computer-worlds">策展文章</a></p>
+<p><strong>4. 《空洞骑士：丝之歌》的海上冒险已经免费开放</strong></p>
+<p>Team Cherry 12 月 11 日上线 Sea of Sorrow 免费内容更新。大黄蜂可以探索岛屿、海底洞穴和新区域，并取得新的纹章、工具，体验新任务和首领战。第二幕中段即可尝试寻找入口；12 月 22 日又宣布 2027 年推出第二个免费扩展 Steelslayer。</p>
+<p>入口：<a href="https://www.teamcherry.com.au/blog/sos-release">更新与入口说明</a> · <a href="https://www.teamcherry.com.au/blog/holiday2026">后续扩展公告</a></p>
+<p><strong>5. 乐高钟楼的时针和分针，由一个 3D 打印齿轮箱驱动</strong></p>
+<p>12 月公布的 LEGO Icons Clock Tower 11391 共 3264 件，钟楼顶部的时钟通过隐藏拨盘带动内部打印齿轮机构。三栋相连建筑还设计了螺旋楼梯、建筑师工作室和互动烤箱。比起建筑外观，更值得注意的是乐高如何将传统塑料积木与可运动的增材制造组件放进同一套产品。官方计划 2027 年 1 月 4 日全面开售。</p>
+<p>入口：<a href="https://www.lego.com/en-id/aboutus/news/2026/december/new-lego-icons-clock-tower">官方展示图与结构说明</a></p>
+<p><strong>6. 一台喷墨打印机，在显微镜下像一排微型喷泉</strong></p>
+<p>2026 年 Nikon Small World 显微摄影冠军 Ole Bielfeldt 改装了打印机，让打印头固定、纸张移动，再用显微物镜和极短的闪光曝光凝固飞行中的墨滴。他解决的主要难题是焦平面只有很窄一层，打印头一移动便很难对准；获奖照片能看到一列列喷头和墨珠之间的距离。10 月公布的获奖作品还包括跳蛛身上的花粉、神经细胞等。</p>
+<p>入口：<a href="https://www.prnewswire.com/news-releases/52nd-annual-nikon-small-world-competition-winner-turns-an-inkjet-printer-into-an-unseen-landscape-302913208.html">尼康公布获奖照片及拍摄过程</a></p>
+<p><strong>7. 把 iPhone 相机的虚拟拨轮做得像真正的机械按钮</strong></p>
+<p>(Not Boring) Camera 12 月的 1.66 版增加快门拨轮、自定义旋钮分配和双指变焦。它本来就用可定制的 3D 界面、触觉反馈、动态光照和声音模拟操作实体相机，支持手动曝光、对焦峰值、直方图和 LUT。尤其值得看这种拟物设计如何通过反馈让触屏操作更明确。免费下载安装，部分功能需内购。</p>
+<p>入口：<a href="https://apps.apple.com/us/app/not-boring-camera/id6737783441">App Store 与更新记录</a></p>
+<p><strong>8. 在网页上写一个字，笔画就变成了地形</strong></p>
+<p>Piers Cowburn 的 Topography 在 12 月的 Codrops Discover 推荐中亮相。字形和画笔轨迹会改变层叠地形的高度，再把水面、小村庄和天气放入场景。把排版或随手涂鸦变成地貌剖面，是个少见的二维输入和三维空间互相转换的交互实验。</p>
+<p>入口：<a href="https://typo.toys">交互项目</a> · <a href="https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/">作品展示</a></p>
+<p><strong>9. 椅子下面多出一层书架，却与椅背、座面一次打印成形</strong></p>
+<p>Pablo Castillo 的 Kino Chair 获得 2026 Dezeen Awards 座椅设计奖。制造商 Decibel 用大型机器人逐层打印整个形体，座垫下方的结构向前伸出形成置物层。成品有可见层纹，当前销售页标注为增强型再生 PETG 版本。产品图和制造过程展示了增加一层功能如何改变支撑结构，而非简单多装一个搁板。</p>
+<p>入口：<a href="https://decibelmade.com/editions/kino-chair/">椅子与制造过程</a> · <a href="https://www.eina.cat/en/blog/pablo-castillo-wins-dezeen-award-2026-3d-printed-chair">获奖消息</a></p>
+<p><strong>10. 在被淹没的地球上，给自己的基地搭建自动运输网络</strong></p>
+<p>生存建造游戏 The Last Caretaker 12 月 17 日推出 8.0 Project Crossing。除了自己建造、命名和连接传送门，新信号模块、传感器和数据货运模块可以组成自动控制系统，让物资按需求在机器之间流动。新的试玩版也增加了三处探索点及船只探索内容；主游戏仍处抢先体验阶段。</p>
+<p>入口：<a href="https://thelastcaretaker.game/news/2026-12-17-one-year-ten-major-updates-25-million-hours-played/">官方更新介绍</a> · <a href="https://steamcommunity.com/app/1783560/allnews/?l=english">完整更新内容</a></p>
+<p><strong>11. 159 年前的巴黎世博会，可以借当年的立体照片重新走一遍</strong></p>
+<p>EPFL 与 MIT、巴黎大学等合作的 Stereo Spectacular 于 11 月 25 日在法国国家档案馆展出。项目将约 500 张恢复的立体照片按历史地点放回世博会平面图，观众利用主动式 3D 眼镜和空间鼠标从原拍摄位置观察场景。页面有项目图示；特别之处在于它利用了维多利亚时代早已存在的双视点摄影，而不是把历史照直接转换为任意三维布景。</p>
+<p>入口：<a href="https://www.epfl.ch/labs/emplus/stereo-spectacular-paris-universal-exposition-1867/">实验室项目介绍</a> · <a href="https://www.epfl.ch/labs/emplus/news/">展览记录</a></p>
+<p><strong>12. 手持雷达扫描墙面，输出埋藏物体的三维图像</strong></p>
+<p>博世 10 月发布 EXPERT D-TECT18V-200-17C 墙体及地板扫描仪，雷达可探测木龙骨、钢材、含水塑料管和带电导线等，在适用材质中标称探测深度达 7.5 英寸（约 19 厘米）。结果可截图并通过 USB-C 或 SD 卡导出。与只显示一个指示灯的探测仪相比，三维输出让位置和深度更直观；具体精度仍受墙体材料及埋设方式影响。</p>
+<p>入口：<a href="https://pressroom.boschtools.com/press-releases?item=122739">博世新品发布</a></p>
+<p><strong>13. 把旧交通卡、时钟和路标重新做成一组几何图形</strong></p>
+<p>巴西设计师 Estefan Richter 12 月的访谈展示了他近来的个人设计实验：重新设计纽约 MetroCard 等渐渐被数字支付替代的实体车票，把不同形式的表盘排列成动效，还将街头交通设施抽象成视觉符号。它们像一套从城市日用品提取出来的图形词汇，值得对照不同对象如何被简化成色块与线条。</p>
+<p>入口：<a href="https://estrichter.com/">设计师作品网站</a> · <a href="https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226">项目图集及访谈</a></p>
+<p><strong>14. 用一个图形界面管理 WinGet 软件和 GitHub 发布版本</strong></p>
+<p>Wingetix 12 月 22 日发布 1.3.2，围绕 Windows 的包管理器建立安装、更新与卸载界面，并可为单个程序设置使用独显或集显。项目也支持跟踪 GitHub 发布版本，适合那些没有内置更新程序的便携工具。新版加入系统选项面板和创建还原点按钮；软件包管理与系统调优可以分开使用。</p>
+<p>入口：<a href="https://github.com/joselyky/Wingetix/releases/tag/v1.3.2">开发者发布说明</a> · <a href="https://github.com/joselyky/Wingetix">开源项目</a></p>
+<p><strong>15. 地中海的海底地形、观测和海流数据，在同一颗地球上随时间变化</strong></p>
+<p>地中海科学委员会 CIESM 12 月 17 日上线免费开源的 PRISM 科学可视化平台。它允许在二维地图或三维地球上叠加海底地貌、海洋模型、测量记录和生物网络，查看时间变化；部分局部调查数据的分辨率可达 1 米。网站提供真实数据的操作演示，适合看看海洋科研数据如何被组织为可交互空间。</p>
+<p>入口：<a href="https://prism.ciesm.org/">平台入口</a> · <a href="https://ciesm.org/prismonline/">官方发布与演示入口</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-28</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-28</guid>
 <pubDate>Mon, 28 Dec 2026 02:22:02 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. XPPen 把 4K OLED 数位屏做成了一台 Windows 电脑</strong></p>
 <p>Magic Studio 16 本月面向海外推出，集成 Ryzen AI 7 350、32GB LPDDR5X、1TB SSD、15.6 英寸 4K OLED 与 16384 级压感笔。它还提供反向控制能力，可作为其他设备的投屏与手写输入端。值得比较独立画画和当副屏两种用法的衔接设计。</p>
 <p>入口：<a href="https://www.xp-pen.com/product/magic-studio-16.html">XPPen 产品页</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-22</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-22</guid>
-<pubDate>Tue, 22 Dec 2026 02:40:58 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 一个发夹，把手机正在播的歌戴到了头上</strong></p>
-<p>Brandy Li 给 AURA 做了一副像鸟翅的 3D 打印外壳，里头是 1.47 英寸触屏、蓝牙和运动传感器。它能显示 iPhone 的歌曲名与进度；切到电子宠物，点头和歪头会让屏里的鸟做不同反应。作者把外壳文件和演示放在同一页，值得看她怎么把电路板藏成一件饰品。</p>
-<p><a href="https://art.hackster.io/lsw031105guge-bit/building-an-interactive-smart-hair-clip-with-xiao-nrf52840-a73904">作者图解与演示</a></p>
-<p><strong>2. Windows 桌面上的文件，可以像浏览器标签一样分组</strong></p>
-<p>DesktopShepherd 把图标收进可拖动的盒子。一个盒子可以直接显示下载目录，另一个可以只展示本周改动过的大文件；盒子叠起来就变成标签页。比把文件再搬进一层文件夹省事，尤其适合临时素材很多的桌面。</p>
-<p><a href="https://github.com/radioactivetoy/DesktopShepherd">项目与操作演示</a></p>
-<p><strong>3. 到上海看书籍装帧，别只看封面</strong></p>
-<p>华东书籍设计双年展暨上海书籍设计艺术展在杨浦周家嘴路 3678 号、中国近现代新闻出版博物馆三楼，展至 2027 年 2 月 28 日。馆方页面有展厅图，也提到《江南文人画史》和《弦索遗韵》两本书的装帧分享；可以从书脊、纸张和打开后的跨页去看，有些设计单拍封面根本讲不清。</p>
-<p><a href="https://www.publishingmuseum.net/exhibition/179.html">馆方展讯与现场图</a></p>
-<p><strong>4. 《BeamNG.drive》让一条山路有好几种打滑的方式</strong></p>
-<p>0.41 加了一张 4×4 公里的 North Cascades 地图，盘山公路会遇到压实雪、软雪、泥浆和黑冰。可以用同一辆车跑一次上山计时，再换重卡跑雪地送货：同一段弯，路面和载重都会改掉刹车的节奏。新地图目前仍在开发中。</p>
-<p><a href="https://www.beamng.com/game/news/blog/beamng-drive-v0-41/">官方地图和玩法视频</a></p>
-<p><strong>5. 七段数码管不发光，数字是转出来的</strong></p>
-<p>制作者 sjm4306 想把机械数字做到约两英寸高，用普通 0.4 毫米喷嘴打印，再用一只小步进电机驱动。过程里最有意思的是卡滞：原本每条色块都沿导轨滑动，缩小后阻力太大，他改成多数色块浮动、只让空间最紧的两条保留直接驱动。</p>
-<p><a href="https://hackaday.io/project/207671-smallest-3d-printed-mechanical-seven-segment-digit">作者的原型、照片与迭代日志</a></p>
-<p><strong>6. 离一颗小行星 17 公里，看它表面的碎石</strong></p>
-<p>欧洲空间局发布赫拉探测器的新照片，拍摄距离约 17 公里，每像素约 1.7 米。值得把图放大看明暗交界：整颗天体远看是块灰石头，轮廓放开以后能看见沿边缘凸起的块状地形。页面也给了双小行星远近比例的对照。</p>
-<p><a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion">欧洲空间局原图及说明</a></p>
-<p><strong>7. 测完光，直接在 iPhone 桌面给胶卷记一格</strong></p>
-<p>Analog Buddy 把手机测光和胶卷记账放在一起。实拍时能记相机、胶卷和帧号，也有不进应用就能推进帧号的交互小组件。换机身或者隔很久才冲洗时，能少做一道事后猜测：这张到底是哪支镜头、哪卷胶片拍的。</p>
-<p><a href="https://apps.apple.com/si/app/analog-buddy-film-camera/id6760268456">App Store 功能与版本说明</a></p>
-<p><strong>8. 法国旧地图可以折成一整排「假书」</strong></p>
-<p>法国国家档案馆展出的卡西尼地图，同一套图有上色、裱布、装盒，甚至印在丝绸上的版本。网页里一排 17 个伪装成书脊的盒子尤其好看：每个盒子装折叠成小块的地图，展开才看出这东西原本是整国尺度。</p>
-<p><a href="https://www.archives-nationales.culture.gouv.fr/evenements/la-carte-de-france-de-cassini-une-encyclopedie-du-territoire">档案馆藏品原图与展览说明</a></p>
-<p><strong>9. 新 iPad mini 的胶比以前好拆，但入口仍然是屏幕</strong></p>
-<p>iFixit 拆了今年的 OLED iPad mini。看屏幕胶剥开的那一段，比看维修分数直观：胶条更容易干净取下，里面电池也有可拉的胶条；想换电池仍得先过面板这一关。适合对比同样是薄平板，哪些地方其实有空间做得更好维修。</p>
-<p><a href="https://www.youtube.com/watch?v=MDp3X5CyMkM">iFixit 原始拆解视频</a></p>
-<p><strong>10. 拿电脑键盘弹几小节，录下来还能改音符</strong></p>
-<p>Windows 上的 OpenPiano 2.1 允许用键盘、鼠标或 MIDI 键盘弹奏。想把旋律接到别的软件就导出 MIDI，想直接留声音就导出 WAV；前者能改错音和时值，后者会把当前选的音色和音量一起录进去。</p>
-<p><a href="https://www.justagwas.com/projects/openpiano/">作者下载页与演示</a></p>
-<p><strong>11. 里希特把抽象画的纹理包到了整座建筑外面</strong></p>
-<p>多哈的里希特展亭 11 月揭幕。外墙图案取自他的抽象画，室内换成横向条纹画和镜面，中央天窗下还有一座条纹塔。建筑师的实景照片适合来回看：同一套细密颜色，放在平画、曲面和立体物件上，哪一种最容易让人看错尺度？</p>
-<p><a href="https://www.selldorf.com/news/doha-pavilion-gerhard-richter-opens">建筑事务所实景图</a></p>
-<p><strong>12. 邮轮不是从船头一路造到船尾，而是先浮起一大块</strong></p>
-<p>Disney Believe 的船厂记录拍到第一段巨型分段下水。甲板、隔墙和管线先在独立船段内建，再把船段拼成完整船体。看显得像一艘没头没尾的船那一幕，和港口吊装、水面的比例一对照，就明白船厂为什么会把排期按完整分段来排。</p>
-<p><a href="https://disneyparksblog.com/dcl/meet-the-disney-believe-the-next-disney-cruise-line-ship/">船厂照片及下水记录</a></p>
-<p><strong>13. 《无人深空》把十年版本变化做成了一趟远征</strong></p>
-<p>Hello Games 公布的周年远征从 12 月 23 日接棒，到 1 月 6 日。路线会穿过不同阶段的宇宙，串进当年开发的轶事，还能带走梁龙伙伴和金色经典飞船。它像一期能自己走进去的版本回顾；官方同页还放了一张玩家画的飞船爆炸图。</p>
-<p><a href="https://www.nomanssky.com/2026/11/holiday-expeditions-2026/">官方远征安排与社区作品</a></p>
-<p><strong>14. 一本档案小志，设计成了可以拆开的几页</strong></p>
-<p>新加坡美术馆的《How We Remember》展有一本 Pixie Tan 做的可拆小志。她把同一场研讨会的四段回应拆成可以单独拿出来看的页；想看纸本怎么让读者自行决定顺序，这比把一叠记录按日程装订更有意思。展览到 2027 年 4 月 18 日。</p>
-<p><a href="https://singaporeartmuseum.sg/art-events/exhibitions/how-we-remember/">馆方作品介绍与展览页</a></p>
-<p><strong>15. 在浏览器里，从雪站走到霍格沃茨礼堂</strong></p>
-<p>Hyperbond 的 12 月网页实验用 Three.js 搭出一小段城堡路线：可以从霍格莫德站步行进礼堂，也可以骑扫帚从空中绕过去。它的看点是同一座城堡换两种视角之后，原本只负责引路的塔楼怎么变成了方向标。项目页同时给试玩入口和制作记录。</p>
-<p><a href="https://www.callmesensei.app/experiments">实验室原页，选第 004 项</a></p>]]></description>
 </item>
 </channel>
 </rss>
