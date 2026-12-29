@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-29</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 01:10:08 GMT</pubDate>
+<description><![CDATA[<p><strong>1. SenseNova-U1.6：商汤图像模型新增 ComfyUI 本地权重与低步数 LoRA</strong></p>
+<p>更新：Comfy-Org 已提供 U1.6 的 BF16、INT8 ConvRot 检查点、8 步 LoRA、独立提示词增强模型以及文生图和图像编辑模板。原模型 Apache 2.0，在统一视觉架构中支持理解、生成、编辑，原生推理还有先生成信息图再检查并修改文字的能力。官方 Python balanced 配置建议 24GB 显存和 64GB 内存，该数字不是 ComfyUI 量化版的实测。</p>
+<p>怎么试：先用官方图像编辑模板测试一张有细节的产品图，要求仅改变指定材质。观察边缘、部件结构以及未修改区域的稳定性，再比较 8 步 LoRA 的质量和时间。原生自纠错可单独用官方运行时测试。</p>
+<p>来源：<a href="https://huggingface.co/Comfy-Org/SenseNova-U1">ComfyUI 权重及模板</a> · <a href="https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT">原始模型卡</a></p>
+<p><strong>2. Sage-NCP 9B Blender：专门写 Blender 建模脚本的开放模型</strong></p>
+<p>更新：书生系列近期开放 Sage-NCP 的多个 8.9B BF16 检查点，其中 Blender 版按文字描述输出 Blender 5.0 Python 脚本，生成真正的可编辑几何。发布方在 3DCodeBench 的 212 道任务中报告 173 道脚本执行成功，172 道产生有效几何；对照模型的采样与重试条件不同。Apache 2.0，提供 LMDeploy、Transformers、vLLM 示例；官方 LMDeploy 演示为单 H200，并未公布消费显卡峰值显存。</p>
+<p>怎么试：用同一段明确描述尺寸、倒角、孔位与部件关系的文字分别测试通用 Coding Agent 和 Blender 专用模型。除了脚本能否运行，还要比较零件结构、轮廓、可编辑性和细节是否符合描述。审阅代码后再在空场景执行。</p>
+<p>来源：<a href="https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender">Blender 版模型与 3DCodeBench 结果</a></p>
+<p><strong>3. MAGI-2 正式开放 482B 音视频同步生成权重</strong></p>
+<p>更新：Sand AI 28 日公开音视频生成模型 MAGI-2，约 482B 总参数、27B 激活，支持文字、首帧、图像及视频音频参考输入，16 步生成 540p 或 720p 视频与 44.1kHz 立体声音频。BF16 主干约 965GB，官方推理要求 8 张约 240GB 显存的 GPU，单卡峰值约 195GB。MAGI Community License 1.0 仅允许非商业用途，商业使用和利用输出训练其他模型需另行授权。</p>
+<p>怎么试：这是服务器级模型，先看官方样例及推理代码，重点比较不同视频参考条件下的动作和环境音是否协调；有对应机器的团队可做参考条件消融测试。不要按激活参数量估计整模型部署需求。</p>
+<p>来源：<a href="https://huggingface.co/sand-ai/MAGI-2">权重、许可与部署要求</a> · <a href="https://github.com/SandAI-org/MAGI-2">推理仓库</a></p>
+<p><strong>4. DT-OCR 1.0：0.8B 文档识别模型，输出可编辑文字与复杂表格</strong></p>
+<p>更新：蚂蚁数科公开基于 Qwen3.5 的 OCR 模型，识别中文、英文、公式及表格结构。Apache 2.0，官方 Transformers 示例支持 CPU 或 CUDA；完整 PDF 解析需另配 PP-DocLayoutV4 检测布局，通过 dtocr 输出 Markdown、HTML 表格、LaTeX 和 JSON。模型卡给出的权重内存约 1.7GiB，vLLM 示例另预留 6GiB KV 缓存，建议该配置使用 16GB 以上 GPU。</p>
+<p>怎么试：挑一页跨栏文档和一张含合并单元格的扫描表格，先运行自动布局，然后检查阅读顺序、数字、公式与合并单元格。若只想识别一块截图，可直接使用单区域推理。</p>
+<p>来源：<a href="https://huggingface.co/inclusionAI/DT-OCR-1.0">模型卡及运行配置</a> · <a href="https://github.com/ant-research/DT-OCR">完整文档解析代码</a></p>
+<p><strong>5. Uni-Merge 0.8B：把 16 个专项模型融合进不足 1GB 的 GGUF</strong></p>
+<p>更新：inclusionAI 发布多档基于 Qwen3.5 的模型融合权重。0.8B DomainMix 16in1 通过参数融合整合文字推理、OCR、GUI 定位等 16 个 Apache 2.0 专家模型，无额外训练及运行时专家路由。官方 Q4_K_M 文件 581.5MiB，图像投影器 195.5MiB，支持 llama.cpp；BF16 权重约 1.75GB，另有 Transformers、vLLM 入口。模型卡显示 MMBench-EN 从原始基座的 62.7 提升至 80.2。</p>
+<p>怎么试：适合实验离线、小体积的图片和文档分类助手。先用一组小图进行文字提取、简单图像推理和 JSON 分类，对照原始基座及单一 OCR 模型；融合后各专项能力并不等于独立专家的最高水平。</p>
+<p>来源：<a href="https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1">官方权重、GGUF 及评测</a> · <a href="https://arxiv.org/abs/2612.38977">融合技术论文</a></p>
+<p><strong>6. Uspace：一边读视频、一边复原空间，还能回答位置问题</strong></p>
+<p>更新：华中科技大学与小米研究团队公开 Uspace 的 4B 和 9B 模型及代码，基于 Qwen3.5，直接预测连续视频中每一帧的深度与相机位姿，并累积三维空间、回答空间问题。4B 版在 H100 实测每帧约 33ms，VSI-Bench 得分 74.2。Apache 2.0，含完整模型权重和推理脚本；消费卡速度及峰值显存未核实。</p>
+<p>怎么试：先在项目页观察相机转向后模型如何追踪先前见过的物体。再用自己拍摄的房间短视频运行 UspacePipeline，比较相机路径与深度输出，并测试物体暂时离开画面后的空间问答。</p>
+<p>来源：<a href="https://huggingface.co/Catalan258/Uspace-4B">4B 权重与示例</a> · <a href="https://github.com/H-EmbodVis/Uspace">代码</a> · <a href="https://h-embodvis.github.io/Uspace/">交互演示</a></p>
+<p><strong>7. Duo 1.2：数字角色可以边听边看、自然插话</strong></p>
+<p>更新：蚂蚁 inclusionAI 28 日更新全双工音视频世界模型 Duo 1.2，共享意图模型、语音识别器及编解码器，并推出 4 步 BF16 蒸馏与 FP8 量化生成模块。官方浏览器界面支持视频通话，可使用原创角色图像并实时交谈；vLLM-Omni 流式部署配置使用 8 张 NVIDIA GPU。代码 Apache 2.0，生成权重来自 MiniMax H3，需遵循权重随附的上游许可，具体商业条款尚未核实。</p>
+<p>怎么试：先看官方长时间生成展示，注意角色形象能否保持、打断发言时是否自然停下，以及面对摄像头物体提问时能否正确响应。模型包和配套组件体积较大，不宜视为单卡实时方案。</p>
+<p>来源：<a href="https://github.com/inclusionAI/Duo">官方代码及部署</a> · <a href="https://huggingface.co/inclusionAI/Duo-1.2-distill-quant">FP8 权重</a> · <a href="https://huggingface.co/inclusionAI/Duo-1.2-causal-base">基础权重</a></p>
+<p><strong>8. ComfyUI-ImageSequencer 1.1：大量批量出图可以断点续跑</strong></p>
+<p>更新：独立开发者发布 1.1.0 版批量出图节点包，新增可单独管理的提示词序列，从 TXT、CSV 或 JSON 导入，文生图与多参考图编辑可共用一个调度器。支持批量任务暂停并手动保存进度、恢复到下一张；另有对比查看、保留/重做/淘汰标记、计时和自定义存储命名。MIT，作者测试 ComfyUI 0.46—0.50，通过 Manager 安装。</p>
+<p>怎么试：用 10 张测试图和 10 条提示词运行批次，在第 4 张结束后保存断点，关闭再恢复，检查是否从第 5 张继续、命名和提示词是否对应。先用内置的原生节点例子验证调度，再接入自己的模型。</p>
+<p>来源：<a href="https://github.com/hermankwan/ComfyUI-ImageSequencer">源码和示例工作流</a> · <a href="https://www.reddit.com/r/StableDiffusion/comments/1yvn4tw/update_imagesequencer_v110_one_comfyui_batch/">作者版本说明</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-28</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-28</guid>
 <pubDate>Mon, 28 Dec 2026 01:54:23 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p>更新：作者使用 token 查询表探索稀疏模型，共 707.9M 参数，激活约 76.9M，在 RTX 5060 Ti 16GB 上训练。FP32 检查点约 2.8 GB（不是推理显存实测），作者标注 Apache 2.0，权重下载未独立核实。</p>
 <p>怎么试：关注其消融实验，以及与相同计算预算的稠密模型比较。目前属于早期研究。</p>
 <p>来源：<a href="https://huggingface.co/blog/arthu1/introducing-sunlight">作者博客</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-22</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-22</guid>
-<pubDate>Tue, 22 Dec 2026 01:53:16 GMT</pubDate>
-<description><![CDATA[<p><strong>1. FineRich：读图表小字，还能给出答案在图上的位置</strong></p>
-<p>更新：蚂蚁 inclusionAI 的视觉语言模型把识别、定位和表格解析放到一起做。论文给出 4B、8B、27B 三档；27B 原始权重标注 Apache 2.0，社区已有各档 GGUF。不同档位的授权以对应模型卡为准。</p>
-<p>怎么试：拿年报里一张跨列表格试：让模型读一个带单位的数字，同时标出它对应的单元格。答案看似正确时，坐标能帮你查出它是否读串了列。</p>
-<p>来源：<a href="https://arxiv.org/abs/2612.11339">官方论文</a> · <a href="https://github.com/inclusionAI/FineRich">评测代码</a> · <a href="https://huggingface.co/inclusionAI/finerich_27B">原始 27B 权重</a> · <a href="https://huggingface.co/bartowski/models?search=finerich">社区 GGUF 列表</a></p>
-<p><strong>2. ActionMeshV2：让现成 GLB 跟着视频里的动作走</strong></p>
-<p>更新：Meta 的研究版接受视频与现成网格或 3D 高斯；使用自己的 GLB 时，保留网格拓扑、UV 和贴图。也可以只给视频，让系统先从首帧生成资产再驱动。作者给出下载权重、命令行和低显存模式；权重限非商业研究。</p>
-<p>怎么试：拿一件已有贴图的软质道具和一段弯折视频试。重点看大幅形变时纹理会不会撑开、薄边会不会穿插，评估生成结果能不能拿来当动画草稿。</p>
-<p>来源：<a href="https://huggingface.co/facebook/ActionMeshV2">官方模型卡、权重和运行说明</a></p>
-<p><strong>3. StereoGraft：用现有视频模型做双眼立体画面</strong></p>
-<p>更新：作者公布 MIT 代码，可从文字生成双眼画面，也可给已有视频补另一只眼的视角。官方实现接 Wan 2.1 或 LTX-2.3，不用重新训练；Wan 2.1 在作者论文配置下低于 18 GiB，实测设备为 48 GB L40S。管线依赖的 Depth Anything 3 Large 权重是 CC BY-NC 4.0。</p>
-<p>怎么试：先拿短片试两个视差强度，盯着前景遮挡边缘看另一眼是否补出干净的背景。细围栏、枝叶和透明物体比空旷的慢镜头更容易暴露问题。</p>
-<p>来源：<a href="https://github.com/IsraelBenDavid/StereoGraft">作者代码、用量实测和依赖许可</a></p>
-<p><strong>4. SD.Next 加入 Kandinsky 单步超分，图像模型可以闲时卸载</strong></p>
-<p>更新：12 月 18 日版接入 Kandinsky ImageSR 2.0，可当通用超分或在脚本面板细调；同时为 Ideogram 4.6 Dev、Ming-Image Design 0.2 增加 BF16 和预量化入口。新版可按闲置时间把模型挪回 CPU 或卸载。Kandinsky 超分模型与管线用 MIT，配套 FLUX VAE 为 Apache 2.0。</p>
-<p>怎么试：把一张带小字和规则纹理的图分别低、高创造性放大。对照原图检查刻字与纹理方向，能看出哪些细节被重画了。已经装过 SD.Next 的话，先看维护者对本版更新方式的提醒。</p>
-<p>来源：<a href="https://github.com/vladmandic/sdnext/discussions/99">SD.Next 维护者发布说明</a> · <a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0">Kandinsky 权重、运行代码和许可</a></p>
-<p><strong>5. LiquidLilly1：一套能在本地插话打断的语音实验</strong></p>
-<p>更新：作者放出浏览器客户端、推理代码和两套权重，支持 Apple Silicon 与 Linux NVIDIA。INT8 在作者的 RTX 5060 Ti 上预热后约用 5.2 GiB 显存；代码为 MIT，各权重组件有自己的许可。第一版仍可能漏掉很短的问候、重复或截断词尾。</p>
-<p>怎么试：别只试轮流问答。等它说到一半时更正一个名字，听它多久停下来，下一句有没有用上更正后的名字。这比单听音质更能看出全双工做到了哪一步。</p>
-<p>来源：<a href="https://github.com/mahiatlinux/LiquidLilly-stack">作者仓库</a> · <a href="https://huggingface.co/mahiatlinux/LiquidLilly1-INT8">INT8 权重、实测和组件许可</a></p>
-<p><strong>6. GroovaScore：把编曲、演唱和混音分开打分</strong></p>
-<p>更新：inclusionAI 发布音乐审美评测器和权重，分真人／生成、人声／纯音乐四种检查点。音频模型分别给旋律、编曲、混音等维度评分；歌词在论文中另用文本模型评估。仓库提供单曲与批量运行，仅供非商业学术研究。</p>
-<p>怎么试：用同一段生成曲目导出两次，只改变人声与伴奏的相对音量，再看混音分有没有随之变化、旋律分是否稳定。这样更容易看清评分能不能区分同一首歌里的具体变化。</p>
-<p>来源：<a href="https://github.com/inclusionAI/GroovaScore">官方权重入口、评测代码与许可</a></p>
-<p><strong>7. WorldMirror 3 与 Delta3R：一套用散拍照片，一套边读视频边重建</strong></p>
-<p>更新：两篇新论文分别处理无序多视图和连续视频。WorldMirror 3 先估计相机与深度，再挑几何上接近的图像区域交互；Delta3R 每帧更新固定大小的历史状态。作者已公开论文与对照图，代码和权重仍待发布。</p>
-<p>怎么试：先看长视频样例里镜头绕一圈回到原处的段落：墙角和轨迹能否接回，比只看正面静帧更容易判断重建有没有累积漂移。内部注意力模块的显存降幅也不能直接当成全模型降幅。</p>
-<p>来源：<a href="https://github.com/Wang-pengfei/WorldMirror-3">团队项目仓库</a> · <a href="https://arxiv.org/abs/2612.30758">WorldMirror 3 论文</a> · <a href="https://arxiv.org/abs/2612.31363">Delta3R 论文</a></p>
-<p><strong>8. OpenAI 与 Etched 披露推理优化测试，优化落在具体算子上</strong></p>
-<p>更新：两家披露了让模型优化已有推理算子的实验。以 Kimi 为例，KDA 解码算子在并发 8 的一个测试里，比工程师优化的基线提高 21.25%。公开的是特定芯片和工作负载上的结果，不是可下载的通用加速包。</p>
-<p>怎么试：读这类测试时可以把预填充和解码拆开看：前者更影响长提示词的首字等待，后者更影响连续出字。判断能否迁移到自己的服务，先找相同批量、上下文长度和硬件上的端到端数据。</p>
-<p>来源：<a href="https://openai.com/index/faster-inference-with-etched/">OpenAI 与 Etched 实验说明</a></p>]]></description>
 </item>
 </channel>
 </rss>
