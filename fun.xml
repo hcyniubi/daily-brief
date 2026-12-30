@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-30</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 02:11:33 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 32 英寸 4K OLED 已经能做到 360Hz，还能切换 680Hz</strong></p>
+<p>三星今天预告 CES 2027 的 Odyssey OLED G8（32G80SJ），第五代五层 QD-OLED 面板，提供 4K/360Hz、QHD/520Hz 与 FHD/680Hz 三种模式；RGB 子像素结构也着重改善文字显示。另一款 49 英寸 G9 的 5120×1440/360Hz 可切换 2560×720/720Hz。有趣的是，高分辨率和高刷新率可以在同一块屏幕上按用途取舍，而不用另买竞技屏。新品尚未上市，价格待定。</p>
+<p>入口：<a href="https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027">三星官方新品预告</a></p>
+<p><strong>2. 无线鼠标、耳机和键盘的电量，直接排在 Windows 任务栏</strong></p>
+<p>BatteryHub 3.1 于 12 月 26 日发布，可以在任务栏展示支持设备的电量和使用趋势。新增数百种接收器及外设的支持，还可显示磁盘温度、负载；部分新设备是按公开协议适配，尚未经过实机测试。比只显示一个电池百分比更实用的是，可以对不同设备分别设置低电量提醒，查看充电记录。</p>
+<p>入口：<a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor">项目与支持设备表</a> · <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases">3.1 更新</a></p>
+<p><strong>3. 元旦到宝山看一场真正的微缩世界</strong></p>
+<p>第二十届上海新年模型交流赛将在 2027 年 1 月 1—2 日举行，今年因原场馆修缮移至宝山区文化馆（牡丹江路1760号）。两天公开参观安排均为 9:00—17:00，2 日 13:00—15:00 有裁判作品点评。民用车辆设备、科幻机器人、写实与奇幻人物、微缩场景等作品值得仔细看涂装、材质及比例处理；现场还有历届获奖作品回顾展。</p>
+<p>入口：<a href="https://www.shanghai.gov.cn/nw17239/20261119/1aaf05ce4e634d21acf8621d5ad2e899.html">宝山区官方完整活动日程</a> · <a href="https://www.jfdaily.com/sgh/detail?id=4114731">回顾展作品与照片</a></p>
+<p><strong>4. 自己设计一辆车，再建一条赛道来检验它</strong></p>
+<p>《Automation》12 月 17 日推出 Terso 更新，加入近 1300 个外观零件及变体、多个车身系列，以及与汽车设计师 Frank Stephenson 工作室合作的 Speedform 车身与设计室。独立赛道编辑器可以绘制样条、调整坡度和路面的倾斜、粗糙程度，再让自己的车在模拟赛道上运行。比单纯换装更有意思的是，游戏把造型、发动机设计和虚拟试车放在了同一个汽车制造流程里。</p>
+<p>入口：<a href="https://automationgame.com/blog/terso_-update_launch/">开发者更新说明</a> · <a href="https://store.steampowered.com/app/293760/">Steam 页面</a></p>
+<p><strong>5. 用 Raspberry Pi Pico 2 把旧软盘驱动器重新接到现代电脑</strong></p>
+<p>Floptini 通过 34 针旧式软驱接口连接 3.5 英寸、5.25 英寸软盘驱动器，以 USB 接入电脑。除了把常规软盘作为存储设备挂载，项目还设计了读取磁通脉冲间隔的模式，保存普通软驱控制器无法解码的老式磁盘格式。公开仓库包含 KiCad PCB、固件及归档工具，处于原型验证阶段。即使没有老软盘，也值得看一遍数据怎样从磁头变成文件。</p>
+<p>入口：<a href="https://github.com/lynchaj/floptini">源代码与硬件图</a></p>
+<p><strong>6. 火星奥德赛号结束 25 年任务前留下的最后几张照片</strong></p>
+<p>NASA 于 12 月 21 日公开这台 2001 年发射的轨道探测器最后拍到的三个火星表面画面。其中一张显示盖尔陨石坑和夏普山；另一张亮白区域是热红外相机捕捉的沙丘。它在 12 月 7 日结束火星任务，曾利用不同地表材料释放热量速度的差异绘制火星热学地图。原文还解释了团队怎样翻转航天器，让原本向下拍的照相机看向地平线。</p>
+<p>入口：<a href="https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/">NASA 原始照片与任务说明</a></p>
+<p><strong>7. 拍一页书，把荧光笔划过的句子单独存起来</strong></p>
+<p>新上架的 Notequote 可以从纸质书照片和电子文档中提取被划线或高亮的文字，让每本书拥有独立笔记本，还能添加录音和图片。12 月 8 日更新至 1.1.4。适合平时在纸质书上划重点、之后却懒得逐句抄下来的人。支持 iOS/iPadOS 26 及相应 Mac，免费功能有限，部分导出与同步功能需要订阅；商店隐私标签包含广告追踪数据。</p>
+<p>入口：<a href="https://apps.apple.com/sg/app/notequote/id6832270917">App Store</a></p>
+<p><strong>8. 网页上的邮票、贴纸和包装纸真的可以被揭起来</strong></p>
+<p>Codrops 12 月 28 日发布 Peel-Off Effects，模拟纸张在手指拉动之后弯曲、卷起和脱离表面的过程。示例包含邮票、旧墙纸、全息防拆封贴和包装材料，不同元素有各自的外观。值得亲自拖一拖，看曲面折弯时高光和背面怎样随之出现，比简单的翻页动效多了很具体的材料感。</p>
+<p>入口：<a href="https://tympanus.net/Demos/PeelOffEffects/">可交互示例</a> · <a href="https://tympanus.net/codrops/hub/all/codrops/">Creative Hub</a></p>
+<p><strong>9. 一座微缩游乐园，每台游乐设施都是一件乐器</strong></p>
+<p>声音艺术家 Yuri Suzuki 今年展出了 Onomatopia 的五组动态模型，把过山车、摩天轮、碰碰车、滑梯和旋转木马与声音结合。管道、号筒以及转动构件同时承担造型与声音表现，用机巧的形式展示他设想中的未来公共空间。项目原本是一个更大的游乐园构想，现在可先从模型中认识每种设施，作者页面有实物和影像资料。</p>
+<p>入口：<a href="https://yurisuzuki.com/projects/onomatopia">作者项目页</a> · <a href="https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226">展览报道与作品</a></p>
+<p><strong>10. 在火星上成立一座全靠机器维持的工业城市</strong></p>
+<p>《Surviving Mars: Relaunched》12 月 9 日推出 Machine Utopia 扩展，在原有火星生存经营基础上加入机器人劳动力、专用居住穹顶、大规模采矿设备及铁路建筑。玩家可以让机器人在生产设施中轮班，用矿物加工产业支撑殖民地，再扩展到小行星上的基地。玩法的核心变成如何安排人的需求和机器的生产效率；这是付费扩展，需要本体。</p>
+<p>入口：<a href="https://www.paradoxinteractive.com/games/surviving-mars-relaunched/add-ons/surviving-mars-relaunched-machine-utopia">Paradox 官方扩展内容</a></p>
+<p><strong>11. 螺丝拧到多大力、又拧了多少度，可以同时记录</strong></p>
+<p>日本东日 Tohnichi 今年 7 月推出 STC3-G / STC3-G-BT 数显扭矩螺丝刀，三个型号分别覆盖 0.05—0.5、0.2—2、0.5—5 N·m。最小型号在较低区间的测量精度为 ±2%，0.1—0.5 N·m 为 ±1%。它同时检测转角，可存储1000组扭矩、角度与判定结果；蓝牙版还能把数据直接发到 Excel。OLED 和一圈 LED 让装配人员无需盯着数值也能判断是否合格。属于工业检测工具，值得看看它与普通预设扭矩批的区别。</p>
+<p>入口：<a href="https://en.global-tohnichi.com/products/detail/320">官方规格及使用方式</a></p>
+<p><strong>12. 无需电子元件，3D 打印物件也能改变表面的文字和颜色</strong></p>
+<p>MIT 的 ShiftLens 将一层柱状透镜与交错排列的图案叠起来，让旋转、按压或滑动时不同的图案显现。研究者做过机械式门牌、拨钮控制的井字棋，以及旋转时改变色彩的口红外壳。设计工具可生成最多十种视觉状态。论文使用 Stratasys J55 的多材料打印，并非普通 FDM 机直接可复刻的效果；页面有动效和光学原理说明。</p>
+<p>入口：<a href="https://hcie.csail.mit.edu/research/shiftlens/shiftlens.html">研究项目及开源入口</a></p>
+<p><strong>13. 街头摄影师 Alex Webb 用十多年拍出 40 座城市的色彩节奏</strong></p>
+<p>今年 10 月出版的《Walking Blues》将 Alex Webb 在美国约 40 座城市拍摄的街头照片编为新作。人群在玻璃、墙面、反光和阴影之间重叠，常常在同一画面里发生好几件相互无关的事。值得点开 Magnum 的图集看他怎样利用前景遮挡、色块和人物视线引导观者，而不是只追求一个醒目的主体。</p>
+<p>入口：<a href="https://www.magnumphotos.com/arts-culture/walking-blues/">Magnum 图集和摄影师访谈</a></p>
+<p><strong>14. 1959 年的西贡和更早的地图，可以直接左右对照</strong></p>
+<p>Vietnam Map Archive 在 12 月重做了移动端地图浏览，支持两张不同时期的地图并排显示，各自切换年份。还能框选某一小块地图，生成精确到该区域的引用链接。25 日又新增了协作辨认老地图地名的功能，第一批是 1912、1922 年西贡周围 100 个地名。值得翻看老城区街道、河道和建筑位置如何逐年变化。</p>
+<p>入口：<a href="https://maparchive.vn/blog/faster-on-phones-citable-2026-12">更新说明与地图入口</a></p>
+<p><strong>15. 四十年高级餐厅的菜单，变成一个按食材和厨师浏览的图书馆</strong></p>
+<p>James Beard Foundation 与 Google Arts & Culture 今年 11 月开放超过一万份数字化菜单，互动实验从其中六千多份菜单提取食材等信息。可以按食材、厨师探索饮食风尚的时间变化，比如羽衣甘蓝何时流行，松露如何随季节出现在餐桌。这个档案有意思的地方是菜单同时是食谱线索、平面设计样本和消费文化记录。</p>
+<p>入口：<a href="https://artsandculture.google.com/experiment/the-james-beard-menu-archive/6QGXLZTAmnculw">直接体验菜单档案</a> · <a href="https://blog.google/company-news/outreach-and-initiatives/arts-culture/james-beard-foundation/">项目介绍</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-29</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-29</guid>
 <pubDate>Tue, 29 Dec 2026 02:16:45 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 在大西洋海底找到一座沉没了约五百万年的珊瑚岛</strong></p>
 <p>Schmidt Ocean Institute 11 月公布中大西洋洋脊考察结果，发现一座古老沉没环礁，顶部位于水下约 900 米，并在约 4300 米深处记录珊瑚与海绵聚集的生态群落。官网的深海照片展示了昔日浅海留下的化石与今天深海生物形成的两种截然不同的表面质感。</p>
 <p>入口：<a href="https://schmidtocean.org/scientists-discover-sunken-prehistoric-coral-island-rich-with-sea-life-on-mid-atlantic-ridge/">考察机构原文与媒体素材</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-23</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-23</guid>
-<pubDate>Wed, 23 Dec 2026 02:50:28 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 桌面 3D 打印机，也开始直接做不锈钢零件</strong></p>
-<p>SnowX 的 SnowPod 于 12 月开启众筹，使用选择性激光熔融工艺，官方标示成形空间 80×80×100mm。它值得关注的不是体积缩小本身，而是粉末盒、封闭成形和材料回收如何集成到桌面设备中。官网有成品及工作流程演示；仍处众筹阶段。</p>
-<p>入口：<a href="https://snowx.com/en-US/snowpod">SnowX</a></p>
-<p><strong>2. 用 iPhone 给电脑加一块无线控制面板</strong></p>
-<p>开源项目 TwinDesk 的 3.2 系列加入 iPhone 浏览器入口、控制面板和跨设备文件管理，包含 Windows、Mac、Linux 等客户端。手机可以通过网页参与控制、文件传输和剪贴板等操作。想试的话，可以先用局域网入口，不必先安装 iOS 原生应用。</p>
-<p>入口：<a href="https://github.com/InukaAsith/TwinDesk">项目文档</a></p>
-<p><strong>3. 敦煌的空白，变成了展厅里的光和影</strong></p>
-<p>敦煌当代美术馆 12 月 18 日开幕的新展《空白》从敦煌文献、壁画摹本、香具与当代作品出发。值得看艺术家郑靖如何将手稿的阅读路径转译为立体空间中的光影，展馆在杨浦长阳创谷。</p>
-<p>入口：<a href="https://www.dunhuangartmuseum.com/en/pages/exhibitions-upcoming.html">美术馆</a></p>
-<p><strong>4. 《地平线 6》新增一条贯穿东京和海岸的长距离街赛</strong></p>
-<p>12 月 31 日开始的新赛季将加入 The Marathon。官方称它是目前最长的街头赛路线，经过东京、大黑、嘉年华与传奇岛，另有可长期探索的岛上新内容。这比单纯每周换几辆车更值得跑一趟。</p>
-<p>入口：<a href="https://forza.net/en-CA/news/forza-horizon-6-series-9">Forza 官方公告</a></p>
-<p><strong>5. Teenage Engineering 把 CD 机做成了一台小型 DJ 设备</strong></p>
-<p>11 月发布的 EP/BC–1 让碟片保持可见，还增加变速、曲目定位、节拍同步、USB 数字输出与 Auracast。它的播放器界面设计有趣之处是保留实体媒体的触感，同时使碟片能接入现代音频器材。</p>
-<p>入口：<a href="https://teenage.engineering/products/bc-1">产品及演示</a></p>
-<p><strong>6. 把恒星的运动放大十万倍，就像一群星星在跳舞</strong></p>
-<p>NASA 12 月 22 日的每日天文图是一段由 Gaia 数据制作的动画与声音可视化。画面里的摆动既来自恒星自身运动，也来自观测者围绕太阳的位移。动画把原本极小的位移放大，能让肉眼直接分辨两种运动。</p>
-<p>入口：<a href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/">NASA 动画</a></p>
-<p><strong>7. darktable 现在能读取更多尼康与索尼的压缩 RAW</strong></p>
-<p>开源修图软件 darktable 5.8.0 于 12 月 21 日发布。对 RawSpeed 无法解码的文件新增 LibRaw 回退，支持部分尼康高效率 NEF 和索尼压缩 ARW。旧版无法读取新版保存的遮罩，升级前建议备份照片库。</p>
-<p>入口：<a href="https://www.darktable.org/2026/12/darktable-5.8.0-released/">darktable 官方更新</a></p>
-<p><strong>8. 一张像有机材料的网页背景，拆开却是几道简单算法</strong></p>
-<p>Codrops 的 12 月教程展示 Propagande 工作室如何使用 Three.js 和 TSL 构造程序化纹理。页面提供各个阶段的实时示例，看每层噪声、形状与光影如何叠成最终材质，而不只有一段成品动画。</p>
-<p>入口：<a href="https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/">教程与实时示例</a></p>
-<p><strong>9. 一双皮鞋怎样从鞋楦变成成品</strong></p>
-<p>Jack Orton 的短片《The Lift Tower》走进 Northampton 的 Tricker's 工厂，拍摄从鞋楦、缝线到质检的过程。它不是流水账式工厂参观：镜头对准手、鞋和机器的局部，把制鞋这种重复劳动拍出了节奏。</p>
-<p>入口：<a href="https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226">影片介绍与画面</a></p>
-<p><strong>10. 把照片和当时的声音封进一本手机相册</strong></p>
-<p>iOS 应用 After 的 12 月更新引入冬季模板和 30 秒语音记录。照片可按不同主题收到独立的电子盒子中，并导出带声音的 1080p 影像。对比普通相册，它尝试保留拍摄时的短暂环境声。</p>
-<p>入口：<a href="https://apps.apple.com/sg/app/after-photo-diary-film-box/id6834728078">App Store</a></p>
-<p><strong>11. 重制后的《要塞：十字军东征》可以自己设计 AI 城主</strong></p>
-<p>Definitive Edition 在今年的更新中加入更多自定义内容，包括敌方城主、地图与遭遇战条件。既能按老游戏的方式建设城堡，也能和朋友打自定义遭遇战，值得看看老式等距策略游戏怎样扩展编辑能力。</p>
-<p>入口：<a href="https://store.steampowered.com/app/3024040/">Steam 官方游戏页</a></p>
-<p><strong>12. 这台迷你 Windows PC 自带 5.5 英寸触摸屏和电池</strong></p>
-<p>TENKU PICO 5 12 月公布，计划明年 1 月 22 日上市。内置 Core i3-N300、16GB 内存、1080p 小屏和 4000mAh 电池，还保留 HDMI、2.5GbE 和 USB-A。适合想象一个随设备移动的维护终端，插到显示器上又能成为普通 PC。</p>
-<p>入口：<a href="https://www.tenku-pc.com/tenku-pico5">TENKU 官方</a></p>
-<p><strong>13. 电影《指环王》的地图、书信与字体，怎样写得像不同种族</strong></p>
-<p>12 月刊出的设计访谈详述电影书法家 Daniel Reeve 的工作。他特地学习切削羽毛笔，给角色的字形加入相应的形状、节奏和笔触。值得看地图和道具上那些很少出现在主画面的书写细节如何帮助塑造世界。</p>
-<p>入口：<a href="https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226">创作者访谈</a></p>
-<p><strong>14. 用一只铁罐拍下一年里太阳走过的弧线</strong></p>
-<p>NASA 12 月 19 日刊出一张持续曝光 354 天的针孔摄影作品。摄影者把不同方向的针孔和相纸放进同一个圆形容器，最终记录下各个季节太阳轨迹的变化。成片中的光轨像用日光一笔笔画出的地图。</p>
-<p>入口：<a href="https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/">NASA 图片与说明</a></p>
-<p><strong>15. XPPen 把 4K OLED 数位屏做成了一台 Windows 电脑</strong></p>
-<p>Magic Studio 16 本月面向海外推出，集成 Ryzen AI 7 350、32GB LPDDR5X、1TB SSD、15.6 英寸 4K OLED 与 16384 级压感笔。它还提供反向控制能力，可作为其他设备的投屏与手写输入端。值得比较独立画画和当副屏两种用法的衔接设计。</p>
-<p>入口：<a href="https://www.xp-pen.com/product/magic-studio-16.html">XPPen 产品页</a></p>]]></description>
 </item>
 </channel>
 </rss>
