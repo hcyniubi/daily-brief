@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-30</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 01:07:35 GMT</pubDate>
+<description><![CDATA[<p><strong>1. MiniCPM-o 5.5：能看屏幕、听语音，同时执行后台任务的本地模型</strong></p>
+<p><strong>进展：</strong>OpenBMB 发布 35B-A3B 全模态 MoE，连续接收音频和视频，同时说话、推理及调用工具。CPM-o Desktop 将前台对话和 Codex 等后台 agent 分开，允许用语音修改或取消正在执行的任务。官方量化优化后的 M4 iPad 测试占用 7.58 GiB，帧级决策 P95 延迟 0.88 秒。</p>
+<p><strong>用途与实测方向：</strong>可以搭建边展示屏幕边交流的桌面助手，减少每次截屏再提问的操作。值得测试它执行一个耗时任务时能否继续准确听取新的指令。官方放出 BF16、GGUF、AWQ、GPTQ，Apache-2.0；全双工使用 llama.cpp-omni 或 vLLM-Omni 等专门运行时。iPad 数值是官方特定优化方案，不等于普通 GGUF 的显存需求。</p>
+<p>来源：<a href="https://huggingface.co/openbmb/MiniCPM-o-5_5">原文1</a> · <a href="https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf">原文2</a></p>
+<p><strong>2. PxC 1.4.0：把本地 ComfyUI 图像编辑放进传统图层工作流</strong></p>
+<p><strong>进展：</strong>12 月 29 日发布的新版本可在 PhotoCraft 内生成图层、局部填充、替换背景、生成相似图。Ideogram 4.6 换背景后返回带可编辑蒙版的主体和独立背景；Qwen Image 2.1 新增移除物件 LoRA，Kandinsky ImageSR 2.0 改用 ComfyUI 内置节点。支持保留 Adobe RGB、Display P3、ProPhoto RGB 色彩配置。</p>
+<p><strong>用途与实测方向：</strong>实际测试可选同一张产品照片，分别局部移除、扩图及放大，比较未选区域与原图的差异。软件 MIT 或 Apache-2.0，有 Windows 便携版、Linux 及 macOS beta；新版建议 ComfyUI 0.50 与 KJNodes，作者最低建议 8GB 显存，具体模型另计。各模型许可证独立，换背景使用的 RMBG-3.0 限非商业使用。</p>
+<p>来源：<a href="https://github.com/phil-haderer/pxc/releases/tag/v1.4.0">原文1</a> · <a href="https://github.com/phil-haderer/pxc">原文2</a></p>
+<p><strong>3. LLaDA3.0-Live：开放中英语音模型，能在说话时继续听和委派任务</strong></p>
+<p><strong>进展：</strong>蚂蚁 Inclusion AI 开放实时语音对话架构，Thinker 为 7.9B MoE、每 token 激活 1.3B，Talker 流式合成 24kHz 语音。作者测试中，用户插话后平均 600ms 停止说话，插话结束后 990ms 恢复回复；外部执行任务可与对话并行。</p>
+<p><strong>用途与实测方向：</strong>相比端到端视觉助手，这个方案适合只需要语音交互、希望自己替换后端 agent 的系统。可以在问一个复杂问题后用语音补充要求，观察是否正确调整任务。官方提供 Thinker/Talker 权重、Transformers 示例和 SGLang 部署；单人对话可共用一张 BF16 CUDA GPU，未给出最低显存数字。推理代码与 Thinker 采用 Apache-2.0，其他组件按仓库许可核对。</p>
+<p>来源：<a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live">原文1</a> · <a href="https://arxiv.org/abs/2612.44721">原文2</a></p>
+<p><strong>4. Muse Glimmer 1.5 30B：社区 GGUF 重新量化，低比特版本误差降低</strong></p>
+<p><strong>进展：</strong>Xylolabs 在 12 月 29 日更新 Meta 多模态模型的多组 GGUF，作者在未用于校准的文本上测得 IQ3_XXS 的平均 KL 从 0.234 降至 0.122。Q4_K_M 权重文件约 16.94GB，视觉投影器另约 2.06GB；Q5_K_M 权重约 19.2GB。</p>
+<p><strong>用途与实测方向：</strong>可以在有限显存下试代码任务、截图解析，重点比较改动能否正确完成而非仅看每秒 token。发布者给出的容量估算包含视觉投影、KV cache 和缓冲区：24GB 配 Q5_K_M/64K，32GB 配 Q6_K/256K，实际长上下文占用因环境而异。Apache-2.0，需使用支持该架构的 llama.cpp 版本并参考社区卡的运行指南。</p>
+<p>来源：<a href="https://huggingface.co/Xylolabs/Muse-Glimmer-1.5-30B-GGUF">原文1</a> · <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">原文2</a></p>
+<p><strong>5. GIFGen：用图像模型做逐帧动画，开始有了专门的评测方法</strong></p>
+<p><strong>进展：</strong>论文提出 205 项动画任务、19 个评价维度，包含逐帧运动、画面连续性、循环衔接、帧数和时长。16 个模型参与测试；11 个闭源模型中有 9 个跨帧一致性评分超过 80，但循环连续性最高仅 68.9。作者的 GIFGen 先规划每帧动作，再生成整张序列图、检测格线、裁切并检查动画，十个受测模型平均提高 8.1 分。</p>
+<p><strong>用途与实测方向：</strong>适合制作循环 UI 动效、表情或小道具动画的测试。比如固定视角、9 帧、完整旋转一周，特别检查第九帧回到第一帧的接缝。已有公开评测仓库与数据，可提交 GIF 或序列图；生成工作流完整代码及明确许可证尚未确认，默认评委依赖已认证的 Codex，可能消耗额度。</p>
+<p>来源：<a href="https://arxiv.org/abs/2612.44940">原文1</a> · <a href="https://github.com/Met4physics/GIFGen">原文2</a></p>
+<p><strong>6. TerraWeld：把不一致的 AI 全景图拼成持续存在的三维场景</strong></p>
+<p><strong>进展：</strong>腾讯等研究人员提出从多张生成全景图构建同一个 3D Gaussian 场景。先对齐各视角的深度并建立几何支架，再按空间位置修复多方向渲染结果，将细节逐处融合进三维表示。论文用 50 个室内外场景评估，报告优化后的 RTX 4090 GPU 环境约 5.29 分钟完成两阶段重建；正文实验使用 8 张 RTX 4090。</p>
+<p><strong>用途与实测方向：</strong>对场景概念设计有价值：从同一建筑的不同角度生成素材之后，得到可探索的统一场景，比每转一个方向重新生成视频更利于反复检查。值得观察窄门窗、重复纹样、遮挡物在绕行后是否仍保持位置和结构。当前可阅读论文及展示，未确认可下载权重、代码许可或单卡可运行方案。</p>
+<p>来源：<a href="https://arxiv.org/abs/2612.42213">原文1</a> · <a href="https://ealicesora.github.io/TerraWeld/">原文2</a></p>
+<p><strong>7. Pingo English edge：150KiB 权重的英语语音合成模型</strong></p>
+<p><strong>进展：</strong>SemFence 发布约 20.3 万参数的模型，4-bit 文本特征网络加 8-bit 声码器，输出 24kHz 单声道，可以每 10ms 流式提供音频。作者在无 PSRAM 的经典 ESP32（240MHz）实测，默认 Flash 权重方案速度为实时的 1.73 倍，RAM 权重方案达到 3.96 倍。</p>
+<p><strong>用途与实测方向：</strong>可以让小型物联网设备离线朗读温度、电池、计时等动态信息，而不必预录所有提示音。模型卡提供英语男女两种声线、浏览器试用及 ESP32/C/Python 入口；适合先用数字、单位、日期检验读音。权重仅 149.7KiB，词典和规则额外占用空间。权重 CC BY-NC 4.0、代码 PolyForm Noncommercial，商业使用另需授权。</p>
+<p>来源：<a href="https://huggingface.co/semfence/pingo-en-edge">原文1</a></p>
+<p><strong>8. MOBIUS-1 Flash：8B 决策模型的官方 INT4 权重发布</strong></p>
+<p><strong>进展：</strong>Semantic Router Labs 推出更小的 Flash 版，支持图片、视频、PDF 及文本，以结构化方式输出分类、抽取、区域定位和判断概率。INT4 语言及视觉权重 6.4 GiB，作者报告加载六种扩展后占用 9.4 GiB，可放入 12GB 显卡。自身 Decision Bench 测试 1071 道题准确率 92.3%。</p>
+<p><strong>用途与实测方向：</strong>适合做 agent 前置判断或批量文档筛查，例如一次为一张图片判断多个属性，再将结果交给其他模型。实际可以用固定的一组文档，测试相同字段在不同版式中的抽取稳定性和置信度。Apache-2.0，官方 Transformers 自定义代码及 vLLM Semantic Router 推理入口，普通聊天软件的原生支持仍在推进。</p>
+<p>来源：<a href="https://huggingface.co/vllm-sr/mobius-1-flash-INT4">原文1</a> · <a href="https://huggingface.co/vllm-sr/mobius-1-flash">原文2</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-29</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-29</guid>
 <pubDate>Tue, 29 Dec 2026 01:10:08 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p>更新：阿里团队 22 日发布论文，提供 Apple Silicon、macOS 26 及以上的 0.1.0 应用安装包，Windows 版仍在开发。论文九组模拟多轮任务中，混合推理较纯云端降低 42.61% 云端 token 和 38.05% 预估 API 费用，平均得分从 95.53 降至 86.44。可配置自己的模型；仓库提供说明和安装包，未核实完整应用源码许可。</p>
 <p>怎么试：把同一份不含敏感信息的长文档分别交给全云模式和混合模式进行整理、引用核对和改稿，记录准确率、处理时间和模型费用，判断节省的开销是否值得。</p>
 <p>来源：<a href="https://github.com/AMAP-ML/WorkX">官方项目及安装包</a> · <a href="https://arxiv.org/abs/2612.36899">论文</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-23</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-23</guid>
-<pubDate>Thu, 24 Dec 2026 01:40:44 GMT</pubDate>
-<description><![CDATA[<p><strong>1. Nemotron Labs Dory 2.0：4B 模型用循环计算换推理能力</strong></p>
-<p>更新：NVIDIA 公开 4B 权重和 BF16 GGUF，最长支持 256K 上下文，允许共享模块循环计算一到四次。官方 AIME 2025 测试从 74.8 到 94.6。提供 llama.cpp、vLLM 入口，OpenMDW 1.1 许可，主要支持英语，桌面显存尚无独立实测。</p>
-<p>怎么试：同一复杂代码推理题分别设置不同循环次数，比较耗时和正确率。这条路线的意义在于用计算量而非增加参数存储换取推理能力。</p>
-<p>来源：<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF">官方 GGUF</a></p>
-<p><strong>2. Claude Opus 5.6 与 Sonnet 5.6：空间理解与可编辑 3D 构建</strong></p>
-<p>更新：Anthropic 发布两款闭源模型，新版 3D Builds 支持可编辑构建和导出。Sonnet 成为免费用户默认模型。每百万输入／输出 token，Opus 4／20 美元，Sonnet 2／10 美元。</p>
-<p>怎么试：给一张带尺寸标注的物件参考图，要求生成可编辑的立体结构，检查导出的对象与标注尺寸是否一致。</p>
-<p>来源：<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">官方发布说明</a></p>
-<p><strong>3. ComfyUI-CustomNodePacks：浮点缩放与逐帧诊断</strong></p>
-<p>更新：12 月 22 日版 Precision Guard 的 Lanczos 缩放保留大于 1 的浮点值与高于 8 bit 的精度，MaskOps 加入逐帧内存诊断。社区代码 Apache 2.0；可选模型许可独立，例如 RMBG 2 非商业限制。</p>
-<p>怎么试：在工作流副本中对比渐变、高亮和透明边缘缩放前后是否发生量化或截断。</p>
-<p>来源：<a href="https://github.com/Code2Collapse/ComfyUI-CustomNodePacks/">节点仓库</a></p>
-<p><strong>4. LLScenes：从多视图照片构建可编辑 Blender 场景</strong></p>
-<p>更新：作者发布约 2,000 个场景数据说明，通过编码智能体组织几何、材质、灯光并渲染检查，提供需要申请访问的数据集，而非可下载生成模型。</p>
-<p>怎么试：查看项目重新打光和移动物件演示，观察独立物件、材质和灯光能否各自修改。</p>
-<p>来源：<a href="https://arxiv.org/abs/2612.34577">论文</a> · <a href="https://huggingface.co/datasets/lllab/LLScenes">数据集</a></p>
-<p><strong>5. Kimi K3.2 Flash：百万上下文与原生图像、视频</strong></p>
-<p>更新：12 月 22 日起上线 Kimi 网页、App、Work 和 Code，支持百万 token 上下文及原生图像、视频。未来数周计划开放 API 与权重，拟定每百万输入／输出 token 为 0.30／1.20 美元，权重许可与硬件要求待公布。</p>
-<p>怎么试：将同一设计需求给不同推理设置，检查实现质量与改动后布局的一致性。</p>
-<p>来源：<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Kimi 官方发布</a></p>
-<p><strong>6. Voxtral 3.1：多语言转写 API 新增实时能力</strong></p>
-<p>更新：Mistral 的四种音频 API 进入公共预览，支持粤语、两至五种候选语言、说话人参考音频，批处理最高 2 GB，官方实时延迟低于 500 ms。Mini、Small 和实时转写分别为每分钟 0.0035、0.004、0.008 美元；暂无 3.1 下载权重。</p>
-<p>怎么试：使用自己的粤语夹英语录音，检查语言切换时的人名和产品名能否保留。</p>
-<p>来源：<a href="https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family">官方发布说明</a></p>
-<p><strong>7. PITA：在像素空间直接完成多模态生成与编辑</strong></p>
-<p>更新：论文提出不依赖视觉编码器的像素空间流模型，199M、665M、2.1B 三档。展示了保留未编辑图块的能力，目前仓库有说明和图例，代码计划 Apache 2.0，权重未发布；论文使用 H200 测试。</p>
-<p>怎么试：观察局部编辑前后，周边文字、细密纹理与边界是否精确保持。</p>
-<p>来源：<a href="https://arxiv.org/abs/2612.30448">论文</a> · <a href="https://github.com/yizhangagi/PITA">项目仓库</a></p>
-<p><strong>8. Sunlight：消费级显卡上的小型稀疏模型实验</strong></p>
-<p>更新：作者使用 token 查询表探索稀疏模型，共 707.9M 参数，激活约 76.9M，在 RTX 5060 Ti 16GB 上训练。FP32 检查点约 2.8 GB（不是推理显存实测），作者标注 Apache 2.0，权重下载未独立核实。</p>
-<p>怎么试：关注其消融实验，以及与相同计算预算的稠密模型比较。目前属于早期研究。</p>
-<p>来源：<a href="https://huggingface.co/blog/arthu1/introducing-sunlight">作者博客</a></p>]]></description>
 </item>
 </channel>
 </rss>
