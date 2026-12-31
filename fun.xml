@@ -7,6 +7,56 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2026-12-31</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 02:41:01 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 这台 7 英寸掌机不跑大型游戏，让桌上的 PC 来算画面</strong></p>
+<p>宏碁 2026 年公布的 Nitro Blaze Link 是专为 PC 串流设计的 Linux 掌机：1920×1200 触屏、Wi-Fi 6、464g，内置 Moonlight，电脑端配合 Sunshine。它只有 1GB 内存、8GB 存储，游戏计算交给主机，适合关注卧室与客厅之间切换体验的人。官方原计划第四季度在部分地区推出，实际零售状态和价格未核实。</p>
+<p>入口：<a href="https://blog.acer.com/en/discussion/4631/acer-nitro-blaze-link-features-specs-and-how-it-works">宏碁产品介绍</a> · <a href="https://news.acer.com/acer-introduces-predator-helios-18-ai-the-ultimate-gaming-laptop">规格</a></p>
+<p><strong>2. 鼠标悬停在浏览器标签上，就能直接看日历、邮箱和 Figma 文件</strong></p>
+<p>Zen Browser 1.27b 于 12 月中旬推出 Integrations，固定标签页可以预览即将开始的 Google Calendar 日程、Gmail 未读邮件、Notion 文档和 Figma 近期文件。部分预览还提供创建入口。新版也让分屏组合成为一个固定标签。对长期固定多组工作网页的人，能减少为了查看一条更新而来回切标签的次数。</p>
+<p>入口：<a href="https://github.com/zen-browser/desktop/releases/tag/1.27b">Zen 版本说明</a></p>
+<p><strong>3. 上海有一场主要靠耳朵看展的「声音剧场」</strong></p>
+<p>瑞士艺术家迪米特里·德·佩罗在浦东美术馆举办大型个展，将不同阶段的声音装置汇集起来。展览的亮点是动态声音矩阵与空间声场，让声音的位置、距离和移动方向构成作品。展期 2026 年 12 月 18 日至 2027 年 2 月 14 日，滨江大道2777号，出发前可查当天开放和购票信息。</p>
+<p>入口：<a href="https://whlyj.sh.gov.cn/wbzx/20261209/8cf80f8d76764f15ac1d5c93d75c6da7.html">上海文旅局展览介绍</a> · <a href="https://www.shanghai.gov.cn/nw4411/20261229/55f6054dc842439dacc2b382b1eabbe2.html">元旦展览动态</a></p>
+<p><strong>4. 《城市：天际线 2》终于可以认真经营一座游乐园</strong></p>
+<p>12 月 2 日发行的付费扩展 Park Adventures 把市内公园、动物园、自然保护区、游乐园做成可逐步扩张的模块，加入100多件资产和五种新地图。公园有独立收支，玩家需要权衡门票、员工、设施维护与游客满意度。即使已经建完一座城市，也能继续细化公共空间、设计步行观光路线。</p>
+<p>入口：<a href="https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/park-adventures-the-new-expansion-for-cities-skylines-ii-is-available-today">Paradox 官方发布</a></p>
+<p><strong>5. 有人把 Windows NT 4.0 装在了一台 PlayStation 2 上</strong></p>
+<p>Ricardo Silva 于 12 月 29 日发布 ps2nt，把旧版 Windows NT 移植到 PS2。他写了适配控制台的固件，并弥补 MIPS 处理器指令和设备访问方式的差异，让未经修改的 NT 系统启动。对于喜欢旧电脑的人，最值得看的是作者如何处理少见的双处理器架构和硬件驱动。实验需要自有的 NT 4.0 合法副本以及真实设备或适用测试环境。</p>
+<p>入口：<a href="https://github.com/rgsilva/ps2nt">作者代码及说明</a> · <a href="https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/">项目报道</a></p>
+<p><strong>6. 把英国的一整座山脉翻过来，试试能不能塞进科罗拉多大峡谷</strong></p>
+<p>Simon Willison 12月17日发布一个可玩三维地形实验，以大峡谷 Phantom Ranch 附近 32×24 公里区域为参照，将英国十座山地按真实尺寸放进峡谷。以 Brecon Beacons 选定的完整轮廓为例，倒过来可以低于指定峡谷边缘高度而不与地形相交。可以自己旋转、移动山体、看截面或走到谷底，还能导出等比例 GLB；这是地形几何比较。</p>
+<p>入口：<a href="https://tools.simonwillison.net/fits-in-grand-canyon">动手玩地形</a> · <a href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/">作者解释</a></p>
+<p><strong>7. 合影要站几排、用什么光圈才够，手机先帮你算一遍</strong></p>
+<p>Faunaro &amp; Portraro 是一款摄影辅助 iOS 应用，近期加入人像、婚礼与野生动物两个模式。GroupLab 根据人数、相机传感器、焦距和拍摄空间给出站位、对焦排数与光圈建议；野生动物模式则依机型给出相关菜单路径。大部分功能离线运行，完整版在 App 内解锁。计算建议由作者提供，实拍仍应检查对焦和景深。</p>
+<p>入口：<a href="https://apps.apple.com/ph/app/faunaro-portraro-cam-guide/id6822429710">App Store</a></p>
+<p><strong>8. 从 1886 年伯明翰手绘工业招牌里，找出一套现代字体</strong></p>
+<p>设计师 Hamish Makgill 的 Central Avenue Next 于 2026 年 11 月重新发布。旧版源于建筑与工业展览招牌影像，设计师当年从十来个现存字母推导出完整字形，新版增加小写、镂空模版和阴影样式。可看看同一构造逻辑如何从印刷标题拓展到金属切割与立体效果，官网可看字体样张。</p>
+<p>入口：<a href="https://weekendtype.xyz/typefaces/wt-central-avenue-next">字体原站</a> · <a href="https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226">设计师访谈</a></p>
+<p><strong>9. 架一台相机仰望天空三年，星星不动时行星究竟怎么走</strong></p>
+<p>Norman Revere 12 月公布了自制全天相机连续三年的拍摄成果。按恒星日而非24小时对齐每晚的照片，背景恒星基本固定，行星和月亮的视运动变得清晰。他还从每张照片抽取一行像素，按时间排列成 keogram，把昼夜、季节与云层变化变成极具画面感的纹理。</p>
+<p>入口：<a href="https://www.youtube.com/watch?v=0I7C8mhPLvQ">作者视频</a> · <a href="https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/">制作方法简介</a></p>
+<p><strong>10. 在《微软模拟飞行 2024》里，开着《沙丘》的扑翼机飞过现实城市</strong></p>
+<p>12月10日上线的 Dune Ornithopter Expansion 提供三项训练、五项计时任务和一次救援挑战，玩家能飞往厄拉科斯沙漠，也可在真实地球的自由飞行模式使用科幻扑翼机。值得尝试这种拍打机翼的飞行体验与普通飞机有什么不同。首周免费体验已经结束，现在是付费扩展。</p>
+<p>入口：<a href="https://www.flightsimulator.com/dune-msfs2024/">微软飞行模拟器官网</a></p>
+<p><strong>11. 一只 254 克的风机，能吹出厂商标称 70 米每秒的气流</strong></p>
+<p>NITECORE CW23 于 2026 年推出，主打摄影造型和轻量清洁：160W 无刷电机，127×67×38mm，半按吹风、全按加强档。配合附件还能切换为吸尘使用，标称吸力达6000Pa。强劲风力集中在手掌大小的体积里，是有趣的工具设计；峰值数据来自厂商，不等同于持续运行性能。</p>
+<p>入口：<a href="https://www.nitecore.com/product/cw23">NITECORE 官方规格</a> · <a href="https://www.youtube.com/watch?v=AfAHhLe9DJM">2026 年产品展示</a></p>
+<p><strong>12. 把自己的声音直接打印在圆筒上，用唱针读出来</strong></p>
+<p>创作者 Unnecessary Automation 在 12 月 20 日演示了 FDM 打印的留声筒：把自录声音编码到沿圆筒螺旋行进的表面起伏里，然后用自制机器的唱针、拾音器读取。视频中可以看到他反复调整转速、针尖、机架振动及打印速度，逐步让原本刺耳的噪声变得可辨识。</p>
+<p>入口：<a href="https://www.youtube.com/watch?v=5O_xlzWCqns">作者完整制作视频</a></p>
+<p><strong>13. Windows 文件管理器终于可以直接预览 3D 模型和设计文件</strong></p>
+<p>12 月发布的 ShellThumbs 是 MIT 开源的 Windows 10/11 文件管理器扩展，支持 171 种以上主要文件格式的缩略图及预览，包含 GLB、FBX、STL、PSD、SVG、RAW 和多种 CAD 格式。部分三维文件可在预览窗旋转缩放，不必逐个启动建模软件。项目仍在早期迭代，先看支持表，某些专有格式的缩略图依赖文件内嵌预览。</p>
+<p>入口：<a href="https://github.com/jishnu-kv/ShellThumbs">项目与支持格式</a> · <a href="https://github.com/jishnu-kv/ShellThumbs/releases">版本下载</a></p>
+<p><strong>14. 一本可以从任意一章开始读的环形杂志</strong></p>
+<p>No Ideas 为 Figma Config 2026 设计了《Start Anywhere》，把杂志分成三部分，用螺旋装订、各自独立的封面和旋转页码表达设计流程可从不同环节开始的理念。设计师在 9 月 Nicer Tuesdays 演讲中展示了四种初始方案、立体封面测试以及实际印刷过程，值得看它如何把抽象概念转化成书本的实体结构。</p>
+<p>入口：<a href="https://nicertuesdays.itsnicethat.com/talks/no-ideas-15-september-2026">设计师演讲与图文</a> · <a href="https://store.figma.com/products/2026-config-zine">成品</a></p>
+<p><strong>15. 一口公元 798 年的古钟，即将可以在网上亲手敲响</strong></p>
+<p>河内博物馆和 FPT 于 12 月介绍新数字展厅，项目已对 1550 件文物做三维数字化，并整理两万份档案。展馆以 3D Gaussian Splatting、VR360 复现；其中 Thanh Mai 古钟允许观众放大看纹样和模拟敲钟。公众平台预计2027年1月开放，本期先看项目图和数字化方法，不是已经可在线游览的入口。</p>
+<p>入口：<a href="https://fpt.com/en/news/fpt-partners-with-hanoi-museum-to-bring-thang-long-hanoi-heritage-into-the-digital-space">项目方发布</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-30</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-30</guid>
 <pubDate>Wed, 30 Dec 2026 02:11:33 GMT</pubDate>
@@ -305,56 +355,6 @@
 <p><strong>15. 《无限大》把上海与杭州的城市景观拼成一座开放世界</strong></p>
 <p>12 月新公开的单人玩法预告里，Ananta（《无限大》）展示了受东方明珠、外滩、武康路、西湖和龙井等景观启发的崇霄市，以及不同角色的城市任务。值得关注的是现代城市给移动和任务系统提供了怎样的路线设计。PS5 版计划 2027 年 1 月 15 日推出。</p>
 <p>入口：<a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed">官方玩法预告</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-24</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-24</guid>
-<pubDate>Thu, 24 Dec 2026 02:09:03 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 49 克镁铝合金鼠标，用完一块电池直接换下一块</strong></p>
-<p>Angry Miao 的 Infinity .100 R2 将金属外骨骼设计继续做到了第二代。官方标称含电池 49 克、无线 8K 回报率下续航约 30 小时，磁吸电池更换后约 1.2 秒重新连接，接收器也能给备用电池充电。值得看外骨骼哪里刻意保留材料、哪里镂空，还有开放的 3D 打印握持配件。</p>
-<p>入口：<a href="https://store.angrymiao.com/products/am-infinity-mouse-100-r2?variant=68353458012384">官方设计与规格</a></p>
-<p><strong>2. 截图后从屏幕角落直接拖到另一个软件</strong></p>
-<p>12 月发布的 ScreenCut 是 Windows 11 上的 MIT 开源截图与录屏工具。截图后生成小缩略图，可以直接拖入文档、文件夹或聊天窗口；箭头、编号、裁切等在历史记录里仍然可改。它也能使用 Windows 本地 OCR，提供免安装版，目前仍是早期版本。</p>
-<p>入口：<a href="https://github.com/UnifiedOblivion/ScreenCut">项目与下载</a></p>
-<p><strong>3. 上海博物馆把八大山人的书画带回同一个展厅</strong></p>
-<p>上博东馆《大音希声》展览于 12 月 19 日开放，至 2027 年 3 月 22 日，借展包括国内外多家博物馆的收藏。值得对照他不同时期的花鸟、山水如何用极少的笔墨支撑画面重心，以及展览放在一起的仿作与真迹。12 月 24 日晚另有线上专家导赏直播。</p>
-<p>入口：<a href="https://www.shanghaimuseum.net/mu/upload/202612/50cfdc8c-1f7f-493d-9582-d60fbf4c559f.pdf">上博官方展览资料</a> · <a href="https://www.jfdaily.com/sgh/detail?id=4116842">导赏安排</a></p>
-<p><strong>4. 《异星水域 2》潜水艇加装腿以后，可以在海底走路</strong></p>
-<p>《Subnautica 2》12 月 1 日推出首次大型抢先体验更新 Tar Trek，添加 Tar Delta 区域、故事章节、新生物和 FROG 底盘。底盘把 Tadpole 舱变成带臂和腿的水下载具，探索路线不再全靠潜水和游动。旧玩家可以回去试试探索工具怎样改变地形利用方式。</p>
-<p>入口：<a href="https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-trailer">开发商预告</a> · <a href="https://store.steampowered.com/app/1962700/Subnautica_2/">Steam</a></p>
-<p><strong>5. 一条 3.5 米长的纸板鲸鱼，在音乐节上空游动</strong></p>
-<p>创作者 Uzupan 为今年的 Flows Festival 制作了约 6.5 公斤的装置，主体由手切纸板组成，关节用激光切割的木件连接，多根线牵引身体弯曲。最值得看的是两段制作影片里从模型放样到动力不足、再到最后调整机械结构的过程。</p>
-<p>入口：<a href="https://uzupan.com/projects/flying-whale/">作者制作记录</a> · <a href="https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/">Hackaday 介绍</a></p>
-<p><strong>6. 从公元前 3400 年开始，把世界地图按年份拖着看</strong></p>
-<p>12 月上线的 annovisual 把约 5400 年的历史疆界放进一张地图，可在平面地图、地球视图之间切换，拖动年份看政权疆界变化，并查看数据来源。适合比较同一地区相隔几个世纪的版图，不必为了查一次历史区划在网上翻一堆不同时期的地图；早期疆界有重建误差。</p>
-<p>入口：<a href="https://annovisual.org/">在线历史地图</a></p>
-<p><strong>7. Apple Music 专辑在手机里变成一整架唱片</strong></p>
-<p>Ripple Player 把专辑封面、书脊和背面曲目表做成可翻动的实体唱片界面，选中专辑后放到虚拟唱盘上播放。近期版本还调整了操作布局与 AirPlay，适合用来试试以「选一整张专辑」替代逐首滑动的交互；多数专辑播放需要 Apple Music 订阅。</p>
-<p>入口：<a href="https://apps.apple.com/us/app/ripple-player/id6828347986">App Store</a></p>
-<p><strong>8. 浏览器里拆开《回到未来》的 DeLorean 时间机器</strong></p>
-<p>设计师 Evil Rabbit 的交互模型于 12 月进入 Codrops 的新项目选集。模型可以旋转、打开车身、分解零部件，呈现 DeLorean DMC-12 及电影里不同版本的改造。值得看同一台车的外壳和外挂装置如何组合，以及拆解动画如何让复杂结构变得容易理解。</p>
-<p>入口：<a href="https://delorean.evilrabbit.com/">交互体验</a> · <a href="https://tympanus.net/codrops/discover/delorean-time-machine/">项目介绍</a></p>
-<p><strong>9. 这张沙发不用泡沫做坐垫，而是用金属丝支撑</strong></p>
-<p>韩国设计师 Jisu Yoon 的 Re-flat Pack Sofa 获得今年 SIT 家具设计奖，并入选 Designboom 年度读者票选设计。它把超弹性的镍钛合金杆包裹织物后手工编织，支撑结构和坐垫做在一起。收拢可形成直径约 25 厘米的束状物，属于设计作品，值得看它如何利用材料本身的恢复能力。</p>
-<p>入口：<a href="https://www.sitaward.com/winners/sit/2026/993/0/">奖项作品页与图片</a></p>
-<p><strong>10. 《Bellwright》的马匹开始进入村庄生产链</strong></p>
-<p>这款中世纪开放世界生存与聚落建设游戏 12 月更新加入骑乘、农耕重做、车辆运输和专用服务器。马不仅能骑，还涉及训练和农业、运输；作物按行种植，支持轮作。比单纯加入坐骑更有意思的是，它改变了村庄如何安排农田、道路与物流。</p>
-<p>入口：<a href="https://steamcommunity.com/app/1812450/announcements/?l=english">开发商更新说明</a></p>
-<p><strong>11. 一台只能看、不能拍照的袖珍「相机」</strong></p>
-<p>京都新工艺舍今年新增 UNOSCRA Lite，把镜头、螺旋对焦机构、镜面和观察屏装进小巧彩色外壳，光学图像就直接出现在观察窗口里。它没有传感器也不存照片，可以观察移动时的画面、景深和对焦变化，体验一下取景本身。</p>
-<p>入口：<a href="https://newcraftshop.com/en-intl/products/unoscra-lite">设计方产品页</a></p>
-<p><strong>12. 把机械表拆成金属零件，再用 CG 逐个拼回去</strong></p>
-<p>Motion Design Awards 12 月刊出《The Anatomy of an Icon》的创作者幕后文章。作者以爱彼 Royal Oak 为灵感研究真实制造，再将形体、表链和零件组合做成黑白短片。文中还展示了 Houdini 模拟和 Blender、Redshift 渲染的分工，特别值得看去掉色彩后怎样仅用金属反射和轮廓表现材质。</p>
-<p>入口：<a href="https://www.motiondesignawards.com/magazine/5/the-making-of-the-anatomy-of-an-icon">作者幕后文章</a></p>
-<p><strong>13. 一套会自己给程序代码上色的等宽字体</strong></p>
-<p>Shu Ding 与 Vercel 的 Geist Mono Highlight 是一个很有趣的彩色字体实验：在普通代码块和文本输入框中，字体本身就能承担部分语法高亮效果，不必为每个词生成额外 HTML 标签。值得看字体技术如何跨进通常由编辑器处理的交互领域。</p>
-<p>入口：<a href="https://geist-mono-highlight.vercel.app/">字体演示</a> · <a href="https://tympanus.net/codrops/discover/geist-mono-highlight/">项目介绍</a></p>
-<p><strong>14. 这个 165W 四口充电器可以切换查看温度与各口功率</strong></p>
-<p>ROVE 本月发布 POWER NEO 165W，单个 USB-C 口可输出最高 140W，两台设备可分配 100W 和 65W，屏幕可查看端口功率、充电时间和温度。官方注明持续高负载过热时会降到 70W，显示热保护状态；仍是预购产品，值得了解这类高功率小型化电源如何展示实际工作状态，等第三方持续负载测试再判断。</p>
-<p>入口：<a href="https://www.rovedashcam.com/blogs/rove-dash_cam/introducing-rove-power-neo-100w-and-neo-165w">官方发布与展示</a></p>
-<p><strong>15. 在大西洋海底找到一座沉没了约五百万年的珊瑚岛</strong></p>
-<p>Schmidt Ocean Institute 11 月公布中大西洋洋脊考察结果，发现一座古老沉没环礁，顶部位于水下约 900 米，并在约 4300 米深处记录珊瑚与海绵聚集的生态群落。官网的深海照片展示了昔日浅海留下的化石与今天深海生物形成的两种截然不同的表面质感。</p>
-<p>入口：<a href="https://schmidtocean.org/scientists-discover-sunken-prehistoric-coral-island-rich-with-sea-life-on-mid-atlantic-ridge/">考察机构原文与媒体素材</a></p>]]></description>
 </item>
 </channel>
 </rss>
