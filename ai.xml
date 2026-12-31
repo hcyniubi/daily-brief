@@ -7,6 +7,43 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/ai.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>AI 日报｜2026-12-31</title>
+<guid isPermaLink="false">urn:daily-brief:ai:2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 01:49:24 GMT</pubDate>
+<description><![CDATA[<p><strong>1. Kandinsky3D：一张图生成细致网格，再烘焙金属度与粗糙度贴图</strong></p>
+<p><strong>进展：</strong>Sber 团队公布 Kandinsky3D 几何与材质两个工作流：先粗略构造体积、再细化薄结构和表面；材质模型保持原网格拓扑，根据六个固定视角生成底色、金属度和粗糙度。可导出带材质的 GLB。官方 H100 测试中几何模型 CPU offload 的已分配显存峰值为 13.43 GiB，材质逐层卸载为 10.31 GiB；复杂形状仍可能需要更多显存。</p>
+<p><strong>用途与实测方向：</strong>可用同一张透明背景物件图对比 TRELLIS.2 与 Kandinsky3D，重点检查转角、薄片和背面形态，再单独比较材质贴图。官方 Python、Windows/WSL2/Linux 安装及 ComfyUI 示例已给出。代码 Apache-2.0；官方列出几何、材质权重入口，但本次未独立打开权重文件列表与许可正文；DINOv3 需要另行申请访问。</p>
+<p>来源：<a href="https://github.com/ai-forever/Kandinsky3D">原文1</a> · <a href="https://huggingface.co/ai-forever">原文2</a></p>
+<p><strong>2. LLaDA3.0-Air-Preview：同一模型先并行拟稿，再自回归验证</strong></p>
+<p><strong>进展：</strong>蚂蚁 InclusionAI 发布视觉语言模型预览版，基于 124B-A5.5B 的 Ling-3.2-Air，使用块扩散并行产生候选 token，由同一模型自回归验证，无需额外草稿模型。官方 BF16 同模型对照中，普通任务端到端速度提升 3.27 倍，视觉语言任务 2.58 倍， agent 单步平均 2.44 倍。</p>
+<p><strong>用途与实测方向：</strong>这种结构对长答案、图表推理和多步骤工具调用有价值。可以对同一份报告开启和关闭 Self-Spec，比较延迟、答案正确率与工具参数。官方 MIT 权重约 233 GiB，SGLang 专用分支需要 Linux 和四张支持 BF16、FlashAttention-3 的 GPU，属于服务器方案。</p>
+<p>来源：<a href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview">原文1</a></p>
+<p><strong>3. DesignX：让设计 Agent 先搜索版式，再把内容做成可编辑设计</strong></p>
+<p><strong>进展：</strong>港中文等团队发布 DesignX，官方仓库提供一个可检索的设计库，约 36,306 个模板、163 种设计类型，含多页排版。它让 Agent 先展示版式供选择，再按构成、字体和色彩修改内容；同名论文提出从平面图拆出图片、矢量图形和文本的框架，提供在线拆分演示。</p>
+<p><strong>用途与实测方向：</strong>适合先挑版式再生成海报或幻灯片。用一张自己的版式图试拆分，检查文字能否编辑、图形是否真正矢量化、被遮挡物体能否正确补全。官方 Skill/CLI 可接 Codex 等 Agent（Python 3.11+）；检索本身不需要图像生成模型。仓库 `imagegen/` 为 Apache-2.0，整个仓库暂无统一许可证；拆分完整模型权重及商业许可尚未确认。</p>
+<p>来源：<a href="https://github.com/Aixio-AI/DesignX">原文1</a> · <a href="https://huggingface.co/papers/2612.43775">原文2</a> · <a href="https://huggingface.co/spaces/AIXIO/DesignX-Image-Decomposition">原文3</a></p>
+<p><strong>4. Stem Fission：Meta 的本地音频分轨模型公开权重</strong></p>
+<p><strong>进展：</strong>Meta 发布音乐源分离模型，把输入音频拆成主唱、鼓、贝斯、其余乐器，并有单独的去混响模型。官方模型卡列出 Large 约 10.34 亿参数、BF16 推理约 7 GB 显存；Small 约 4.44 亿参数、约 4 GB 显存；去混响版约 9.09 亿参数、约 7 GB 显存。</p>
+<p><strong>用途与实测方向：</strong>可以对自录或有权处理的混音素材比较小、大模型在人声尾音、鼓镲残留与低音串轨上的差异，用于混音练习或自有录音处理。官方 CLI 通过 `stem-fission` 本地推理，首次运行自动下载权重。代码及权重 MIT。</p>
+<p>来源：<a href="https://huggingface.co/facebook/stem-fission">原文1</a> · <a href="https://github.com/facebookresearch/stem-fission">原文2</a></p>
+<p><strong>5. FlashLVSM：输入数百张参考照仍保持快速的新视角渲染</strong></p>
+<p><strong>进展：</strong>12 月 29 日论文和模型公开。FlashLVSM 把空间上接近的参考图分组，每次渲染只取最相关的一组六张，并缩减 token 和采用 FP8。作者实测单张 RTX 5090 渲染 256×256 画面达到 188 FPS，从 32 张到 256 张参考图仍保持该渲染速度，更多视角可改善质量。</p>
+<p><strong>用途与实测方向：</strong>这适合研究大量多视角照片如何生成连续的虚拟相机画面。值得比较增加源图后遮挡边缘是否更稳定，另记录预编码耗时和总显存（188 FPS 是渲染环节）。官方 Python 代码提供 256/512 两个分辨率权重，各 5.4 GB FP32；代码权重 CC BY-NC 4.0，另受上游非商用条款限制。</p>
+<p>来源：<a href="https://github.com/Younggeun-L/flashlvsm">原文1</a> · <a href="https://huggingface.co/LeeYG/FlashLVSM">原文2</a></p>
+<p><strong>6. YiMu v1：通过文字不断改变数字角色的讲话、动作和场景</strong></p>
+<p><strong>进展：</strong>华为诺亚方舟实验室等发布 YiMu v1，29 日放出四步推理代码和 4.15 GB LoRA。参考图、授权语音样本和连续文本指令共同控制角色的动作、对话、与道具互动及场景变化，输出同步音视频。论文并行低精度方案达到 768p/24 FPS，首帧等待 900 ms。</p>
+<p><strong>用途与实测方向：</strong>相比固定口播，值得观察自创角色做跨镜头动作时的身份稳定性、拿放物件的手指和接触关系。官方提供 Linux 视频文件生成示例，需 MiniMax-H3 Ref2VA、Pika H3 Flex LoRA 和 YiMu LoRA，三者约需 140 GiB 磁盘；实时部署指引 LightX2V，单卡显存未核实。代码 Apache-2.0，模型均受 MiniMax H3 Community License Agreement 约束。</p>
+<p>来源：<a href="https://huggingface.co/YiMu-VidGen/YiMu-v1">原文1</a> · <a href="https://github.com/YiMu-VidGen/YiMu">原文2</a></p>
+<p><strong>7. Pebble 1.5：不足一亿参数的小型模型也能接收图像</strong></p>
+<p><strong>进展：</strong>basically AI 发布实验性 97.5M 参数模型，融合 18 层 GRU 与 6 层分组查询注意力，支持中英德语及 224×224 图像输入，全部权重约 198 MB。训练序列为 4K，配置的 128K 上下文未经验证；官方强调事实、语言与视觉理解能力尚弱。</p>
+<p><strong>用途与实测方向：</strong>价值在于超小型模型可以运行到普通 CPU 或低功耗设备。可用简单物品分类、固定格式的三语短句测试它的速度和准确率。官方 `inference.py` 支持 CPU/GPU、图文多轮；Transformers 示例仅文本，模型代码与权重 Apache-2.0，第三方组件另有条款。</p>
+<p>来源：<a href="https://huggingface.co/basically-ai/Pebble-1.5">原文1</a></p>
+<p><strong>8. Manina-4B-HD：专门定位手机界面里的文字与小图标</strong></p>
+<p><strong>进展：</strong>近期进入 Hugging Face 论文热门榜的 Manina 基于 Qwen3.5-4B，每张截图限制 1280 个视觉 token，一次前向计算输出矩形框及点击中心点。作者 ScreenSpot-v2 手机子集达到 96.81%，其中小图标 93.36%（197/211），文字 99.31%（288/290）。</p>
+<p><strong>用途与实测方向：</strong>可做界面辨识或 Agent 的视觉定位模块：拿高密度设置页、工具栏，测试同名或无文字图标、横向长列表的定位是否准确。开放版只输出坐标框，不负责连续点击操作；可试作者在线演示或 Transformers，本次未确认桌面显存实测。权重 Manina Research License 1.0，商用授权需另查条款。</p>
+<p>来源：<a href="https://huggingface.co/manina-ai/Manina-4B-HD-1.0">原文1</a> · <a href="https://huggingface.co/spaces/henryht11111/Manina-4B-HD-1.0-Demo">原文2</a></p>]]></description>
+</item>
+<item>
 <title>AI 日报｜2026-12-30</title>
 <guid isPermaLink="false">urn:daily-brief:ai:2026-12-30</guid>
 <pubDate>Wed, 30 Dec 2026 01:07:35 GMT</pubDate>
@@ -227,43 +264,6 @@
 <p>更新：新基准提供 70 个全栈网站、约 4.7 万个测试，覆盖页面响应、视觉、交互流程及重启后数据保存。八个前沿模型整体通过率为 7.3%–26.1%；榜首 Claude Opus 5.5 在单独页面响应测项通过 71.2%，在多步交互流程中只有 21.8%。论文发现，智能体往往没有探索完状态变化就开始实现。代码、任务定义及验证器为 Apache 2.0，第三方参考内容限非商业研究。</p>
 <p>怎么试：从项目看测试案例和公开榜单。让编码助手修改自己的网页时，除了给目标截图，还准备一段操作录屏或明确列出点击、筛选、关闭、刷新后的状态；分别检查截图相似度和真实交互结果，能更快定位问题发生在理解需求还是实现阶段。</p>
 <p>来源：<a href="https://website-bench.com/">项目与榜单</a> · <a href="https://github.com/TIGER-AI-Lab/WebsiteBench">测试代码</a> · <a href="https://arxiv.org/abs/2612.39766">论文</a></p>]]></description>
-</item>
-<item>
-<title>AI 日报｜2026-12-24</title>
-<guid isPermaLink="false">urn:daily-brief:ai:2026-12-24</guid>
-<pubDate>Thu, 24 Dec 2026 01:40:45 GMT</pubDate>
-<description><![CDATA[<p><strong>1. GLM-5.4 正式开放权重，循环 Transformer 旗舰模型</strong></p>
-<p>更新：智谱 23 日开放此前发布的 GLM-5.4 权重，官方有 MXFP8 及 BF16 版本，BF16 模型卡列出约 754B 参数。采用循环 Transformer 架构，让部分计算重复经过共享层；支持 SGLang、vLLM、TokenSpeed 和 Transformers。权重卡标注自定义许可，按仓库许可使用。完整模型需要服务器级多卡资源，未核实普通桌面运行方案。</p>
-<p>怎么试：使用现成 API 给模型一份实际界面截图和一段既有代码，请它完成局部修改；对照改动是否破坏原有结构，比单测一次生成网页更有参考价值。</p>
-<p>来源：<a href="https://huggingface.co/zai-org/GLM-5.4">官方权重与运行入口</a> · <a href="https://huggingface.co/collections/zai-org/glm-54">权重集合</a></p>
-<p><strong>2. SenseNova Decision 4B：4B 模型直接预测物体位置、选项与视频时间段</strong></p>
-<p>更新：商汤开放基于 Qwen3.5 的多模态决策模型，不需要逐字生成坐标，而使用任务专用预测头一次前向计算输出 JSON。支持文字、图片及视频，最长 256K 上下文；BF16 权重已公开，官方 Q8 GGUF 计划 24 日提供，预计显存略高于 6 GB，具体会随上下文变化。模型与推理代码为 Apache 2.0，也须留意上游 Qwen 及运行库许可。</p>
-<p>怎么试：输入一张软件截图，请模型从几个相近图标中选出指定功能的位置，再加入模糊截图，看置信度能否反映定位的不确定性。官方 GGUF 使用配套 C++ 推理入口，而非常规聊天模型。</p>
-<p>来源：<a href="https://huggingface.co/sensenova/SenseNova-Decision-4B">BF16 模型卡</a> · <a href="https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF">GGUF</a> · <a href="https://github.com/OpenSenseNova/SenseNova-Decision">官方代码</a></p>
-<p><strong>3. Ideogram 4.6 Layerize 把平面图拆成透明图层和可编辑文字</strong></p>
-<p>更新：Ideogram 新增 Layerize API，可以从一张合成图中分离背景和独立物件，指定阴影与物件一起提取。开启 editable_text 参数还可得到可编辑的文字内容、位置、样式和颜色；无法还原的文字仍作为图像。ComfyUI v0.50.0 已加入付费合作节点，同时新增 Seedance 2.6 Flash。这些是云端接口，不是本地权重。</p>
-<p>怎么试：把自己拥有权利的一张带渐变阴影、遮挡和文字的海报拆层，移动前景物体，检查原位置是否留有阴影或残影，以及字体是否还原准确。</p>
-<p>来源：<a href="https://developer.ideogram.ai/v2/api-reference/images/layerize/ideogram-4-6">Ideogram API 文档</a> · <a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0">ComfyUI 版本入口</a></p>
-<p><strong>4. VOVR：只用视觉数据训练的单步视频修复模型</strong></p>
-<p>更新：香港理工大学团队发布论文、推理代码与权重下载说明。模型从低清视频提取图像及运动信息来约束生成，单步完成还原，作者提供 4 倍超分的 Fast 模式和更细致的解码器模式。官方权重地址暂未能独立打开，商业许可及桌面显存未核实。</p>
-<p>怎么试：对照 VOVR-Fast 和较大的解码器修复一段带转动细纹的旧视频，观察画面在逐帧播放时是否出现纹理漂移。后者由作者标注约为前者一半的速度。</p>
-<p>来源：<a href="https://github.com/PolyU-VCLab/VOVR">推理代码、权重下载说明</a> · <a href="https://arxiv.org/abs/2612.37737">论文</a></p>
-<p><strong>5. MiniSkydive：可接自己模型的实时桌面语音助手</strong></p>
-<p>更新：南京大学团队公开 Apache 2.0 项目，把连续听看与点击执行分离，支持打断，并能在快速执行和慢速推理之间切换。提供 macOS 安装包，Windows、Linux 和 Android 为预览。支持 OpenAI 兼容的视觉模型接口、Realtime 和 Gemini Live；内置本地 SenseVoice 语音识别，各依赖模型的许可需分别查看。</p>
-<p>怎么试：在空白文档或测试页面中，让它边听边操作，操作到一半时改变指令，观察是否能及时停下来并接受新要求。连接远程模型时注意实际传出去的屏幕内容。</p>
-<p>来源：<a href="https://github.com/MiG-NJU/MiniSkydive">源码与安装包</a> · <a href="https://arxiv.org/abs/2612.35593">技术论文</a></p>
-<p><strong>6. TinyASR：几十 MB 的本地多语言语音识别</strong></p>
-<p>更新：Telegram 官方账号发布 GPL-3.0 模型包及 Rust、C、WebAssembly 推理入口，包含 INT4 量化模型和原始 FP32 检查点。单个量化语言包约 30–38 MiB 压缩下载，作者称运行时占用约 46 MB 内存，可在手机、桌面和浏览器上做流式转写、词级时间戳和断句。</p>
-<p>怎么试：在浏览器演示中测试普通话、英语及夹杂专有名词的一段自己的语音，比较实时滚动转写与录音结束后复核结果的差异。</p>
-<p>来源：<a href="https://huggingface.co/TelegramMessenger/TinyASR">官方模型卡</a> · <a href="https://github.com/dkaraush/tinyasr">推理库</a> · <a href="https://dkaraush.github.io/tinyasr/web/">Web 演示</a></p>
-<p><strong>7. 混元 Hy World 3：从图像或文字生成可拆分编辑的 3D 世界</strong></p>
-<p>更新：腾讯混元公开技术报告和网页体验，模型先生成全景与新视角，再重建高斯场景；通过编码智能体进行场景分解、对象编辑及网格资产整合，可以继续在 3D 制作流程中使用。暂未找到本代可下载权重或本地推理许可。</p>
-<p>怎么试：在官方样例中重点看从原视角转到背面后的空间连续性，以及移动一个独立物件后背景有没有被合理补齐。物件可编辑程度比单张效果图的精细度更重要。</p>
-<p>来源：<a href="https://arxiv.org/abs/2612.34622">技术报告与官方体验链接</a> · <a href="https://3d.hunyuan.tencent.com/sceneTo3D">网页体验</a></p>
-<p><strong>8. WorkX：同一段对话里按任务复杂度切换本地与云端模型</strong></p>
-<p>更新：阿里团队 22 日发布论文，提供 Apple Silicon、macOS 26 及以上的 0.1.0 应用安装包，Windows 版仍在开发。论文九组模拟多轮任务中，混合推理较纯云端降低 42.61% 云端 token 和 38.05% 预估 API 费用，平均得分从 95.53 降至 86.44。可配置自己的模型；仓库提供说明和安装包，未核实完整应用源码许可。</p>
-<p>怎么试：把同一份不含敏感信息的长文档分别交给全云模式和混合模式进行整理、引用核对和改稿，记录准确率、处理时间和模型费用，判断节省的开销是否值得。</p>
-<p>来源：<a href="https://github.com/AMAP-ML/WorkX">官方项目及安装包</a> · <a href="https://arxiv.org/abs/2612.36899">论文</a></p>]]></description>
 </item>
 </channel>
 </rss>
