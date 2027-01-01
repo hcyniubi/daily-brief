@@ -7,6 +7,85 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2027-01-01</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 02:10:37 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 把太阳能板卷成一根可以塞进背包的管子</strong></p>
+<p>BILIGHT 将在 CES 2027 展出 LumiRoll 和 LumiScroll 两款柔性钙钛矿充电装置。户外版展开收光、卷起收纳；桌面版把太阳能薄膜藏在六边形壳体内，可在窗边抽出。不带内置电池，直接给设备供电，目前是展会首发预告，尚未核实零售发货。</p>
+<p><strong>值得一看：</strong>值得看这种形态如何改变便携太阳能板的体积和收纳方式。阴天、窗玻璃遮挡下的实际输出尤其值得等实测。</p>
+<p>来源：<a href="https://www.prnewswire.com/news-releases/bilight-heads-to-ces-2027-for-the-global-debut-of-two-portable-solar-products-302967534.html">厂商发布</a></p>
+<hr />
+<p><strong>2. USB 设备究竟接到哪一个控制器上，可以直接画成树</strong></p>
+<p>Porty 的 Windows 和 macOS 预览版把 USB、显示器、扩展坞和设备之间的连接关系可视化，9月的1.0.6改善了显示器与供电信息的标注。顺着摄像头或硬盘节点回看就知道经过哪些集线器，以及系统报告的当前链路速率。Windows 发布包未签名。</p>
+<p><strong>值得一看：</strong>排查扩展坞下多个设备共用带宽尤其方便；USB2和USB3分支可能属于同一个物理接口，报告的协商速率也不等于实际传输速度。先看作者的实机图解就能理解。</p>
+<p>来源：<a href="https://porty.walt.online/guides/usb-device-tree-windows/">Windows 图解</a> · <a href="https://github.com/waltzaround/porty/releases/tag/v1.0.6">版本说明</a></p>
+<hr />
+<p><strong>3. 在外滩看法国御窑怎样从设计稿做到瓷器</strong></p>
+<p>外滩源壹号的《情以载物：法国宫廷御窑塞弗尔的求臻之旅，1740—1900》展出200余件藏品，包括150多件瓷艺作品、36件原始图绘手稿及玛丽·安托瓦内特王后的定制器物，展至2027年2月28日。</p>
+<p><strong>值得一看：</strong>尤其值得看器型设计图、博物学手稿与完成品的对照，同一种釉色、金边或植物装饰在不同轮廓上的变化。地址中山东一路33号二楼，开放时间10:30—17:30，17:00停止入场，春节馆休另见官方。</p>
+<p>来源：<a href="https://whlyj.sh.gov.cn/gqfc/20261210/5176e9013b9c40d2bdee343503dd8082.html">上海文旅局展览详情</a></p>
+<hr />
+<p><strong>4. 《恐鬼症》重做了一栋老房子，也重做角色定制</strong></p>
+<p>Kinetic Games 年末发布 v0.21.0.0：42 Edgefield Road 保留整体空间布局，重建地下室、厨房及可互动道具，同时更新人物皮肤、衣物、眼睛和头发的材质以及外观定制界面。</p>
+<p><strong>值得一看：</strong>熟悉原地图的玩家可以用原来的知识探索新的互动和秘密。多人合作调查的氛围如何受室内布置与交互改变，也值得对照。</p>
+<p>来源：<a href="https://www.kineticgames.co.uk/news/phasmophobia-v02100-december-update-patch-notes">更新公告和图集</a></p>
+<hr />
+<p><strong>5. 开箱一台在纸箱里沉睡了四十多年的宽屏电脑</strong></p>
+<p>Tech Tangents 近期展示1983年的CDI DOT个人电脑，采用8088处理器，配备可显示132列文字的宽屏CRT、内置热敏打印机及当时少见的3.5英寸软盘。全新库存机器仍能启动。</p>
+<p><strong>值得一看：</strong>最有趣的是这台便携办公电脑的工业设计：打印机藏在屏幕后，文档的显示宽度与打印用途相配合；但软盘格式没有成为通用标准，数据交换困难。</p>
+<p>来源：<a href="https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/">开箱报道及原视频</a></p>
+<hr />
+<p><strong>6. 水星的完整圆盘照，来自即将绕着它近距离观察的相机</strong></p>
+<p>欧洲航天局12月公开 BepiColombo 主科学相机拍摄的水星全貌，拍摄于10月18日；欧洲MPO和日本Mio两艘轨道器已于12月分离，计划2027年4月开始科学观测。</p>
+<p><strong>值得一看：</strong>这张照片特别在于到达正式科学轨道后，相机每次看见的将是解析度更高的一小片地表，而不再是一整颗水星。官方页面有原始图像与成像解释。</p>
+<p>来源：<a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury">ESA 原图与任务说明</a></p>
+<hr />
+<p><strong>7. 把 iPhone 照片编成能够翻页的立体相册</strong></p>
+<p>Seeora 1.2.1 新增更多动态照片效果、循环视频和GIF导出，以及从系统分享菜单直接导入照片。此前版本已有3D翻页视频、照片深度视差及PDF相册导出。iOS 17及以上，开发者称照片在本地处理，免费导出有水印。</p>
+<p><strong>值得一看：</strong>比单纯套滤镜更值得一试的是用旅行照片制作有连续页序的相册，再导出短翻页动画；新加坡商店页面已上架，其他地区可用性另查。</p>
+<p>来源：<a href="https://apps.apple.com/sg/app/seeora-3d-live-photo-collage/id6833451550">App Store 介绍及版本记录</a></p>
+<hr />
+<p><strong>8. 网页中的雪地能踩出真正有深度的脚印</strong></p>
+<p>Max Liebscher 新发布 GroundsJS，包含58种程序化地面，雪、泥、沙、石材可以根据磨损和湿度改变，部分地面记录脚印与车辙。支持Three.js的WebGL和WebGPU渲染路径，代码Apache-2.0。</p>
+<p><strong>值得一看：</strong>打开项目里的演示滚动小球，观察它如何根据地面高度起伏及材质切换改变表现。地表反应不是单独叠一张印迹贴图，适合作为实时场景制作参考。</p>
+<p>来源：<a href="https://github.com/maxliebscher/groundsjs">项目与交互演示入口</a></p>
+<hr />
+<p><strong>9. 儿童木积木的品牌字体，本身就是木积木</strong></p>
+<p>Odd Works 为 Toyto 设计了一套视觉识别，定制字标从玩具的几何块面提取形状，再配合简单的图形与富有触感的材质摄影。2026年作品发布，11月设计媒体刊登案例。</p>
+<p><strong>值得一看：</strong>视觉系统用产品本身的结构建立识别度，留白克制、色彩明快，值得看字标、包装、摄影及说明书如何在同一组基本形状下变化。</p>
+<p>来源：<a href="https://www.itsnicethat.com/articles/odd-works-toyto-graphic-design-project-021126">设计案例及图片</a> · <a href="https://oddworks.studio/">设计师作品集</a></p>
+<hr />
+<p><strong>10. 《RuneScape: Dragonwilds》现在能用乐器探索地图与建造精灵风格房屋</strong></p>
+<p>12月的 Luminance 1.1 免费更新加入精灵聚落、竖琴探索机制、Prayer技能及新的建造材料。官方月末回顾展示玩家用这些组件搭成教堂、庄园，甚至仅用梁柱拼出巨大雕塑。</p>
+<p><strong>值得一看：</strong>适合喜欢生存建造和探索的玩家，尤其是看精灵建筑组件如何被玩家组合出不同尺度和轮廓。额外复古外观包为付费内容，官方计划2027年加入模组工具。</p>
+<p>来源：<a href="https://dragonwilds.runescape.com/news/tmia-dec-26">12月回顾和玩家作品图</a></p>
+<hr />
+<p><strong>11. 让数字雕塑的笔尖真的感受到表面阻力</strong></p>
+<p>Haply 与 Hexagon 宣布在 CES 2027 展示 MinVerse、Inverse3 力反馈控制器和 Geomagic Freeform 结合的雕塑流程。通过连接桌面机械臂的笔进行切削、塑形，手能感到模型表面的阻力；软件2026.1已加入适配。</p>
+<p><strong>值得一看：</strong>比普通数位笔有趣的地方在于触觉反馈用于表达凹凸、接触与边缘。可以关注现场演示中的玩具设计、扫描模型修补和纪念币雕刻，看看它对形体塑造有多大实际帮助。</p>
+<p>来源：<a href="https://www.haply.co/blog/haply-robotics-and-hexagon-bring-digital-design-you-can-feel-to-ces-2027">厂商演示预告</a></p>
+<hr />
+<p><strong>12. 一只由太阳能供电的 ESP32 墨水屏手表</strong></p>
+<p>Daniel Ansorregui 4月公开 LightInk 项目，记录从 Watchy 改造到自制PCB的历程。为了降低能耗，他把高频刷屏任务放到短暂唤醒过程中，在数据显示更新时尽量让主芯片休眠；作者记录过一只原型使用电池运行9个月。</p>
+<p><strong>值得一看：</strong>看项目中的功耗曲线比看成品更有意思：原本仅启动芯片就消耗约六成工作能量。由此能理解低功耗设备为什么要尽量缩短唤醒的时间。个人原型并非量产防水手表。</p>
+<p>来源：<a href="https://hackaday.io/project/205564-lightink">制作历程、图纸与源码入口</a></p>
+<hr />
+<p><strong>13. 把 Blender 工程直接变成网页里的三维作品</strong></p>
+<p>Andrew Woan 的 Blended Export 在12月底受到Codrops关注。这款桌面工具读取.blend文件，将EEVEE材质、灯光和动画等转换为可浏览的Web工程，可下载ZIP自行部署。支持Windows 10/11以及Apple Silicon Mac，需Blender 5.0之后的版本。</p>
+<p><strong>值得一看：</strong>适合把三维作品放进网页，不必从零手写渲染代码。现阶段导出的场景没有交互，复杂Cycles材质与超大场景支持有限；免费导出有水印，商业许可为一次性付费。</p>
+<p>来源：<a href="https://www.blendedwebartists.org/products/blended-export">产品页</a> · <a href="https://tympanus.net/codrops/discover/blended-export/">实例与限制</a></p>
+<hr />
+<p><strong>14. 切换游戏时，让电脑自动调整显示器和音频输出</strong></p>
+<p>DisplayMagician 3.0预览版12月31日更新。可以保存多个显示配置，包括分辨率、HDR、刷新率、布局和音频设备，再绑定游戏启动快捷方式。新版支持混合显卡，能在游戏退出后恢复所需应用。</p>
+<p><strong>值得一看：</strong>使用多显示器或赛车设备时尤其有用，比如在桌面和游戏配置之间一键切换。注意当前是测试版，从旧版升级须重新建立显示器配置，日常电脑可先保留稳定版。</p>
+<p>来源：<a href="https://github.com/terrymacdonald/DisplayMagician/releases">完整更新日志</a></p>
+<hr />
+<p><strong>15. 用一亿五千万像素的相机重新扫描十七万余张历史底片</strong></p>
+<p>美国国会图书馆在2026年的专题中介绍了FSA/OWI摄影档案为期16年的高清数字化项目，约17.5万张1935—1944年黑白底片，包括农场、城市街道和日常工作。更新设备之后，过去需要四次拍摄才能拼合的底片可一次拍完。官方预计2026年底收尾，尚未查到最终全部完成的确认。</p>
+<p><strong>值得一看：</strong>打开档案不妨放大背景里的店铺招牌、衣物、窗户和街道细节；专题同时提供了底片保管、清洁及翻拍过程，能了解影像数字化为何花费这么久。</p>
+<p>来源：<a href="https://lcm.loc.gov/issue/september-october-2026/preserving-the-175000-fsa-photographs-one-at-a-time/">数字化幕后</a> · <a href="https://www.loc.gov/pictures/collection/fsa/">可检索图片档案</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2026-12-31</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2026-12-31</guid>
 <pubDate>Thu, 31 Dec 2026 02:41:01 GMT</pubDate>
@@ -305,56 +384,6 @@
 <p><strong>15. 一眼看到硬盘空间被哪些缓存和大文件吃掉</strong></p>
 <p>MIT 开源工具 dfdu 12 月发布 0.6.4，既有终端交互界面也有 Windows、macOS 和 Linux 图形界面，能显示目录树、面积图、最大文件和重复项目，并识别开发工具缓存、构建产物及旧安装包。可在扫描时开始浏览，提供只读模式；清理前值得先查看它对文件用途和删除建议的判断。</p>
 <p>入口：<a href="https://github.com/jordond/dfdu">项目与下载</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-25</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-25</guid>
-<pubDate>Fri, 25 Dec 2026 02:14:45 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 普通摄像头也能实现捏合点击和隔空拖拽</strong></p>
-<p>AirCursor 是一个 Windows 手势鼠标项目，把摄像头画面里的拇指、食指中点映射到屏幕光标，捏合后松开就是点击，持续捏合约 650 毫秒再移动可以拖拽。项目公开了 MIT 许可的核心与 Python 演示，画面在本机处理；跟踪丢失时自动松开鼠标键。真正值得试的是手放在桌边或扶手上时，它能不能保持光标稳定。</p>
-<p>入口：<a href="https://github.com/FarzamFattahi/aircursor">项目与使用演示</a></p>
-<p><strong>2. 影石做了一张厚度仅 5.25 毫米的电子照片</strong></p>
-<p>12 月推出的 Insta360 Toast 采用 3.7 英寸六色电子墨水屏，720×480 分辨率、约 43 克，支持远程换照片。400mAh 电池的官方测试续航约 195 天，条件是每天刷新一次、每两周传一次照片。它的意义在于可以像纸质照片一样常年摆着，观看时不用唤醒任何屏幕。</p>
-<p>入口：<a href="https://onlinemanual.insta360.com/toast/en-us/specs/specs">官方规格</a></p>
-<p><strong>3. 从报刊漫画到数字插画，沿着一百年的原稿看</strong></p>
-<p>《中国漫画百年回眸巡展》正在上海刘海粟美术馆展出，至 2027 年 1 月 10 日。300 件作品和历史文献串联早期报刊、连环漫画、动画和当代跨媒介创作。看点是同一种视觉叙事怎样随着印刷技术、传播载体和社会环境变化，逐渐形成不同的线条、造型和构图语言。</p>
-<p>入口：<a href="https://whlyj.sh.gov.cn/wbzx/20261124/d15429cdb77449bf838b475de4e84061.html">展览与地址</a></p>
-<p><strong>4. 《天外世界 2》第一部剧情扩展，角色加点也终于能随时改</strong></p>
-<p>12 月 2 日上线的 Side Effects Guaranteed 从一艘废弃飞船的求救信号展开，带来新的地点、人物和围绕犯罪组织权力交接的剧情。同期免费更新允许随时重置角色能力，并可在自定义游戏中修改升级获得的技能点数。想重新试一套完全不同的角色构筑，第二次探索会方便许多。</p>
-<p>入口：<a href="https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2">开发者介绍</a></p>
-<p><strong>5. 用 3D 打印和 15 个舵机做一只会走路的机器鸭</strong></p>
-<p>XGO-Duck 的制作者在 12 月公开了 Arduino Uno Q 版本的完整制作项目。Linux 端运行动作策略，STM32 负责传感器与舵机通信，网页用于配置和校准。比看一段机器人走路的视频更有意思的是，资料把机械结构、装配和强化学习仿真连接了起来，可以跟着读懂它怎样学会保持平衡。</p>
-<p>入口：<a href="https://makezine.com/projects/cyber-duck-build-the-xgo-duck-robot-a-diy-microduck/">制作者教程与资料</a></p>
-<p><strong>6. 网页里的纸张从十几个滚筒之间穿过，还能随鼠标变形</strong></p>
-<p>Clipo 团队在 12 月 23 日公开首页制作过程：在 Blender 中用 Geometry Nodes 设计纸片和丝带的几何逻辑，再把参数写成 JSON，在 Three.js 中实时重建，而非导出一整段预制动画。文章还能看到滚筒位置的在线编辑器以及多个场景共用一个画布的性能取舍。</p>
-<p>入口：<a href="https://tympanus.net/codrops/2026/12/23/clipo/">制作过程与现场演示</a></p>
-<p><strong>7. 折叠屏的转轴为什么需要一排不同比例的齿轮</strong></p>
-<p>iFixit 今年 10 月拆解了 iPhone Duo，展示弹簧、转轴齿轮与两块可电控脱胶的电池。尤其值得看他们根据拆解、专利及 CT 扫描建立的三维转轴模型：不同关节的转动如何改变屏幕弯曲形状，以及应力会在什么位置集中。</p>
-<p>入口：<a href="https://www.ifixit.com/News/119895/iphone-duo-teardown">拆解照片及分析</a></p>
-<p><strong>8. 把新发现的近五万颗小行星放回太阳系</strong></p>
-<p>鲁宾天文台公布了截至 12 月 8 日的小行星和彗星发现可视化，近五万个新发现的小行星被标在太阳系空间里。视频可以观察它们如何分布在不同区域，还有适合天文馆半球投影的版本。平时只看到小行星带的一圈示意图，这次可以欣赏观测数据的实际密度和分布。</p>
-<p>入口：<a href="https://rubinobservatory.org/gallery/collections/news-videos/noirlab2631a">天文台可视化视频</a></p>
-<p><strong>9. 把手机里那些只用过一次的截图集中清出来</strong></p>
-<p>Tidium 12 月更新了截图分类，可把验证码、订单、付款、聊天、地图等分别归组，并按体积整理大视频。照片分析按开发者说明在设备本地完成，删除前可确认；免费版有分析时间范围及每日删除数量限制。对于混在几万张照片里的临时截图，这种按内容检索比只看相册时间线省事。</p>
-<p>入口：<a href="https://apps.apple.com/sg/app/tidium-photo-file-organiser/id6788663430">App Store 版本记录</a></p>
-<p><strong>10. 近千块退役交通标牌，在海滩拼成一幅《神奈川冲浪里》</strong></p>
-<p>意大利艺术家 Maurizio Sergiusti 的 Urban Pixel: The Last Wave 用真实旧路牌保留原有的色彩、反光层、锈蚀和刮痕，作为巨幅图像的组成像素。作品在今年获得 designboom 读者艺术奖。值得看航拍和近景的反差：远看是海浪，低头则是城市里一块块废弃物的物质历史。</p>
-<p>入口：<a href="https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/">作品照片</a></p>
-<p><strong>11. 把多个游戏平台的库、存档和截图收进一个客户端</strong></p>
-<p>efxlve Launcher 在 12 月 21 日发布新版，能汇集 Steam、Epic、GOG、EA 等平台游戏，近期还扩展了 Rockstar 支持。与普通聚合启动器不同，它还提供独立存档备份和分卷安装文件归档工具，能把大游戏拆成适合 FAT32 或光盘容量的备份卷；原商店的所有权和验证机制仍需保留。</p>
-<p>入口：<a href="https://github.com/efxlve/efxlve_launcher/releases">开源项目与版本记录</a></p>
-<p><strong>12. 让一个动作技能同时决定战斗和地图探索</strong></p>
-<p>《Queen’s Domain》的两人开发团队在 12 月分享了关卡设计。游戏从一把可在空中冲刺的剑开始，之后玩家会逐渐发现它与不同能力组合起来能到达意外的地点。这篇访谈尤其值得看他们如何把移动、战斗和隐藏路线揉进几十小时的探索体验，减少单纯依靠任务提示引导的设计。</p>
-<p>入口：<a href="https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/">关卡设计访谈</a></p>
-<p><strong>13. 录网页动效不用再担心显卡卡顿时掉帧</strong></p>
-<p>14islands 的 ScrollCapture 为 Mac 制作，12 月开放使用。它把滚动过程按帧生成视频，还可保存指针动作、点击与时间线，支持有复杂 WebGL 场景的网站。录制作品集页面或者展示交互动画时，可以把滚动节奏调好再导出；免费版视频带水印。</p>
-<p>入口：<a href="https://tympanus.net/codrops/discover/scrollcapture/">工具演示</a></p>
-<p><strong>14. 这盏蘑菇形状的灯，有一部分真的是长出来的</strong></p>
-<p>设计师 Justin Wan 的 GOURDO 把菌丝体与丝瓜络纤维结合，让菌丝在纤维中形成支撑结构，再利用丝瓜络较疏松的外层过滤灯光。项目于今年公开，并获 12 月 designboom 读者设计奖。灯罩上那些大小不一的孔洞本身就是材料结构，比塑料模仿自然纹理更值得近看。</p>
-<p>入口：<a href="https://www.designboom.com/design/mushroom-lamp-mycelium-luffa-composite-biomaterial-lighting-design-gourdo/">材料与成品照片</a></p>
-<p><strong>15. 《无限大》把上海与杭州的城市景观拼成一座开放世界</strong></p>
-<p>12 月新公开的单人玩法预告里，Ananta（《无限大》）展示了受东方明珠、外滩、武康路、西湖和龙井等景观启发的崇霄市，以及不同角色的城市任务。值得关注的是现代城市给移动和任务系统提供了怎样的路线设计。PS5 版计划 2027 年 1 月 15 日推出。</p>
-<p>入口：<a href="https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed">官方玩法预告</a></p>]]></description>
 </item>
 </channel>
 </rss>
