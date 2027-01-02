@@ -7,6 +7,85 @@
 <language>zh-cn</language>
 <atom:link href="https://raw.githubusercontent.com/hcyniubi/daily-brief/main/fun.xml" rel="self" type="application/rss+xml" />
 <item>
+<title>趣味日报｜2027-01-02</title>
+<guid isPermaLink="false">urn:daily-brief:fun:2027-01-02</guid>
+<pubDate>Sat, 02 Jan 2027 02:08:04 GMT</pubDate>
+<description><![CDATA[<p><strong>1. 一台可以折成掌心大小的1080p投影仪</strong></p>
+<p>Aurzen ZIP Pro 入选 CES 2027 创新奖。三折机身内置1080p DLP光学系统、最高200 ANSI流明、标称续航2.5小时，支持USB-C DisplayPort和无线投屏。</p>
+<p><strong>值得一看：</strong>看看三段折叠机身怎样同时解决镜头朝向、支撑和收纳问题。亮度适合较暗的环境；目前尚未核实上市或实际续航。</p>
+<p>来源：<a href="https://www.ces.tech/ces-innovation-awards/2027/aurzen-zip-pro-portable-projector/">CES产品页</a></p>
+<hr />
+<p><strong>2. 给 Windows 的每套耳机和音箱分别设一套均衡器</strong></p>
+<p>Equinox 是用 Rust 写的 Equalizer APO 前端，支持每台音频设备独立配置、AutoEq 耳机校正、参数均衡、自动切换与命令行。12月6日的0.3.1还完善了 Windows 11 麦克风增强功能入口。</p>
+<p><strong>值得一看：</strong>如果电脑同时接耳机、音箱和显示器音频，可以给它们分别调音，切换输出时不必手动更换预设。安装音频处理组件需管理员权限。</p>
+<p>来源：<a href="https://github.com/visiuun/equinox">项目主页</a> · <a href="https://github.com/visiuun/equinox/releases">版本说明</a></p>
+<hr />
+<p><strong>3. 上海展览：看刘家琨三十余年建筑实践的实物模型</strong></p>
+<p>《刘家琨：明月构想》在上海当代艺术博物馆展出，以建筑模型、图纸、照片与装置呈现他的实践。展期2026年11月14日至2027年2月28日，苗江路678号，常规周二至周日11:00—19:00，文旅局公布票价60元。</p>
+<p><strong>值得一看：</strong>建筑平面图、实体模型与真实场地照片一起看，能观察建筑师怎样把成都日常生活和当地材料转化成空间；假期开放时间以馆方公告为准。</p>
+<p>来源：<a href="https://whlyj.sh.gov.cn/yshd/20261030/3eb3ba2bda464a67a2ea1cd474813639.html">上海市文旅局展览介绍</a> · <a href="https://art.idai.ly/events/94q7rlk">展品预览</a></p>
+<hr />
+<p><strong>4. 一款商业虚幻引擎游戏结束开发后，把源代码与自制素材公开了</strong></p>
+<p>OtherSide Entertainment 公开了潜入冒险《Thick as Thieves》的代码及内容包。工作室的源代码使用 MIT，原创素材使用 CC BY 4.0；需自行获取并使用修改过的 Unreal Engine 5.5.4，开源版删去了部分第三方内容。</p>
+<p><strong>值得一看：</strong>可以直接研究一款已发行商业游戏的项目组织和实现，而非只有技术演示。仓库包含构建说明，现有 Steam 版本仍可单人或点对点合作游玩。</p>
+<p>来源：<a href="https://github.com/othersideentertainment/thick-as-thieves">项目和许可</a> · <a href="https://store.steampowered.com/app/3341000/Thick_As_Thieves/">游戏官方页面</a></p>
+<hr />
+<p><strong>5. 用一个小步进电机驱动七段数字，连数字笔画都是真实机械零件</strong></p>
+<p>创作者 sjm4306 去年12月开始制作约2英寸高的机械数字模块，每段橙色笔画可以伸出或缩到黑色面板下。最近的原型通过重新设计凸轮解决电机卡住的问题。</p>
+<p><strong>值得一看：</strong>可以看 CAD 和实物原型照片，特别是如何用一个电机带动所有笔画。项目仍在开发，完整打印文件尚未公开。</p>
+<p>来源：<a href="https://hackaday.io/project/207671-smallest-3d-printed-mechanical-seven-segment-digit">创作者项目日志</a></p>
+<hr />
+<p><strong>6. 一颗本来只能白天拍照的卫星，被安排在夜里开机</strong></p>
+<p>欧洲航天局于2026年1月15日公布 Sentinel-2A 夜间拍摄试验。原本依赖反射太阳光的13波段相机，在夜里也捕捉到海面渔船灯光、油田火炬和火灾等发光现象。</p>
+<p><strong>值得一看：</strong>原文包含韩国济州岛外海的夜间图像。与常见的城市夜景卫星合成图相比，这批照片特别有意思，因为拍摄设备本身最初并非为夜间观测设计。</p>
+<p>来源：<a href="https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-2/sentinel-2-explores-night-vision">ESA原文与图片</a></p>
+<hr />
+<p><strong>7. 隔了几天再拍一张照片，手机帮你对齐原来拍摄的角度</strong></p>
+<p>iPhone/iPad 应用 GhostAlign 可将先前拍下的画面半透明叠在实时取景器上，也能改用青色轮廓线辅助对齐，配合水平提示和视觉匹配进度。还支持将前后对照图整理成PDF。</p>
+<p><strong>值得一看：</strong>适合记录维修前后、改造进度、空间变化，或者要重复拍摄的物件。美国区商店当前显示免费试用后一次性解锁，其他地区可能不同。</p>
+<p>来源：<a href="https://apps.apple.com/us/app/ghostalign-before-after-cam/id6839135942">App Store</a></p>
+<hr />
+<p><strong>8. 浏览一个网页，就像走过一面墙、进入设计师自己的房间</strong></p>
+<p>日本札幌创意开发者 Tonami Komuro 12月上线独立作品集 Ergo [ ]。主页以石膏墙为入口，向内探索时材料变为玻璃、纸；个人介绍房间会随札幌当地天气、太阳及月亮位置变化。</p>
+<p><strong>值得一看：</strong>值得实际体验页面之间如何连续过渡，也可以看作者如何从平面墙面原型演化到有深度的展陈空间，保留滚动交互却避免每页重复。</p>
+<p>来源：<a href="https://v2.tonami-komuro.com">作品网站</a> · <a href="https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/">作者制作文章</a></p>
+<hr />
+<p><strong>9. 未来的欧元纸币上为什么会有河流和鸟</strong></p>
+<p>欧洲央行12月14日选定 Atelier Goppel-Toperngpong 的设计H，从十套候选方案里定下以河流、鸟类为主题的新系列。官方已公布5至200欧元各面额正反面设计，预计2030年代初才开始流通。</p>
+<p><strong>值得一看：</strong>官方页面可以翻转正反面，放在一起观察插画、票面数字、河流线条与建筑图像怎样形成一整套视觉系统。</p>
+<p>来源：<a href="https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html">入选设计</a> · <a href="https://www.ecb.europa.eu/euro/banknotes/future_banknotes/html/design-proposals.en.html">十套候选方案</a></p>
+<hr />
+<p><strong>10. 《燕云十六声》开放江南水乡的新地图与剧情</strong></p>
+<p>全球版12月25日推出免费江南扩展内容，官方称这是游戏上线以来最大规模的扩展。地图与相关故事延伸到水乡城市与蚕桑民俗，开放新区域、探索和剧情体验，1月14日还有后续竹林章节。</p>
+<p><strong>值得一看：</strong>可以看看水城、桥巷和建筑层次怎样支持开放世界探索，尤其是以江南地区民俗为灵感的场景和悬疑任务。</p>
+<p>来源：<a href="https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/">官方 Xbox Wire 内容介绍</a></p>
+<hr />
+<p><strong>11. 一台会拆解旧电池包、逐颗电芯评级的机器人工作站</strong></p>
+<p>DMILLION 的 BATON 获 CES 2027 创新奖。它用视觉识别不同厂商采用圆柱电芯的动力电池包，并将拆解、测量和分级连成生产流程。传感器检测电压、内阻与容量，每颗电芯都形成单独的可追溯记录。</p>
+<p><strong>值得一看：</strong>同一套自动化设备如何适应各厂的装配差别，是比单纯的机器人动起来更有意思的问题。属于工业技术方案，厂商性能尚无此处独立实测。</p>
+<p>来源：<a href="https://www.ces.tech/ces-innovation-awards/2027/baton-battery-disassembly-assessment-for-ongoing-reuse/">CES项目介绍</a></p>
+<hr />
+<p><strong>12. 把截图、标注和贴图做成一个可以直接解压使用的 Windows 工具</strong></p>
+<p>开源 Snow Shot 1.10.3 于1月1日发布，支持滚动截图、贴图、录屏和本地OCR；Mini版保留常用截图标注和录屏功能。新版优化箭头与线条的衔接，并记住每组工具上一次选择。</p>
+<p><strong>值得一看：</strong>便携版适合先试试手感，无须替换现有截图软件。完整离线版自带文字识别组件，适合经常标注界面或把画面钉在屏幕上参考的人。</p>
+<p>来源：<a href="https://github.com/mg-chao/snow-shot/releases">版本与下载入口</a></p>
+<hr />
+<p><strong>13. 纽约修建隧道时的施工照片、旧地图和早期市政记录，拼成一座线上博物馆</strong></p>
+<p>纽约市档案部门于2026年2月上线 RememberNYC，选出100多件跨四百年的档案原件、照片、影像和地图，按城市建设、居民身份及日常生活组织内容。</p>
+<p><strong>值得一看：</strong>可以从城市建设部分找到老隧道施工、曾经的城市街景与档案图像，看看一座现代大都市在工程和生活层面曾经是什么样。</p>
+<p>来源：<a href="https://remembernyc.nyc/">线上展览</a> · <a href="https://www.nyc.gov/site/records/exhibits-education/exhibits.page">市档案馆说明</a></p>
+<hr />
+<p><strong>14. 只有2.75毫米厚的散热器，不用传统风扇叶片</strong></p>
+<p>Frore Systems 12月30日发布 AirJet Mini G3。通过超声 MEMS 薄膜制造高速脉冲气流，从薄型设备中带走热量。厂商标称27×41.5×2.75毫米、7克，在85℃芯片及25℃环境下散热10W，最大功耗1.2W。</p>
+<p><strong>值得一看：</strong>这类主动散热模块最适合受厚度限制的电脑和移动设备。官方打算在 CES 展示搭载它的新笔记本，目前尚无具体零售整机及独立噪声测试。</p>
+<p>来源：<a href="https://www.froresystems.com/products/airjet-r-mini-g3">产品结构与规格</a> · <a href="https://www.froresystems.com/media-room/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks">发布公告</a></p>
+<hr />
+<p><strong>15. 包豪斯博物馆如何给一百万件藏品拍照</strong></p>
+<p>2026年10月开始的 One Million Objects 展览，呈现馆藏摄影师 Florian de Brün 用同一套拍摄准则记录家具、玩具、器物的成果。中性背景、统一光线和多视角拍摄让不同藏品的形状、材质、磨损痕迹能够直接比较。</p>
+<p><strong>值得一看：</strong>官网展览与新闻图集中可以看吸尘器、椅子、布娃娃等物件如何被记录。值得研究视角、光线和尺度的一致性怎样帮助观者真正看清一件设计作品；完整数字馆藏仍在筹备。</p>
+<p>来源：<a href="https://www.bauhaus.de/en/visit/exhibitions/one-million-objects/">博物馆展览页</a> · <a href="https://www.bauhaus.de/en/presse/one-million-objects/">媒体图集</a></p>]]></description>
+</item>
+<item>
 <title>趣味日报｜2027-01-01</title>
 <guid isPermaLink="false">urn:daily-brief:fun:2027-01-01</guid>
 <pubDate>Fri, 01 Jan 2027 02:10:37 GMT</pubDate>
@@ -334,56 +413,6 @@
 <p><strong>15. 服装生产线剩下的废纸卷，长出了像年轮一样的纹理</strong></p>
 <p>三宅一生与 Ensamble Studio 今年在米兰及东京展出 The Paper Log: Shell and Core。原材料是服装压褶时用于保护布料的纸，压成高约 80 厘米、直径 40 厘米的卷筒；一组作品把纸剥开、塑形并硬化，另一组则用浸蜡、胶和捆扎做成桌椅原型。官网的切面和制作照片特别值得看，同一废料展开与压实后的质感差别很大。</p>
 <p>入口：<a href="https://us.isseymiyake.com/blogs/isseymiyake-ss27/18491">材料与工艺照片</a></p>]]></description>
-</item>
-<item>
-<title>趣味日报｜2026-12-26</title>
-<guid isPermaLink="false">urn:daily-brief:fun:2026-12-26</guid>
-<pubDate>Sat, 26 Dec 2026 02:40:12 GMT</pubDate>
-<description><![CDATA[<p><strong>1. 显卡的六路供电电流可以分开监测了</strong></p>
-<p>超频三本月推出 RP200 GPU OCP Box，插在兼容的 12V-2×6 显卡供电连接处，支持最高 600W，独立监测六路 12V 电流，并对不均衡电流发出声光警报。盒子尺寸约 67×37×25 毫米。与只能看显卡总功率的监控软件相比，这类硬件能直接反映不同触点上的电流分布；仍需关注实际测试和接头安装空间，报警功能不能保证杜绝接头过热。</p>
-<p>入口：<a href="https://www.cpspccooler.com/guides-and-articles/rp200-gpu-ocp-box/">厂商设计说明</a></p>
-<p><strong>2. Obsidian 给手机端的 Markdown 编辑器装上了方向键</strong></p>
-<p>12 月 22 日公开的 Obsidian Mobile 1.16.2 采用原生菜单与工具栏，新增 Markdown Gamepad：可以在键盘区域移动光标、选择文字、移动及缩进整行、插入代码块和表格；还内置扫描、绘画工具，能快速把手稿插进笔记。对长篇 Markdown 文档而言，手机上修结构比以前容易得多。</p>
-<p>入口：<a href="https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/">官方更新与演示</a></p>
-<p><strong>3. 去上博看五千年珠宝工艺如何被做成微型雕塑</strong></p>
-<p>《环宇璀璨》在上海博物馆东馆展至 2027 年 5 月 5 日，汇聚纽约大都会艺术博物馆 192 件/组展品和二十余件中国古代珠宝。可以对照古埃及宽领项圈、汉代带扣、辽代玛瑙璎珞与明代镶宝首饰，观察贵重材料如何随时代和佩戴位置变换构造，尤其是细小镶嵌、连接及表面装饰。</p>
-<p>入口：<a href="https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/E00004253">展览与展品介绍</a></p>
-<p><strong>4. 经典 GameCube 手柄的八边形摇杆槽回来了</strong></p>
-<p>八位堂 12 月发售的 GC Bluetooth Gamepad 保留了 GameCube 不对称 ABXY 和八边形摇杆限位槽，升级为 TMR 摇杆、霍尔线性扳机，增加 ZL 键。Switch 支持蓝牙，Windows 使用 2.4G 接收器或 USB 线。八边形槽提供明确的八方向触感，跟现在常见的圆形摇杆槽相比很有辨识度。</p>
-<p>入口：<a href="https://www.8bitdo.com/gc-bluetooth-gamepad/">官方规格与外观</a></p>
-<p><strong>5. 太空探测器回望地球，用红外照片拍出了冷热纹理</strong></p>
-<p>欧罗巴快船探测器在 12 月借地球引力改变航线时，用热成像仪扫描了地球。NASA 公布的合成图像分辨率约 25 公里每像素，能看到比海洋更冷的高空云层。两个波段看到的东西不同，长波段甚至会因大气遮挡而看不到大陆轮廓。这原本是为未来探测木卫二表面温度进行的练习。</p>
-<p>入口：<a href="https://www.jpl.nasa.gov/images/pia26821-nasas-europa-clipper-captures-earth-in-infrared-during-flyby/">NASA 原始图像</a></p>
-<p><strong>6. WLED 的 LED 点阵时钟可以显示模拟表盘了</strong></p>
-<p>开源灯光固件 WLED 16.1.0 在 12 月 25 日发布，为二维 LED 矩阵加入模拟指针时钟，同时加入可配置摩尔斯码效果和新的节日灯效。已有 ESP32 灯带或点阵项目可以看新效果的参数控制；本次版本还包含重要安全修复，项目建议现有用户更新。</p>
-<p>入口：<a href="https://github.com/wled/WLED/releases/tag/v16.1.0">固件与发布说明</a></p>
-<p><strong>7. 25 年文物数字化档案，被做成可以飞进去的知识星云</strong></p>
-<p>Factum Foundation 与 Jorge Cano 把机构历年报告、文章和作品记录建立成关系网络，包含 1.8 万余个实体和 3 万条关系。12 月上线的 Cartography of the Archive 可按关系逐项浏览、俯瞰完整网络，或者直接在三维星云中游走。适合探索文化遗产数字化项目怎样通过共同的摄影设备、修复工艺、地点或艺术家串联起来。</p>
-<p>入口：<a href="https://factumfoundation.xyz/">互动档案</a></p>
-<p><strong>8. 《金刚狼》更新增加了失败就重开的剧情模式</strong></p>
-<p>Insomniac 本月更新《Marvel’s Wolverine》，加入 Nightmare Trials 与永久死亡挑战模式，死亡会重置故事进度，同时扩充战斗动作、改善完美闪避动画和镜头设置。值得体验的是同样一套战斗系统在高风险挑战下，对走位、节奏和动作选择提出了怎样的不同要求。</p>
-<p>入口：<a href="https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/">开发者更新介绍</a></p>
-<p><strong>9. 一部在网页里实时播放的短片，背后有三十套粒子系统</strong></p>
-<p>The Spark 创作者 Ethan Chiu 公开了 12 月的制作记录。短片在风暴、墨画、香港霓虹街道、曼谷水道等场景间连续过渡，雨滴、水花、花瓣和泡沫都由实时粒子产生。文章将复杂效果拆开单独演示，讲如何用 WebGPU 在 GPU 上模拟、在转场前预热下一场景。</p>
-<p>入口：<a href="https://tympanus.net/codrops/2026/12/22/the-spark/">作者技术拆解与短片入口</a></p>
-<p><strong>10. 微软 PowerToys 可以从托盘菜单直接执行常用命令</strong></p>
-<p>12 月公开的 PowerToys 0.103 为 Command Palette 新增托盘快捷菜单，可固定页面与操作；性能监视器重新设计，CPU、GPU、内存、磁盘和网络都有实时历史曲线。Workspaces 也提供命令行，可通过快捷键或脚本启动保存好的整组软件窗口配置。</p>
-<p>入口：<a href="https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551">官方更新</a></p>
-<p><strong>11. 把拆掉的砖墙与雕花柱子变成悬在空中的刺绣</strong></p>
-<p>印度艺术家 Sumakshi Singh 在 12 月迈阿密巴塞尔艺术展展出 Soft Monuments。作品先在可溶性织物上刺绣，再去掉底布，将门、墙、楼梯和柱子的线条悬挂起来。现场照片中，原本厚重的建筑轮廓变得透光，连砖块之间的灰缝也由线表现。</p>
-<p>入口：<a href="https://www.193gallery.com/art-fairs/96-art-basel-miami-beach-2026-miamiusa/">画廊现场照片</a></p>
-<p><strong>12. 640GB 相机存储卡的读速可以到 1.8GB/s</strong></p>
-<p>Lexar 近期推出 DIAMOND CFexpress 4.0 Type A，标称最高读取 1800MB/s、写入 1650MB/s，容量 640GB，采用 pSLC 技术并通过 VPG800、VPG400 视频性能等级认证。它的重点是长时间高码率录制时的最低持续写入速度与耐久性，而不光是瞬间峰值；需要兼容相机及读卡器才可发挥速度。</p>
-<p>入口：<a href="https://americas.lexar.com/product/lexar-professional-diamond-cfexpress-4-0-type-a-card/">官方规格</a></p>
-<p><strong>13. 十位创作者互相做圣诞礼物，有人做了一台自动送茶包的机器</strong></p>
-<p>Kids Invent Stuff 组织的年度创客交换礼物项目在 12 月发布新一期，Ruth Amos 根据一名九岁孩子的构想制作茶包投送装置，送给擅长滚珠机械的 Ivan Miranda；后者又给另一位创作者做了滚珠计时器。这组视频的趣味在于每个人要用自己的技术给下一个人设计礼物，还有实际收到成品时的反应。</p>
-<p>入口：<a href="https://makezine.com/article/maker-news/youtube-secret-santa-makers-keep-on-giving/">项目合集与创作者视频</a></p>
-<p><strong>14. 《Marathon》增加不必与其他玩家交战的探索模式</strong></p>
-<p>12 月 8 日推出的 Symbiosis 更新带来全新的 Expedition 模式，可独自或组队挑战环境和 PvE 内容，不必面对 PvP 对手。地图 Perimeter 也受到真菌生态改变，增加地下空间和被水淹没的区域。对喜欢搜集资源和探索但不总想进行竞技的玩家，这是一次明显的玩法变化。</p>
-<p>入口：<a href="https://blog.playstation.com/2026/11/10/marathon-symbiosis-update-launches-december-8-adding-new-pve-and-pvp-modes-weapons-and-more/">开发者更新介绍</a></p>
-<p><strong>15. 一眼看到硬盘空间被哪些缓存和大文件吃掉</strong></p>
-<p>MIT 开源工具 dfdu 12 月发布 0.6.4，既有终端交互界面也有 Windows、macOS 和 Linux 图形界面，能显示目录树、面积图、最大文件和重复项目，并识别开发工具缓存、构建产物及旧安装包。可在扫描时开始浏览，提供只读模式；清理前值得先查看它对文件用途和删除建议的判断。</p>
-<p>入口：<a href="https://github.com/jordond/dfdu">项目与下载</a></p>]]></description>
 </item>
 </channel>
 </rss>
